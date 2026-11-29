@@ -1,10 +1,10 @@
-# Digest veille — 2026-11-29 03:13 UTC (collecté sur les dernières 26 h)
-29 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-11-29 08:40 UTC (collecté sur les dernières 26 h)
+27 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **BLEND JAM #1** — Hosted by discolexia Starts in 2026-12-03T18:00:00Z · Lasts 10 days 43 joined Ranked Next <https://itch.io/jam/blend-jam-1>
 - [fait] itch.io - jams à venir · ? · **Mini Jam 225: Trains** — Hosted by ZahranW Starts in 2026-12-04T04:00:00Z · Lasts 3 days 44 joined Ranked Next <https://itch.io/jam/mini-jam-225-trains>
 - [fait] itch.io - jams à venir · ? · **Shoujosei Jam 2027** — Hosted by Akua , Crystal Game Works Starts in 2027-01-23T23:00:00Z · Lasts 22 days 44 joined Next Page 1 of 6 <https://itch.io/jam/shoujosei-jam-2027>
+- [fait] itch.io - jams à venir · ? · **ost fragments jam #4** — Hosted by resident // cryptid Starts in 2026-12-05T05:00:00Z · Lasts 14 days 46 joined Ranked <https://itch.io/jam/ost-fragments-jam-4>
 
 ## Musique
 - [fait] Bedroom Producers Blog · 2026-11-28 · **AIR Vocal Distortion is now FREE for Black Friday** — AIR Music Technology is now offering AIR Vocal Distortion free for Black Friday until December 6, 2026. We covered the pre-registration in October, and the fir… <https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/>
@@ -31,9 +31,7 @@
 - [fait] Numerama · 2026-11-28 · **GTA VI utilise son retour haptique dans tout le jeu, et la manette DualSense tombe à 48,99 € pour le Black Friday** — [Deal du jour] GTA VI est sorti sur PS5 il y a huit jours, et il exploite à fond la manette de la console. Pour le Black Friday, Joybuy vend la DualSense de So… <https://www.numerama.com/tech/2386881-gta-vi-utilise-son-retour-haptique-dans-tout-le-jeu-et-la-manette-dualsense-tombe-a-4899-e-pour-le-black-friday.html>
 
 ## Risques outils
-- [fait] ComfyUI - releases · 2026-11-28 · **v0.46.4** — ComfyUI v0.46.4 <https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.4>
-- [avis] Forum Godot (top jour) · 2026-11-28 · **How to access other nodes in a scene** — Godot Version 4.7 Question I’m fairly new to Godot, and I want to set up an NPC scene that can access nodes from its parent scene. Basically, I have an NPC tha… <https://forum.godotengine.org/t/how-to-access-other-nodes-in-a-scene/147843>
-- [fait] ComfyUI (Comfy Org) (YouTube : ComfyUI) · 2026-11-28 · **Black Friday on Comfy Cloud For New Users** — 20% off your Comfy subscription Code: BLACKFRIDAY26 Comfy Cloud gives you the full power of ComfyUI in your browser, with no local GPU and no install. Build wo… <https://www.youtube.com/watch?v=KqGPmBqPg4U>
+- [avis] Forum Godot (top jour) · 2026-11-29 · **2d text based game section in a 3d game** — Godot Version 4.5.1.stable Question I have a 3d game, but I want certain actions to bring the game into a 2d text based dialogue thing. Think Sunless Skies/Sea… <https://forum.godotengine.org/t/2d-text-based-game-section-in-a-3d-game/147867>
 - [avis] Forum Godot (top jour) · 2026-11-28 · **Item Stacking in Inventory** — Godot Version 4.7.2 Question tl:dr - Im using a String comprised of various variable values in my class instances to see if they are similar enough to stack in… <https://forum.godotengine.org/t/item-stacking-in-inventory/147847>
 - [avis] Forum Godot (top jour) · 2026-11-28 · **Desktop Pet works fine on my computer, but not others?** — Godot Version 4.6 Question Hi. I made a Desktop Pet recently on Godot utilizing DisplayServer.window_set_position(Vector2i) . I’m moving a transparent window t… <https://forum.godotengine.org/t/desktop-pet-works-fine-on-my-computer-but-not-others/147848>
 - [avis] Forum Godot (top jour) · 2026-11-28 · **How can I get remote transform to only work on the y position value?** — Godot Version Godot 4.7 Question I am trying to keep a character connected to the y value of the head of another character. If I just set the global position e… <https://forum.godotengine.org/t/how-can-i-get-remote-transform-to-only-work-on-the-y-position-value/147849>

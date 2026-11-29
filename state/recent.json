@@ -1,46 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-11-28",
-  "title": "v0.46.4",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.4",
-  "summary": "ComfyUI v0.46.4",
-  "at": "2026-11-28T02:02:43.635119+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-11-28",
-  "title": "How to access other nodes in a scene",
-  "link": "https://forum.godotengine.org/t/how-to-access-other-nodes-in-a-scene/147843",
-  "summary": "Godot Version 4.7 Question I’m fairly new to Godot, and I want to set up an NPC scene that can access nodes from its parent scene. Basically, I have an NPC tha…",
-  "at": "2026-11-28T02:02:43.635119+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "BLEND JAM #1",
-  "link": "https://itch.io/jam/blend-jam-1",
-  "summary": "Hosted by discolexia Starts in 2026-12-03T18:00:00Z · Lasts 10 days 43 joined Ranked Next",
-  "at": "2026-11-28T02:02:43.635119+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-11-28",
-  "title": "Black Friday on Comfy Cloud For New Users",
-  "link": "https://www.youtube.com/watch?v=KqGPmBqPg4U",
-  "summary": "20% off your Comfy subscription Code: BLACKFRIDAY26 Comfy Cloud gives you the full power of ComfyUI in your browser, with no local GPU and no install. Build wo…",
-  "at": "2026-11-28T04:12:18.414763+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-11-28",
@@ -288,5 +248,25 @@
   "link": "https://itch.io/jam/shoujosei-jam-2027",
   "summary": "Hosted by Akua , Crystal Game Works Starts in 2027-01-23T23:00:00Z · Lasts 22 days 44 joined Next Page 1 of 6",
   "at": "2026-11-28T22:28:49.503260+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-11-29",
+  "title": "2d text based game section in a 3d game",
+  "link": "https://forum.godotengine.org/t/2d-text-based-game-section-in-a-3d-game/147867",
+  "summary": "Godot Version 4.5.1.stable Question I have a 3d game, but I want certain actions to bring the game into a 2d text based dialogue thing. Think Sunless Skies/Sea…",
+  "at": "2026-11-29T08:40:40.188293+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "ost fragments jam #4",
+  "link": "https://itch.io/jam/ost-fragments-jam-4",
+  "summary": "Hosted by resident // cryptid Starts in 2026-12-05T05:00:00Z · Lasts 14 days 46 joined Ranked",
+  "at": "2026-11-29T08:40:40.188293+00:00"
  }
 ]
