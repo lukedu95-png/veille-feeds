@@ -1,85 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-11-28",
-  "title": "Best of Blender Artists: 2026-48",
-  "link": "https://www.blendernation.com/2026/11/28/best-of-blender-artists-2026-48/",
-  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen…",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-11-28",
-  "title": "AIR Vocal Distortion is now FREE for Black Friday",
-  "link": "https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/",
-  "summary": "AIR Music Technology is now offering AIR Vocal Distortion free for Black Friday until December 6, 2026. We covered the pre-registration in October, and the fir…",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-11-28",
-  "title": "Audio Assault offers MrShall 2026BF Marshall-style amp sim FREE for Black Friday",
-  "link": "https://bedroomproducersblog.com/2026/11/28/audio-assault-mrshall-2026bf/",
-  "summary": "Audio Assault is offering MrShall 2026BF, a guitar amp model based on a custom-modified Marshall JMP 2204, for free this Black Friday. As usual with the Audio…",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-11-28",
-  "title": "Karanyi Sounds releases Brigade vocal multiplier as a FREE download",
-  "link": "https://bedroomproducersblog.com/2026/11/28/karanyi-sounds-brigade-free/",
-  "summary": "Karanyi Sounds has released Brigade, a vocal multiplier plugin for macOS and Windows, as a free download for Black Friday. We covered the Brigade preregistrati…",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-28",
-  "title": "Paris veut faire payer le stationnement aux voitures électriques, et augmenter le tarif pour les visiteurs",
-  "link": "https://www.numerama.com/vroom/2387081-paris-veut-faire-payer-le-stationnement-aux-voitures-electriques-et-augmenter-le-tarif-pour-les-visiteurs.html",
-  "summary": "La Ville de Paris prévoit de mettre fin, petit à petit, au stationnement gratuit des voitures électriques à partir de juillet 2027. Le même texte fait monter d…",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-28",
-  "title": "« La singularité a déjà commencé » : l’IA écrit des preuves plus vite que les mathématiciens ne peuvent les lire, et selon le cofondateur d’Anthropic ce n’est…",
-  "link": "https://www.numerama.com/tech/2387031-la-singularite-a-deja-commence-lia-ecrit-des-preuves-plus-vite-que-les-mathematiciens-ne-peuvent-les-lire-et-selon-le-cofondateur-danthropic-ce-nest-que-le-debut.html",
-  "summary": "Pour Jack Clark, cofondateur d'Anthropic, le prochain défi de la science ne sera plus de découvrir, mais de comprendre ce que l'IA a découvert. Il en a tiré un…",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Mini Jam 225: Trains",
-  "link": "https://itch.io/jam/mini-jam-225-trains",
-  "summary": "Hosted by ZahranW Starts in 2026-12-04T04:00:00Z · Lasts 3 days 44 joined Ranked Next",
-  "at": "2026-11-28T10:40:34.927888+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-11-28",
-  "title": "A bug report starts before the bug",
-  "link": "https://forum.godotengine.org/t/a-bug-report-starts-before-the-bug/147853",
-  "summary": "“The door does not open” tells you where a player got stuck. It does not tell you how to get there. Suppose the door depends on a key collected earlier. Testin…",
-  "at": "2026-11-28T12:17:07.802665+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -228,5 +148,95 @@
   "link": "https://itch.io/jam/ost-fragments-jam-4",
   "summary": "Hosted by resident // cryptid Starts in 2026-12-05T05:00:00Z · Lasts 14 days 46 joined Ranked",
   "at": "2026-11-29T08:40:40.188293+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-11-29",
+  "title": "[PAID] Flibixil – 40-Piece 3D Furniture Asset Pack | FBX, OBJ, GLB & MTL",
+  "link": "https://forum.godotengine.org/t/paid-flibixil-40-piece-3d-furniture-asset-pack-fbx-obj-glb-mtl/147885",
+  "summary": "Flibixil – 40-Piece 3D Furniture Asset Pack Building detailed game environments takes time, especially when you need to create every furniture asset from scrat…",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-11-29",
+  "title": "CG Cookie Cyber Sale: Inner Circle, CORE and Superhive courses",
+  "link": "https://www.blendernation.com/2026/11/29/cg-cookie-cyber-sale-inner-circle-core-and-superhive-courses/",
+  "summary": "CG Cookie is running its Cyber Sale until December 2, with $100 off an Inner Circle Annual membership, 35% off CORE for Blender 5.2 LTS and 35% off its standal…",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-11-29",
+  "title": "Emboss & Deboss Text Tool: stamp raised or engraved text onto any face of a model in Blender, ready to print",
+  "link": "https://www.blendernation.com/2026/11/29/emboss-deboss-text-tool-stamp-raised-or-engraved-text-onto-any-face-of-a-model-in-blender-ready-to-print/",
+  "summary": "Emboss & Deboss Text Tool is a new Blender add-on for putting text on 3D-printed parts, such as names, part numbers, version marks or short labels. Source",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-11-29",
+  "title": "Mikey Audio releases FlipCraft 2 with direct sampling and portable kits (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/mikey-audio-releases-flipcraft-2-with-direct-sampling-and-portable-kits-au-and-vst3-70230?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70230",
+  "summary": "Mikey Audio has released FlipCraft 2 , a sample-chopping instrument. In compatible DAWs, producers can record audio directly into the plug-in and slice the tak…",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-11-29",
+  "title": "Get Boz ReCoil spring reverb and UJAM Finisher NEO for $0.84 at JRRshop",
+  "link": "https://bedroomproducersblog.com/2026/11/29/boz-recoil-spring-reverb-jrr/",
+  "summary": "Here’s a pretty cool combo that lets you get a Boz Digital Labs plugin for free. You can choose from several sub-$1 deals for this, but I’d pick Finisher NEO f…",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-11-29",
+  "title": "Thump One 3 adds arpeggiators and snapshot morphing to Toybox Audio’s FREE synth",
+  "link": "https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/",
+  "summary": "A single note can now trigger arpeggios and repeats in Thump One 3, the latest version of Toybox Audio’s free wavetable synth for macOS and Windows. We covered…",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-11-29",
+  "title": "« Écoute-moi bien, crétin » : ce jeu vous transforme en larbin d’une IA tyrannique, persuadée que vous êtes son agent",
+  "link": "https://www.numerama.com/tech/2383165-ecoute-moi-bien-cretin-ce-jeu-vous-transforme-en-larbin-dune-ia-tyrannique-persuadee-que-vous-etes-son-agent.html",
+  "summary": "Dans Worker 755, un vrai modèle d'IA vous donne des ordres en croyant parler à un programme. Libre à vous d'obéir, de bâcler le travail ou de tout détruire.",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-11-29",
+  "title": "Claude Ship valide le code à la place de vos collègues, Quad9 quitte la France, 1Password se fait pirater via un simple compte GitHub : on vous raconte la sema…",
+  "link": "https://www.numerama.com/cyberguerre/2386913-claude-ship-valide-le-code-a-la-place-de-vos-collegues-quad9-quitte-la-france-1password-se-fait-pirater-via-un-simple-compte-github-on-vous-raconte-la-semaine-cyberguerre.html",
+  "summary": "Trois actualités à retenir cette semaine dans le cyberespace, un nouvel outil d'Anthropic qui confie à l'IA une partie de la validation du code avant sa mise e…",
+  "at": "2026-11-29T22:39:12.317094+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-11-29",
+  "title": "NVIDIA GTC DC starts on Tuesday. Who's ready?",
+  "link": "https://www.youtube.com/shorts/Qr4xU7lJi7o",
+  "summary": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.",
+  "at": "2026-11-29T22:39:12.317094+00:00"
  }
 ]
