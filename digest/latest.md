@@ -1,5 +1,5 @@
-# Digest veille — 2026-11-29 10:44 UTC (collecté sur les dernières 26 h)
-27 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-11-29 12:31 UTC (collecté sur les dernières 26 h)
+23 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Mini Jam 225: Trains** — Hosted by ZahranW Starts in 2026-12-04T04:00:00Z · Lasts 3 days 44 joined Ranked Next <https://itch.io/jam/mini-jam-225-trains>
@@ -18,7 +18,6 @@
 - [fait] NVIDIA (YouTube : NVIDIA) · 2026-11-28 · **Sharing code gives more people a chance to spot problems and fix them.** — Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc <https://www.youtube.com/shorts/qPSI_u2aGTA>
 
 ## Outils gratuits
-- [fait] BlenderNation · 2026-11-28 · **Audio Lip Sync Pro – audio-driven lip-sync blendshape animation** — Nick Fisher released Audio Lip Sync Pro, a Blender add-on that generates lip-sync blendshape animation directly from audio clips, processed entirely on your ow… <https://www.blendernation.com/2026/11/28/audio-lip-sync-pro-audio-driven-lip-sync-blendshape-animation/>
 - [fait] BlenderNation · 2026-11-28 · **Best of Blender Artists: 2026-48** — Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen… <https://www.blendernation.com/2026/11/28/best-of-blender-artists-2026-48/>
 - [fait] BlenderNation · 2026-11-28 · **How to Rig with Bendy Bones in Blender** — Kenan Proffitt shows how to add squash and stretch to anything in Blender, using a basic Bendy Bones rig that is easy to adapt to different animation scenarios… <https://www.blendernation.com/2026/11/28/how-to-rig-with-bendy-bones-in-blender/>
 - [fait] 80 Level · 2026-11-28 · **Painterly Blender Animation of a Sad Blobfish's Subway Ride Home** — The first episode of an upcoming miniseries was made entirely in Blender. <https://80.lv/articles/painterly-blender-animation-of-a-sad-blobfish-s-subway-ride-home/>
@@ -32,9 +31,6 @@
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-11-29 · **2d text based game section in a 3d game** — Godot Version 4.5.1.stable Question I have a 3d game, but I want certain actions to bring the game into a 2d text based dialogue thing. Think Sunless Skies/Sea… <https://forum.godotengine.org/t/2d-text-based-game-section-in-a-3d-game/147867>
-- [avis] Forum Godot (top jour) · 2026-11-28 · **Item Stacking in Inventory** — Godot Version 4.7.2 Question tl:dr - Im using a String comprised of various variable values in my class instances to see if they are similar enough to stack in… <https://forum.godotengine.org/t/item-stacking-in-inventory/147847>
-- [avis] Forum Godot (top jour) · 2026-11-28 · **Desktop Pet works fine on my computer, but not others?** — Godot Version 4.6 Question Hi. I made a Desktop Pet recently on Godot utilizing DisplayServer.window_set_position(Vector2i) . I’m moving a transparent window t… <https://forum.godotengine.org/t/desktop-pet-works-fine-on-my-computer-but-not-others/147848>
-- [avis] Forum Godot (top jour) · 2026-11-28 · **How can I get remote transform to only work on the y position value?** — Godot Version Godot 4.7 Question I am trying to keep a character connected to the y value of the head of another character. If I just set the global position e… <https://forum.godotengine.org/t/how-can-i-get-remote-transform-to-only-work-on-the-y-position-value/147849>
 - [avis] Forum Godot (top jour) · 2026-11-28 · **A bug report starts before the bug** — “The door does not open” tells you where a player got stuck. It does not tell you how to get there. Suppose the door depends on a key collected earlier. Testin… <https://forum.godotengine.org/t/a-bug-report-starts-before-the-bug/147853>
 - [avis] Forum Godot (top jour) · 2026-11-28 · **Having a little trouble with this pointer** — Godot Version Godot 4.8 (rcl) Question I’m trying to make a POI defense, beat 'em up style game with a similar feel to Brotato. Since mine is entirely melee, i… <https://forum.godotengine.org/t/having-a-little-trouble-with-this-pointer/147858>
 - [avis] Forum Godot (top jour) · 2026-11-28 · **Subclass variable type narrowing** — Godot Version 4.7.2 Stable Question Would it be a bad idea to have something like: class_name BaseItem extends Resource func get_item_data() -> ItemData: # ove… <https://forum.godotengine.org/t/subclass-variable-type-narrowing/147857>
