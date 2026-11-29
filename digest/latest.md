@@ -1,4 +1,4 @@
-# Digest veille — 2026-11-28 22:28 UTC (collecté sur les dernières 26 h)
+# Digest veille — 2026-11-29 00:42 UTC (collecté sur les dernières 26 h)
 59 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
