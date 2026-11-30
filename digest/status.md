@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-11-30 03:41 UTC
+Run : 2026-11-30 09:48 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,9 +12,9 @@ Run : 2026-11-30 03:41 UTC
 | OpenAI - news | OK | 1430 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 4 | 0 |
-| Forum Godot (top jour) | OK | 10 | 0 |
-| BlenderNation | OK | 10 | 0 |
+| Hacker News - front page | OK | 6 | 0 |
+| Forum Godot (top jour) | OK | 9 | 1 |
+| BlenderNation | OK | 10 | 1 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
@@ -42,8 +42,8 @@ Run : 2026-11-30 03:41 UTC
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 0 |
-| Next.ink | OK | 50 | 0 |
+| Numerama | OK | 15 | 3 |
+| Next.ink | OK | 50 | 1 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |

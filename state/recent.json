@@ -148,5 +148,65 @@
   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16…",
   "at": "2026-11-30T01:27:58.542016+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-11-30",
+  "title": "The Score wont go up",
+  "link": "https://forum.godotengine.org/t/the-score-wont-go-up/147903",
+  "summary": "Godot Version Godot v4.7.2.stable Question Hi, i am trying to make a basic game about catching falling potatoes for learning purposes and i'm really struggling…",
+  "at": "2026-11-30T09:48:18.333171+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-11-30",
+  "title": "Makeflow CAD v1.19.3: Free OpenCASCADE B-Rep Solid Modeling Beta for Blender 5.2",
+  "link": "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2/",
+  "summary": "Makeflow CAD is a free Early Access extension that brings direct B-Rep solid modeling to Blender 5.2+ on Windows 64-bit, powered by OpenCASCADE. Source",
+  "at": "2026-11-30T09:48:18.333171+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-11-30",
+  "title": "Panique autour de RSA-2048 : Elon Musk relance la rumeur d’un craquage par l’IA, que rien ne confirme",
+  "link": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html",
+  "summary": "La rumeur selon laquelle un grand laboratoire d'IA aurait cassé RSA-2048, l'algorithme qui protège une bonne partie des échanges sur Internet, continue d'enfle…",
+  "at": "2026-11-30T09:48:18.333171+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-11-30",
+  "title": "De 17 millions de lignes de code à 43 pages : la preuve de l’hypothèse de Riemann devient enfin « lisible »",
+  "link": "https://www.numerama.com/tech/2387413-de-17-millions-de-lignes-de-code-a-43-pages-la-preuve-de-lhypothese-de-riemann-devient-enfin-lisible.html",
+  "summary": "Un salarié de Google a mis en ligne sur GitHub un texte de 43 pages qui expose en langage mathématique classique la preuve de l'hypothèse de Riemann obtenue av…",
+  "at": "2026-11-30T09:48:18.333171+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-11-30",
+  "title": "Rockstar Games a dévoilé l’une des raisons pour lesquelles GTA 6 a pris autant de temps",
+  "link": "https://www.numerama.com/pop-culture/2387375-rockstar-games-a-devoile-lune-des-raisons-pour-lesquelles-gta-6-a-pris-autant-de-temps.html",
+  "summary": "Les développeurs de GTA 6 ont passé énormément de temps à peaufiner les détails, notamment les animations de Jason et Lucia quand ils ont les mains pleines.",
+  "at": "2026-11-30T09:48:18.333171+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-11-30",
+  "title": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
+  "link": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/",
+  "summary": "Plus de 4 actifs de la zone euro sur 10 se servent de l’IA au moins une fois par semaine pour le travail, selon la Banque centrale européenne. Une adoption rap…",
+  "at": "2026-11-30T09:48:18.333171+00:00"
  }
 ]
