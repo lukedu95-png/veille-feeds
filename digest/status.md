@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-11-30 01:27 UTC
+Run : 2026-11-30 03:41 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-11-30 01:27 UTC
 | OpenAI - news | OK | 1430 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 2 | 0 |
-| Forum Godot (top jour) | OK | 9 | 3 |
+| Hacker News - front page | OK | 4 | 0 |
+| Forum Godot (top jour) | OK | 10 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -28,7 +28,7 @@ Run : 2026-11-30 01:27 UTC
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
