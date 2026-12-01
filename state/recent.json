@@ -778,5 +778,75 @@
   "link": "https://itch.io/jam/frostbite-jam",
   "summary": "Hosted by CubeForge Starts in 2026-12-04T19:00:00Z · Lasts 9 days 43 joined Ranked Next",
   "at": "2026-12-01T06:46:10.291318+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-01",
+  "title": "Free hit stop, camera shake and flash for Godot 4 (Hitfeel Kit Lite); full kit 40% off until Dec 2",
+  "link": "https://forum.godotengine.org/t/free-hit-stop-camera-shake-and-flash-for-godot-4-hitfeel-kit-lite-full-kit-40-off-until-dec-2/147938",
+  "summary": "Hitfeel Kit Lite is free: three small game-feel components for Godot 4 (hit stop, camera shake, flash). The full Hitfeel Kit adds slow-motion dip, squash and s…",
+  "at": "2026-12-01T08:59:48.536017+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-01",
+  "title": "U&I Software releases MetaSynth for Windows",
+  "link": "https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70285",
+  "summary": "U&I Software has released MetaSynth for Windows. This is the first Windows version of its pixel-based sound design and composition application, which has run o…",
+  "at": "2026-12-01T08:59:48.536017+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-01",
+  "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques",
+  "link": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html",
+  "summary": "Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claud…",
+  "at": "2026-12-01T08:59:48.536017+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-01",
+  "title": "GTA 6 est pensé pour recevoir des extensions",
+  "link": "https://www.numerama.com/pop-culture/2388369-gta-6-est-pense-pour-recevoir-des-extensions.html",
+  "summary": "Contrairement à GTA 5, qui n'a jamais eu d'extensions solo, GTA 6 est pensé pour en accueillir. Rockstar Games affirme avoir développé des outils pour accélére…",
+  "at": "2026-12-01T08:59:48.536017+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-01",
+  "title": "☕️ SpaceX renomme Cursor en Grok Build",
+  "link": "https://next.ink/brief-article/spacex-renomme-cursor-en-grok-build/",
+  "summary": "In Grok they trust. SpaceX a annoncé lundi l’unification de ses différents produits IA sous la marque Grok, ce qui se traduit par un changement d’identité pour…",
+  "at": "2026-12-01T08:59:48.536017+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-01",
+  "title": "Google va finalement permettre de garder son historique de recherche sans entraîner son IA",
+  "link": "https://next.ink/271090/google-va-finalement-permettre-de-garder-son-historique-de-recherche-sans-entrainer-son-ia/",
+  "summary": "Google a voulu s’éviter bien des problèmes potentiels. L’entreprise va permettre aux utilisateurs de conserver l’historique de leurs recherches tout en refusan…",
+  "at": "2026-12-01T08:59:48.536017+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Deck-Month 4",
+  "link": "https://itch.io/jam/deck-month-4",
+  "summary": "Hosted by Internet Janitor Starts in 2026-12-01T20:00:00Z · Lasts 31 days 43 joined",
+  "at": "2026-12-01T08:59:48.536017+00:00"
  }
 ]

@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-01 06:46 UTC (collecté sur les dernières 26 h)
-78 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-01 08:59 UTC (collecté sur les dernières 26 h)
+85 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Creatively Weird Jam (2)** — Hosted by Iceglobe System Starts in 2026-12-01T17:04:08Z · Lasts 11 days 50 joined <https://itch.io/jam/creatively-weird-jam-2>
@@ -7,6 +7,7 @@
 - [fait] itch.io - jams à venir · ? · **TOY BOX JAM 2026** — Hosted by ThatTomHall Starts in 2026-12-18T20:00:00Z · Lasts 16 days 47 joined Featured 🎮⚡ Z4597 ANNUAL GAME JAM 2027⚡🎮 Hosted by Z4597 Starts in 2027-07-09T05… <https://itch.io/jam/toy-box-jam-2026>
 - [fait] itch.io - jams à venir · ? · **2027 Annual Jam** — Hosted by Infiland Starts in 2026-12-31T23:00:00Z · Lasts 364 days 44 joined Ranked <https://itch.io/jam/2027-annual-jam>
 - [fait] itch.io - jams à venir · ? · **Frostbite Jam: Winter Horror** — Hosted by CubeForge Starts in 2026-12-04T19:00:00Z · Lasts 9 days 43 joined Ranked Next <https://itch.io/jam/frostbite-jam>
+- [fait] itch.io - jams à venir · ? · **Deck-Month 4** — Hosted by Internet Janitor Starts in 2026-12-01T20:00:00Z · Lasts 31 days 43 joined <https://itch.io/jam/deck-month-4>
 
 ## Jeu indé / marché
 - [fait] How To Market A Game (YouTube : How To Market A Game) · 2026-12-01 · **Steam Next Fest Canceled (Thots?)** — This is big. The Feburary 2027 Steam Next Fest has been killed. I think this is big not because of the wishlists you might lose but because VALVE is reacting t… <https://www.youtube.com/watch?v=IY59mnsl7QI>
@@ -16,6 +17,7 @@
 - [fait] How To Market A Game (YouTube : How To Market A Game) · 2026-11-30 · **Live Q&A | HTMAG Black Friday Sale Final Day** — The final day of the How To Market A Game Black Friday sale. Monday, November 30 at 8 AM Pacific (4 PM GMT). In this stream I will review any Marketing questio… <https://www.youtube.com/watch?v=7HfzB5Arq-s>
 
 ## Musique
+- [fait] KVR - top stories · 2026-12-01 · **U&I Software releases MetaSynth for Windows** — U&I Software has released MetaSynth for Windows. This is the first Windows version of its pixel-based sound design and composition application, which has run o… <https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70285>
 - [fait] Rekkerd.org · 2026-11-30 · **FREE: GRDWRP creative distortion for Reason by XTRMRAW** — XTRMRAW has announced a free creative stereo distortion effect which combines wavefolding, saturation and detailed tone shaping. The GRDWRP Rack Extension is d… <https://rekkerd.org/free-grdwrp-creative-distortion-for-reason-by-xtrmraw/>
 - [fait] Rekkerd.org · 2026-11-30 · **FREE: Beadscape Core granular effect plugin by Push and Groove** — Push and Groove has released a free granular processor that turns live audio or an internal wave oscillator into shifting textures, rhythmic fragments, and atm… <https://rekkerd.org/free-beadscape-core-granular-effect-plugin-by-push-and-groove/>
 - [fait] Rekkerd.org · 2026-11-30 · **SoundMorph Cyber Monday Giveaway: Win a Zoom H6studio** — SoundMorph has launched a giveaway in which you can win the Zoom H6studio recorder. The H6studio puts studio-grade sound in your hands. With 6 audio tracks, la… <https://rekkerd.org/soundmorph-cyber-monday-giveaway-win-a-zoom-h6studio/>
@@ -60,6 +62,10 @@
 - [fait] 80 Level · 2026-11-30 · **Cool Girl Riding The Subway In Spider-Verse-Inspired Blender Animation** — "I wanted the scene to feel dreamy and her eyes to slowly draw you in." <https://80.lv/articles/cool-girl-riding-the-subway-in-spider-verse-inspired-blender-animation/>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-01 · **Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques** — Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claud… <https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html>
+- [fait] Numerama · 2026-12-01 · **GTA 6 est pensé pour recevoir des extensions** — Contrairement à GTA 5, qui n'a jamais eu d'extensions solo, GTA 6 est pensé pour en accueillir. Rockstar Games affirme avoir développé des outils pour accélére… <https://www.numerama.com/pop-culture/2388369-gta-6-est-pense-pour-recevoir-des-extensions.html>
+- [fait] Next.ink · 2026-12-01 · **☕️ SpaceX renomme Cursor en Grok Build** — In Grok they trust. SpaceX a annoncé lundi l’unification de ses différents produits IA sous la marque Grok, ce qui se traduit par un changement d’identité pour… <https://next.ink/brief-article/spacex-renomme-cursor-en-grok-build/>
+- [fait] Next.ink · 2026-12-01 · **Google va finalement permettre de garder son historique de recherche sans entraîner son IA** — Google a voulu s’éviter bien des problèmes potentiels. L’entreprise va permettre aux utilisateurs de conserver l’historique de leurs recherches tout en refusan… <https://next.ink/271090/google-va-finalement-permettre-de-garder-son-historique-de-recherche-sans-entrainer-son-ia/>
 - [fait] Numerama · 2026-11-30 · **Panique autour de RSA-2048 : Elon Musk relance la rumeur d’un craquage par l’IA, que rien ne confirme** — La rumeur selon laquelle un grand laboratoire d'IA aurait cassé RSA-2048, l'algorithme qui protège une bonne partie des échanges sur Internet, continue d'enfle… <https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html>
 - [fait] Numerama · 2026-11-30 · **De 17 millions de lignes de code à 43 pages : la preuve de l’hypothèse de Riemann devient enfin « lisible »** — Un salarié de Google a mis en ligne sur GitHub un texte de 43 pages qui expose en langage mathématique classique la preuve de l'hypothèse de Riemann obtenue av… <https://www.numerama.com/tech/2387413-de-17-millions-de-lignes-de-code-a-43-pages-la-preuve-de-lhypothese-de-riemann-devient-enfin-lisible.html>
 - [fait] Numerama · 2026-11-30 · **Rockstar Games a dévoilé l’une des raisons pour lesquelles GTA 6 a pris autant de temps** — Les développeurs de GTA 6 ont passé énormément de temps à peaufiner les détails, notamment les animations de Jason et Lucia quand ils ont les mains pleines. <https://www.numerama.com/pop-culture/2387375-rockstar-games-a-devoile-lune-des-raisons-pour-lesquelles-gta-6-a-pris-autant-de-temps.html>
@@ -84,6 +90,7 @@
 
 ## Risques outils
 - [fait] ComfyUI - releases · 2026-12-01 · **v0.47.0** — ComfyUI v0.47.0 <https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0>
+- [avis] Forum Godot (top jour) · 2026-12-01 · **Free hit stop, camera shake and flash for Godot 4 (Hitfeel Kit Lite); full kit 40% off until Dec 2** — Hitfeel Kit Lite is free: three small game-feel components for Godot 4 (hit stop, camera shake, flash). The full Hitfeel Kit adds slow-motion dip, squash and s… <https://forum.godotengine.org/t/free-hit-stop-camera-shake-and-flash-for-godot-4-hitfeel-kit-lite-full-kit-40-off-until-dec-2/147938>
 - [avis] Forum Godot (top jour) · 2026-11-30 · **The Score wont go up** — Godot Version Godot v4.7.2.stable Question Hi, i am trying to make a basic game about catching falling potatoes for learning purposes and i'm really struggling… <https://forum.godotengine.org/t/the-score-wont-go-up/147903>
 - [avis] Forum Godot (top jour) · 2026-11-30 · **How to play second video after the first one had finished** — Godot Version 4.2.1 Question I made a game menu where when you press start it plays a video but I don’t know how to play a second one after it finishes. How do… <https://forum.godotengine.org/t/how-to-play-second-video-after-the-first-one-had-finished/147914>
 - [avis] Forum Godot (top jour) · 2026-11-30 · **Class vs Dictionary for (struct-like) data storage** — Hi! I come from C++, so I’m quite used to strong-typing and actually prefer it. That’s why when I want to store some data e.g. about an attack (Damage, Speed,… <https://forum.godotengine.org/t/class-vs-dictionary-for-struct-like-data-storage/147915>
