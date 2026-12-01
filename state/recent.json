@@ -1,246 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-11-30",
-  "title": "The Score wont go up",
-  "link": "https://forum.godotengine.org/t/the-score-wont-go-up/147903",
-  "summary": "Godot Version Godot v4.7.2.stable Question Hi, i am trying to make a basic game about catching falling potatoes for learning purposes and i'm really struggling…",
-  "at": "2026-11-30T09:48:18.333171+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-11-30",
-  "title": "Makeflow CAD v1.19.3: Free OpenCASCADE B-Rep Solid Modeling Beta for Blender 5.2",
-  "link": "https://www.blendernation.com/2026/11/30/makeflow-cad-v1-19-3-free-opencascade-b-rep-solid-modeling-beta-for-blender-5-2/",
-  "summary": "Makeflow CAD is a free Early Access extension that brings direct B-Rep solid modeling to Blender 5.2+ on Windows 64-bit, powered by OpenCASCADE. Source",
-  "at": "2026-11-30T09:48:18.333171+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Panique autour de RSA-2048 : Elon Musk relance la rumeur d’un craquage par l’IA, que rien ne confirme",
-  "link": "https://www.numerama.com/cyberguerre/2387347-panique-autour-de-rsa-2048-elon-musk-relance-la-rumeur-dun-craquage-par-lia-que-rien-ne-confirme.html",
-  "summary": "La rumeur selon laquelle un grand laboratoire d'IA aurait cassé RSA-2048, l'algorithme qui protège une bonne partie des échanges sur Internet, continue d'enfle…",
-  "at": "2026-11-30T09:48:18.333171+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "De 17 millions de lignes de code à 43 pages : la preuve de l’hypothèse de Riemann devient enfin « lisible »",
-  "link": "https://www.numerama.com/tech/2387413-de-17-millions-de-lignes-de-code-a-43-pages-la-preuve-de-lhypothese-de-riemann-devient-enfin-lisible.html",
-  "summary": "Un salarié de Google a mis en ligne sur GitHub un texte de 43 pages qui expose en langage mathématique classique la preuve de l'hypothèse de Riemann obtenue av…",
-  "at": "2026-11-30T09:48:18.333171+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Rockstar Games a dévoilé l’une des raisons pour lesquelles GTA 6 a pris autant de temps",
-  "link": "https://www.numerama.com/pop-culture/2387375-rockstar-games-a-devoile-lune-des-raisons-pour-lesquelles-gta-6-a-pris-autant-de-temps.html",
-  "summary": "Les développeurs de GTA 6 ont passé énormément de temps à peaufiner les détails, notamment les animations de Jason et Lucia quand ils ont les mains pleines.",
-  "at": "2026-11-30T09:48:18.333171+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-11-30",
-  "title": "Dans la zone euro, une adoption plus rapide de l’IA qu’aux États-Unis",
-  "link": "https://next.ink/270729/dans-la-zone-euro-une-adoption-plus-rapide-de-lia-quaux-etats-unis/",
-  "summary": "Plus de 4 actifs de la zone euro sur 10 se servent de l’IA au moins une fois par semaine pour le travail, selon la Banque centrale européenne. Une adoption rap…",
-  "at": "2026-11-30T09:48:18.333171+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-11-30",
-  "title": "How to play second video after the first one had finished",
-  "link": "https://forum.godotengine.org/t/how-to-play-second-video-after-the-first-one-had-finished/147914",
-  "summary": "Godot Version 4.2.1 Question I made a game menu where when you press start it plays a video but I don’t know how to play a second one after it finishes. How do…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-11-30",
-  "title": "Class vs Dictionary for (struct-like) data storage",
-  "link": "https://forum.godotengine.org/t/class-vs-dictionary-for-struct-like-data-storage/147915",
-  "summary": "Hi! I come from C++, so I’m quite used to strong-typing and actually prefer it. That’s why when I want to store some data e.g. about an attack (Damage, Speed,…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-11-30",
-  "title": "Sign up asking for your full name",
-  "link": "https://forum.godotengine.org/t/sign-up-asking-for-your-full-name/147916",
-  "summary": "Hi! Just a small thing, I’m assuming it’s something to do with how the forum is hosted? But I just created an account, and the first form asks me to provide my…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-11-30",
-  "title": "Edge AI in wonderland",
-  "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-  "summary": "",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "FREE: GRDWRP creative distortion for Reason by XTRMRAW",
-  "link": "https://rekkerd.org/free-grdwrp-creative-distortion-for-reason-by-xtrmraw/",
-  "summary": "XTRMRAW has announced a free creative stereo distortion effect which combines wavefolding, saturation and detailed tone shaping. The GRDWRP Rack Extension is d…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "FREE: Beadscape Core granular effect plugin by Push and Groove",
-  "link": "https://rekkerd.org/free-beadscape-core-granular-effect-plugin-by-push-and-groove/",
-  "summary": "Push and Groove has released a free granular processor that turns live audio or an internal wave oscillator into shifting textures, rhythmic fragments, and atm…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "SoundMorph Cyber Monday Giveaway: Win a Zoom H6studio",
-  "link": "https://rekkerd.org/soundmorph-cyber-monday-giveaway-win-a-zoom-h6studio/",
-  "summary": "SoundMorph has launched a giveaway in which you can win the Zoom H6studio recorder. The H6studio puts studio-grade sound in your hands. With 6 audio tracks, la…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Quand sera disponible le Spotify Wrapped 2026 ?",
-  "link": "https://www.numerama.com/pop-culture/2387733-quand-sera-disponible-le-spotify-wrapped-2026.html",
-  "summary": "Tous les ans, Spotify propose une rétrospective de l'année dans son application. Après Deezer le 30 novembre et probablement Apple Music le 1er décembre, Spoti…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Attention, GTA 6 dévore l’autonomie de la manette PS5",
-  "link": "https://www.numerama.com/pop-culture/2387583-attention-gta-6-devore-lautonomie-de-la-manette-ps5.html",
-  "summary": "Rockstar Games a décidé de pousser les curseurs de l'immersion à fond sur la version PS5 de GTA 6, grâce aux technologies embarquées dans la DualSense. Attenti…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? Des chercheurs de premier plan s’unissent",
-  "link": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-des-chercheurs-de-premier-plan-sunissent.html",
-  "summary": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'é…",
-  "at": "2026-11-30T11:58:11.940941+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-11-30",
-  "title": "Ancient Egypt Decal Pack: 50 Relief Designs for Blender",
-  "link": "https://www.blendernation.com/2026/11/30/ancient-egypt-decal-pack-50-relief-designs-for-blender/",
-  "summary": "3D Tudor released the Ancient Egypt Decal Pack, a library of 50 Egyptian-inspired relief designs for Blender, with PNG maps and example scenes for an obelisk,…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-11-30",
-  "title": "CD Projekt Red's Witcher IP experiences 44% revenue growth in Q3",
-  "link": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
-  "summary": "While CD Projekt Red saw drops in both sales revenue and net profit during its third quarter, the developer recorded a 44% increase in game revenue for The Wit…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-11-30",
-  "title": "AutoFA: Towards Targeted AI Improvement",
-  "link": "https://huggingface.co/blog/nvidia/autofa",
-  "summary": "",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "Warsaw Wave updates Revolt Patchable Synth to v1.1",
-  "link": "https://rekkerd.org/warsaw-wave-updates-revolt-patchable-synth-to-v1-1/",
-  "summary": "Warsaw Wave has released an update to its software synthesizer for Windows, macOS and Linux (VST3, AU, LV2 and standalone). Version 1.1 of Revolt Patchable Syn…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "Anode Labs releases Mecate virtual string machine instrument",
-  "link": "https://rekkerd.org/anode-labs-releases-mecate-virtual-string-machine-instrument/",
-  "summary": "Anode Labs has announced the release of a circuit modeled string machine instrument for Windows, macOS, Linux and iPad. A 1970s Italian string machine: cello,…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "FREE: Sinnah 2.0 virtual synthesizer by NUSofting (VST3/AU)",
-  "link": "https://rekkerd.org/free-sinnah-2-0-virtual-synthesizer-by-nusofting-vst3-au/",
-  "summary": "NUSofting has released an update to its free virtual hybrid synthesizer instrument. Version 2.0 of Sinnah improves CPU usage, corrects tuning and effect times…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-11-30",
-  "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-  "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-  "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspa…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-11-30",
-  "title": "Les ordinateurs ne savent pas bien compter, et ça perturbe les IA génératives",
-  "link": "https://next.ink/270755/les-ordinateurs-ne-savent-pas-bien-compter-et-ca-perturbe-les-ia-generatives/",
-  "summary": "Même avec toute la meilleure volonté du monde, les réponses des IA ont une part d’aléatoire. Ce n’est (pour une fois) pas entièrement de leur faute, mais celle…",
-  "at": "2026-11-30T14:22:10.519101+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "fait",
   "src": "ComfyUI - releases",
   "date": "2026-12-01",
@@ -948,5 +708,325 @@
   "link": "https://itch.io/jam/improve-my-game-jam-48",
   "summary": "Hosted by anomrac21 Starts in 2026-12-11T04:00:00Z · Lasts 15 days 40 joined Ranked Next",
   "at": "2026-12-01T11:10:26.079219+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI - news",
+  "date": "2026-12-01",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "link": "https://openai.com/index/openai-aws-reinvent-2026",
+  "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "Game Developer",
+  "date": "2026-12-01",
+  "title": "Valve cancels upcoming Steam Next Fest, promises submission improvements after flood of AI-made games",
+  "link": "https://www.gamedeveloper.com/pc/valve-cancels-february-2027-steam-next-fest-to-make-improvements",
+  "summary": "Valve's problems with Steam overcrowding are pushing the company to cancel February's Steam Next-Fest as it explores solutions.",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-01",
+  "title": "How do i detect bools?",
+  "link": "https://forum.godotengine.org/t/how-do-i-detect-bools/147946",
+  "summary": "Godot Version 4.7.2 Question Hello i was wondering how do I detect if bool is just been deactivated like how Input.is_just_release_action() work. I’m doing a c…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-01",
+  "title": "queue_free not working",
+  "link": "https://forum.godotengine.org/t/queue-free-not-working/147958",
+  "summary": "Godot Version 4.6.2 Question I am making a game where you have to click tiles and I need to delete the tiles (StaticBody2Ds) after they have been clicked but q…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-01",
+  "title": "How to change properties of buttons generated via script",
+  "link": "https://forum.godotengine.org/t/how-to-change-properties-of-buttons-generated-via-script/147957",
+  "summary": "Godot Version 4.7 Question I am creating a bunch of buttons via script, and connecting them to a function when pressed. What I cannot understand is how to chan…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-01",
+  "title": "The TZUSOO Way: Blender.org User Story on creatures that become living sculptures",
+  "link": "https://www.blendernation.com/2026/12/01/the-tzusoo-way-blender-org-user-story-on-creatures-that-become-living-sculptures/",
+  "summary": "In the latest official User Story on Blender.org, artist and Studio Princess Computer founder TZUSOO talks about Agarmon Encyclopedia, a project in which creat…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-01",
+  "title": "Free DLSS 5 Linker in Blender Viewport",
+  "link": "https://www.blendernation.com/2026/12/01/free-dlss-5-linker-in-blender-viewport/",
+  "summary": "DLSS 5 Linker is a free Blender add-on that shows a scene with NVIDIA's DLSS 5 applied live in the viewport and in final renders. DLSS 5 is NVIDIA's neural ren…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-01",
+  "title": "Blender Gets New Node-Based Multiphysics Simulation Framework",
+  "link": "https://80.lv/articles/blender-gets-new-node-based-multiphysics-simulation-framework/",
+  "summary": "From fire, water, and smoke to cloth and rigid bodies, Flo-Dynamics can handle a variety of GPU-powered simulations.",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-01",
+  "title": "How to Create Hologram Effects in Unity URP with Shader Graph",
+  "link": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/",
+  "summary": "Kaz Chang shared the workflow behind two hologram effects made in Unity URP using Shader Graph, showing procedural techniques and an approach to creating custo…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-01",
+  "title": "Creating a Mystical Mushroom Tree in Unreal Engine 5",
+  "link": "https://80.lv/articles/creating-a-mystical-mushroom-tree-in-unreal-engine-5/",
+  "summary": "Ilya Stogov explained his workflow for developing Inlightan, a unique-looking magical mushroom tree with an interesting organic look. By combining the big-medi…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "YouTube - blog officiel",
+  "date": "2026-12-01",
+  "title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
+  "link": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+  "summary": "See the creators, songs, Shorts audio, podcasts, and trending topics that defined YouTube in the U.S. in 2026, from Grand Theft Auto VI to the FIFA World Cup.",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "YouTube - blog officiel",
+  "date": "2026-12-01",
+  "title": "YouTube Recap 2026 is here",
+  "link": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+  "summary": "Explore your 2026 YouTube Recap with new trivia cards and a six-year scrapbook. See your top fan status and compare stats. Check your personal recap now.",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-01",
+  "title": "OT Audio updates all plugins – incl. 7-day trial for every paid plugin",
+  "link": "https://www.kvraudio.com/news/ot-audio-updates-all-plugins-incl-7-day-trial-for-every-paid-plugin-70306?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70306",
+  "summary": "OT Audio has updated its whole plugin range for Windows and macOS. Every paid plugin now comes with a free 7-day trial: the trial is the full plugin, every fea…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-01",
+  "title": "NightFin releases Palm Life PL-86 2.0 - 80s reverb with a tape deck built in (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/nightfin-releases-palm-life-pl-86-2-0---80s-reverb-with-a-tape-deck-built-in-au-and-vst3-70303?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70303",
+  "summary": "NightFin has released version 2.0 of Palm Life PL-86 . Palm Life PL-86 is an 80s reverb for Windows and macOS: big rooms and plates that can then be run throug…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Hugging Face - blog",
+  "date": "2026-12-01",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+  "summary": "",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-01",
+  "title": "Quoting Josh Dunsterville",
+  "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+  "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI,…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-01",
+  "title": "Sinnah 2.0 brings VST3 and native Apple Silicon support to NUSofting’s FREE synth",
+  "link": "https://bedroomproducersblog.com/2026/12/01/sinnah-2-0/",
+  "summary": "A resonant delay network takes the place of a conventional resonant filter in Sinnah, NUSofting’s free hybrid synthesizer. Version 2.0 brings VST3 support for…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-01",
+  "title": "BEADSCAPE CORE brings Mutable Instruments Beads to your DAW as a FREE granular effect",
+  "link": "https://bedroomproducersblog.com/2026/12/01/beadscape-core-free/",
+  "summary": "Mutable Instruments’ Beads granular engine has made its way into a free DAW effect with BEADSCAPE CORE from Push and Groove. The plugin adapts the Eurorack mod…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-01",
+  "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+  "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+  "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-01",
+  "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+  "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+  "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related co…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-01",
+  "title": "Même la bande-son de GTA 6 entre dans l’histoire avec un nouveau record",
+  "link": "https://www.numerama.com/pop-culture/2389041-meme-la-bande-son-de-gta-6-entre-dans-lhistoire-avec-un-nouveau-record.html",
+  "summary": "GTA 6 vient de sortir ce 19 novembre. L'album officiel du jeu, qui rassemble plusieurs artistes associés à sa bande-son, s'est déjà hissé au sommet du classeme…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-01",
+  "title": "Quatre ans d’IA générative : d’une « démo maladroite » à l’omniprésence",
+  "link": "https://next.ink/271372/quatre-ans-dia-generative-dune-demo-maladroite-a-lomnipresence/",
+  "summary": "Quatre ans seulement, c’est hier à l’échelle d’une vie. Et pourtant, c’est le temps qui nous sépare du lancement de ChatGPT et de l’arrivée massive des IA géné…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-01",
+  "title": "Évolution de l’IA : OpenAI veut de l’auto-régulation, Anthropic milite pour une loi",
+  "link": "https://next.ink/271385/evolution-de-lia-openai-veut-de-lauto-regulation-anthropic-milite-pour-une-loi/",
+  "summary": "Anthropic et OpenAI appellent de nouveau à prendre garde au développement des IA génératives, notamment face au risque d’une IA capable de s’améliorer elle-mêm…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-01",
+  "title": "Crypto post-quantique : Anthropic publie une attaque théorique, sans réel danger",
+  "link": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/",
+  "summary": "L’entreprise d’IA générative a mis en ligne plusieurs articles scientifiques concernant l’attaque de méthodes de chiffrement post-quantique. Générés en utilisa…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "Creator Insider (YouTube : Creator Insider)",
+  "date": "2026-12-01",
+  "title": "YouTube Recap 2026 is here!",
+  "link": "https://www.youtube.com/watch?v=KSFzAy8WwlM",
+  "summary": "YouTube Recap is YouTube’s annual celebration of… YOU. Every side of you on YouTube - all your interests, fandoms, creators, music, all brought to life in an i…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "Creator Insider (YouTube : Creator Insider)",
+  "date": "2026-12-01",
+  "title": "YouTube Recap is here!",
+  "link": "https://www.youtube.com/shorts/iCsnRVEqcZo",
+  "summary": "YouTube Recap 2026 is here! It’s YouTube’s annual celebration of… YOU. Every side of you on YouTube - all your interests, fandoms, creators, music, all brought…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-01",
+  "title": "Your AI Agent Recommended a Ghost Product | Decision Point: A game for Postgres",
+  "link": "https://www.youtube.com/shorts/S8F53Oi3St0",
+  "summary": "Your AI shopping agent just recommended a discontinued product. What do you investigate first? ▶ Play Decision Point: https://aka.ms/decision-point/play Bad da…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-01",
+  "title": "A season on the farm with AI",
+  "link": "https://www.youtube.com/shorts/v7nvfb1sAMA",
+  "summary": "Martina Wanis is a biologist from Vienna who grows sweet potatoes in Slovenia. This year, she took Claude along for the whole season.",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-01",
+  "title": "How AI is being used in medical research",
+  "link": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+  "summary": "At the Garvan Institute of Medical Research in Sydney, scientists are working with Claude to try to understand what causes disease and turn what they learn int…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-01",
+  "title": "Comfy Desktop 1.2: Open Source Models",
+  "link": "https://www.youtube.com/watch?v=6rfb8K0oasI",
+  "summary": "Join Comfy's Purz live as he explores the latest open source models in Comfy Desktop 1.2, from a fresh install to images, video and 3D running locally on your…",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "WINTER BOB GAME JAM 2026",
+  "link": "https://itch.io/jam/bob-game-jam-2026",
+  "summary": "Hosted by EHG | bob studios Starts in 2026-12-19T18:00:00Z · Lasts 7 days 40 joined Ranked",
+  "at": "2026-12-01T17:19:43.316366+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Pirate Software - Game Jam 20",
+  "link": "https://itch.io/jam/pirate",
+  "summary": "Hosted by Pirate Software Starts in 2027-01-17T23:48:06Z · Lasts 14 days 39 joined Ranked Next",
+  "at": "2026-12-01T17:19:43.316366+00:00"
  }
 ]
