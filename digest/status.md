@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-01 19:39 UTC
+Run : 2026-12-01 21:56 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,11 +12,11 @@ Run : 2026-12-01 19:39 UTC
 | OpenAI - news | OK | 1434 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 6 | 0 |
-| Forum Godot (top jour) | OK | 16 | 2 |
+| Hacker News - front page | OK | 7 | 0 |
+| Forum Godot (top jour) | OK | 17 | 2 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
-| GamesIndustry.biz | OK | 100 | 1 |
+| GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
@@ -26,12 +26,12 @@ Run : 2026-12-01 19:39 UTC
 | Google DeepMind - blog | OK | 100 | 0 |
 | GitHub - blog | OK | 10 | 0 |
 | GitHub - changelog | OK | 10 | 0 |
-| NVIDIA - developer blog | OK | 100 | 1 |
-| ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
+| NVIDIA - developer blog | OK | 100 | 2 |
+| ComfyUI - blog | OK | 20 | 1 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
-| GameDiscoverCo | OK | 20 | 1 |
+| GameDiscoverCo | OK | 20 | 0 |
 | itch.io - blog | OK | 530 | 0 |
 | OBS - releases | OK | 10 | 0 |
 | Audacity - releases | OK | 10 | 0 |
@@ -40,8 +40,8 @@ Run : 2026-12-01 19:39 UTC
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
 | Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 0 |
-| Ars Technica | OK | 20 | 1 |
-| The Verge - IA | OK | 10 | 1 |
+| Ars Technica | OK | 20 | 2 |
+| The Verge - IA | OK | 10 | 2 |
 | Numerama | OK | 15 | 0 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
@@ -58,7 +58,7 @@ Run : 2026-12-01 19:39 UTC
 | Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
 | Google (YouTube : Google) | OK | 15 | 0 |
 | Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
-| NVIDIA (YouTube : NVIDIA) | OK | 15 | 1 |
+| NVIDIA (YouTube : NVIDIA) | OK | 15 | 3 |
 | NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-01 19:39 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 15 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | ERREUR : 429 Client Error: Too Many Requests for url: https://itch.io/jams/upcoming | 0 | 0 |
+| itch.io - jams à venir | OK | 51 | 3 |
