@@ -1,715 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-12-01",
-  "title": "v0.47.0",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0",
-  "summary": "ComfyUI v0.47.0",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google - AI blog",
-  "date": "2026-11-30",
-  "title": "How agents are reshaping software engineering",
-  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-  "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google - AI blog",
-  "date": "2026-11-30",
-  "title": "We're rolling out a new model training control for Search Services History.",
-  "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-  "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-11-30",
-  "title": "CrowdGPT – A Collaboratively Trained AI",
-  "link": "https://www.crowdgpt.net/",
-  "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 400 # Comments: 148",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-11-30",
-  "title": "MetaHuman for Blender: a free add-on with a live MetaHuman face and body rig",
-  "link": "https://www.blendernation.com/2026/11/30/metahuman-for-blender-a-free-add-on-with-a-live-metahuman-face-and-body-rig/",
-  "summary": "MetaHuman for Blender is a free, open-source add-on from Ken that brings MetaHumans from Unreal Engine 5 into Blender with their rigs working. You can animate…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-11-30",
-  "title": "METATAILOR 3.0 Wants to Make Skin Weighting 3D Clothes a Thing of the Past",
-  "link": "https://80.lv/articles/metatailor-3-0-wants-to-make-skin-weighting-3d-clothes-a-thing-of-the-past/",
-  "summary": "Launching today, the METATAILOR 3.0 update introduces the Real-time Rigidity Brush for armor and hard-surface parts, physics painting, faster clothing layers,…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-11-30",
-  "title": "The Free Hollow Knight: Silksong Expansion, Sea of Sorrow, Is Coming in December",
-  "link": "https://80.lv/articles/the-free-hollow-knight-silksong-expansion-sea-of-sorrow-is-coming-in-december/",
-  "summary": "\"An expansion unlike any we've done before,\" Team Cherry co-director William Pellen said in a special presentation.",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-11-30",
-  "title": "Cool Girl Riding The Subway In Spider-Verse-Inspired Blender Animation",
-  "link": "https://80.lv/articles/cool-girl-riding-the-subway-in-spider-verse-inspired-blender-animation/",
-  "summary": "\"I wanted the scene to feel dreamy and her eyes to slowly draw you in.\"",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-11-30",
-  "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-  "link": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-  "summary": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week. Read more",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-11-30",
-  "title": "Warsaw Wave updates Revolt Patchable Synth to v1.1",
-  "link": "https://www.kvraudio.com/news/warsaw-wave-updates-revolt-patchable-synth-to-v1-1-70283?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70283",
-  "summary": "Warsaw Wave has updated Revolt Patchable Synth to v1.1, expanding its software synthesizer with new oscillator wave shaping, two modulators, two effects and a…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-11-30",
-  "title": "MeldaProduction Cyber Monday Sales: MTurboBundle and MUsingBundle for €149",
-  "link": "https://www.kvraudio.com/news/meldaproduction-cyber-monday-sales-mturbobundle-and-musingbundle-for-149-70237?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70237",
-  "summary": "MeldaProduction has started its Cyber Monday Sales , which run from 30 November to 6 December 2026. Two temporary bundles, MTurboBundle and MUsingBundle , are…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-11-30",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "summary": "",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-11-30",
-  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-  "link": "https://huggingface.co/blog/allenai/olmicro",
-  "summary": "",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - blog",
-  "date": "2026-11-30",
-  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-  "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-  "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot cod…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - blog",
-  "date": "2026-11-30",
-  "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-  "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-  "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about ado…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-11-30",
-  "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-  "link": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-  "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-11-30",
-  "title": "Automation and more in GitHub Copilot for JetBrains",
-  "link": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-  "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and ch…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA - developer blog",
-  "date": "2026-11-30",
-  "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Specialized Computer-Use Agents",
-  "link": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/",
-  "summary": "Train Nemotron 3.5 Super VL on a browser workflow with NeMo Gym and NeMo RL, then measure where its behavior changes Computer-use agents must understand what i…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-11-30",
-  "title": "Week Progress",
-  "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-  "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-11-30",
-  "title": "Get Excite Audio’s Bloom Palette Object Lite found-sound instrument for FREE",
-  "link": "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/",
-  "summary": "Signing up for Plugin Boutique’s Beat Challenge gets you Bloom Palette Object Lite for free. It’s a sample-based instrument from Excite Audio built around ever…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-11-30",
-  "title": "The Crow Hill Company releases GUM, a plugin with 128 free instruments",
-  "link": "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/",
-  "summary": "The Crow Hill Company has released GUM, a plugin containing 128 free instruments. The Crow Hill Company (Pedal Bass, Harmonic Piano, and Vintage String Synth)…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-11-30",
-  "title": "Fracture Sounds releases Blueprint: String Chords, a FREE chamber strings ensemble for Kontakt Player",
-  "link": "https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/",
-  "summary": "Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble for Kontakt Player. The Blueprint series has already given us m…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "UJAM Cyber Monday Bonus: Get Baby Audio’s Spaced Out & TAIP with a purchase",
-  "link": "https://rekkerd.org/ujam-cyber-monday-bonus-get-baby-audios-spaced-out-taip-with-a-purchase/",
-  "summary": "UJAM has announced a bonus as part of its Cyber Monday promotion, offering customers two of Baby Audio’s plugins with a purchase. Lower tiers plus free stuff f…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "FREE: 2Rule TugGlicento glitch and multi-effect plugin updated to v4.0",
-  "link": "https://rekkerd.org/free-2rule-tugglicento-glitch-and-multi-effect-plugin-updated-to-v4-0/",
-  "summary": "2Rule has released an update to its audio plugin that splits the signal into 5 lines, each with its own filter, step sequencer and effect. Version 4.0 of the T…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-11-30",
-  "title": "Last Chance: Spark 2 sound library FREE with a purchase at SoundMorph",
-  "link": "https://rekkerd.org/soundmoprh-spark-2-electricity-sound-fx-library/",
-  "summary": "Today is the last chance to get the upcoming Spark 2 sound library for free with any purchase at the SoundMorph store. Last year, Bryan Leach and I created the…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-11-30",
-  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-  "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-  "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-11-30",
-  "title": "Amazon takes another shot at productivity software, this time with AI agents",
-  "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-  "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-11-30",
-  "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-  "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-  "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-11-30",
-  "title": "Anthropic says its AI hasn’t broken current encryption standards",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-  "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" foll…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-11-30",
-  "title": "The College Board says SAT test taker data was breached with help from AI",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-  "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Ad…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-11-30",
-  "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-  "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information throu…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Essai BMW i3 : la nouvelle Série 3 électrique vaut-elle ses 10 000 € de plus qu’une Tesla Model 3 ?",
-  "link": "https://www.numerama.com/vroom/2385537-essai-bmw-i3-la-nouvelle-serie-3-electrique-vaut-elle-ses-10-000-e-de-plus-quune-tesla-model-3.html",
-  "summary": "La BMW i3 est la première Série 3 100 % électrique. Elle annonce jusqu'à 912 km d'autonomie WLTP et démarre à 59 900 €. Sur le papier, elle se classerait bien…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
-  "link": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
-  "summary": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-11-30",
-  "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
-  "link": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
-  "summary": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'é…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-11-30",
-  "title": "☕️ Flock : partenariat de Stockholm entre presse et IA",
-  "link": "https://next.ink/brief-article/flock-partenariat-de-stockholm-entre-presse-et-ia/",
-  "summary": "La fin de vie pour la presse ressemble-t-elle à une sédation profonde et indolore ? Une solution à un problème insoluble qui ne manquera pas de cachets.",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-11-30",
-  "title": "IA dans les soins : la CNIL et la HAS joignent leurs forces dans un guide",
-  "link": "https://next.ink/270779/ia-dans-les-soins-la-cnil-et-la-has-joignent-leurs-forces-dans-un-guide/",
-  "summary": "Le 27 novembre 2026, la Haute Autorité de santé (HAS) et la CNIL ont publié un guide commun sur l’usage des systèmes d’intelligence artificielle dans les soins…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-11-30",
-  "title": "☕️ Google veut faire évoluer son moteur de recherche vers un agent IA personnel",
-  "link": "https://next.ink/brief-article/google-veut-faire-evoluer-son-moteur-de-recherche-vers-un-agent-ia-personnel/",
-  "summary": "Sa domination sur le marché du moteur de recherche étant remise en question depuis l’arrivée des chatbots IA puis des agents IA, l’entreprise de Mountain View…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "Steamworks Development (annonces Valve)",
-  "date": "2026-11-30",
-  "title": "An update on February 2027 Next Fest",
-  "link": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392",
-  "summary": "The goal of Steam Next Fest is is to help players discover their next favorite upcoming game and help developers connect with an audience as they prepare for l…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-11-30",
-  "title": "4 years of ChatGPT",
-  "link": "https://www.youtube.com/watch?v=S01Brt-Svdw",
-  "summary": "",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "Creator Insider (YouTube : Creator Insider)",
-  "date": "2026-11-30",
-  "title": "New! Ask YouTube on Live Streams",
-  "link": "https://www.youtube.com/shorts/Gj6WTrCSSGI",
-  "summary": "With Ask YouTube on live streams, tap the “Spark” icon for a quick recap of recent moments based on where you are in the live stream. You can also follow up to…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-11-30",
-  "title": "Post-Train NVIDIA Nemotron 3.5 Super VL for Computer Use",
-  "link": "https://www.youtube.com/watch?v=wYLNSJ9vt64",
-  "summary": "Teach a computer-use agent to find customer records and submit support requests. This tutorial shows how to post-train NVIDIA Nemotron 3.5 Super VL with NeMo G…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face (YouTube : Hugging Face)",
-  "date": "2026-11-30",
-  "title": "Hugging Face Journal Club: Idea basins and how agents explore ideas",
-  "link": "https://www.youtube.com/watch?v=mjCzwfAA7uo",
-  "summary": "The Hugging Face research team discuss one of the most useful concepts in understanding multi-agent / swarm systems today: idea basins. Based on the following…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Runway (YouTube : Runway)",
-  "date": "2026-11-30",
-  "title": "How to Make Realistic AI Videos (Seedance 2.5)",
-  "link": "https://www.youtube.com/watch?v=BOk4ltxJGHc",
-  "summary": "Try Runway: https://app.runwayml.com AI shots can look realistic on their own and still fall apart the moment you cut them together. This is the filmmaking pro…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-11-30",
-  "title": "Starting a company with Claude",
-  "link": "https://www.youtube.com/shorts/K2IxihMHFZ8",
-  "summary": "Before you build your startup, ask Claude to argue against it. Our founder’s playbook splits building a startup into four stages: idea, MVP, launch, and scale.…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-11-30",
-  "title": "From 3D blockout to roller skating video.",
-  "link": "https://www.youtube.com/shorts/jVMXZK_I8Vg",
-  "summary": "Generated in ComfyUI using a 3D blockout as a reference. To try this workflow: https://links.comfy.org/4A9ycOG",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "How To Market A Game (YouTube : How To Market A Game)",
-  "date": "2026-12-01",
-  "title": "Steam Next Fest Canceled (Thots?)",
-  "link": "https://www.youtube.com/watch?v=IY59mnsl7QI",
-  "summary": "This is big. The Feburary 2027 Steam Next Fest has been killed. I think this is big not because of the wishlists you might lose but because VALVE is reacting t…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "How To Market A Game (YouTube : How To Market A Game)",
-  "date": "2026-11-30",
-  "title": "Live Q&A | HTMAG Black Friday Sale Final Day",
-  "link": "https://www.youtube.com/watch?v=7HfzB5Arq-s",
-  "summary": "The final day of the How To Market A Game Black Friday sale. Monday, November 30 at 8 AM Pacific (4 PM GMT). In this stream I will review any Marketing questio…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "YouTube Creators (YouTube : @youtubecreators)",
-  "date": "2026-11-30",
-  "title": "Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar",
-  "link": "https://www.youtube.com/watch?v=ByrpGU5_6Qc",
-  "summary": "Get started with Effect Maker at https://effects.youtube.com Try out the Ice Cream Party effect by ‪‪‪@cloves_ar here: https://youtube.com/effect/6ac004e5-0000…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "Updates From YouTube (YouTube : Updates From YouTube)",
-  "date": "2026-11-30",
-  "title": "@GaspardG on Why Creators Need Financial Access",
-  "link": "https://www.youtube.com/shorts/z2DprIKevng",
-  "summary": "Creators are building an entire industry and deserve access to financing and representation. @GaspardG makes the case for why @youtubecreators need a seat at t…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Creatively Weird Jam (2)",
-  "link": "https://itch.io/jam/creatively-weird-jam-2",
-  "summary": "Hosted by Iceglobe System Starts in 2026-12-01T17:04:08Z · Lasts 11 days 50 joined",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Precision OST Jam #3 🎯🎵",
-  "link": "https://itch.io/jam/precision-ost-jam-3",
-  "summary": "Hosted by JacoRen Starts in 2026-12-01T19:00:00Z · Lasts 7 days 48 joined Ranked",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "TOY BOX JAM 2026",
-  "link": "https://itch.io/jam/toy-box-jam-2026",
-  "summary": "Hosted by ThatTomHall Starts in 2026-12-18T20:00:00Z · Lasts 16 days 47 joined Featured 🎮⚡ Z4597 ANNUAL GAME JAM 2027⚡🎮 Hosted by Z4597 Starts in 2027-07-09T05…",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "2027 Annual Jam",
-  "link": "https://itch.io/jam/2027-annual-jam",
-  "summary": "Hosted by Infiland Starts in 2026-12-31T23:00:00Z · Lasts 364 days 44 joined Ranked",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Frostbite Jam: Winter Horror",
-  "link": "https://itch.io/jam/frostbite-jam",
-  "summary": "Hosted by CubeForge Starts in 2026-12-04T19:00:00Z · Lasts 9 days 43 joined Ranked Next",
-  "at": "2026-12-01T06:46:10.291318+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-01",
-  "title": "Free hit stop, camera shake and flash for Godot 4 (Hitfeel Kit Lite); full kit 40% off until Dec 2",
-  "link": "https://forum.godotengine.org/t/free-hit-stop-camera-shake-and-flash-for-godot-4-hitfeel-kit-lite-full-kit-40-off-until-dec-2/147938",
-  "summary": "Hitfeel Kit Lite is free: three small game-feel components for Godot 4 (hit stop, camera shake, flash). The full Hitfeel Kit adds slow-motion dip, squash and s…",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-01",
-  "title": "U&I Software releases MetaSynth for Windows",
-  "link": "https://www.kvraudio.com/news/u-and-i-software-releases-metasynth-for-windows-70285?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70285",
-  "summary": "U&I Software has released MetaSynth for Windows. This is the first Windows version of its pixel-based sound design and composition application, which has run o…",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-01",
-  "title": "Après les rumeurs de craquage de RSA, l’IA Claude a découvert une attaque sur les standards post-quantiques",
-  "link": "https://www.numerama.com/tech/2388373-apres-les-rumeurs-de-craquage-de-rsa-lia-claude-a-decouvert-une-attaque-sur-les-standards-post-quantiques.html",
-  "summary": "Anthropic a publié quatre articles théoriques sur la cryptographie par réseaux euclidiens, dont un algorithme quantique trouvé par une version interne de Claud…",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-01",
-  "title": "GTA 6 est pensé pour recevoir des extensions",
-  "link": "https://www.numerama.com/pop-culture/2388369-gta-6-est-pense-pour-recevoir-des-extensions.html",
-  "summary": "Contrairement à GTA 5, qui n'a jamais eu d'extensions solo, GTA 6 est pensé pour en accueillir. Rockstar Games affirme avoir développé des outils pour accélére…",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-01",
-  "title": "☕️ SpaceX renomme Cursor en Grok Build",
-  "link": "https://next.ink/brief-article/spacex-renomme-cursor-en-grok-build/",
-  "summary": "In Grok they trust. SpaceX a annoncé lundi l’unification de ses différents produits IA sous la marque Grok, ce qui se traduit par un changement d’identité pour…",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-01",
-  "title": "Google va finalement permettre de garder son historique de recherche sans entraîner son IA",
-  "link": "https://next.ink/271090/google-va-finalement-permettre-de-garder-son-historique-de-recherche-sans-entrainer-son-ia/",
-  "summary": "Google a voulu s’éviter bien des problèmes potentiels. L’entreprise va permettre aux utilisateurs de conserver l’historique de leurs recherches tout en refusan…",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Deck-Month 4",
-  "link": "https://itch.io/jam/deck-month-4",
-  "summary": "Hosted by Internet Janitor Starts in 2026-12-01T20:00:00Z · Lasts 31 days 43 joined",
-  "at": "2026-12-01T08:59:48.536017+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-01",
-  "title": "You'll Want to Live Inside This Peaceful Blender Animation",
-  "link": "https://80.lv/articles/you-ll-want-to-live-inside-this-peaceful-blender-animation/",
-  "summary": "Daniel Abrams is back with another masterpiece and a breakdown of how he made it.",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-01",
-  "title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
-  "link": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
-  "summary": "French indie developer Runes Studio has received a €2m investment to support it taking an ownership stake of its pipeline of upcoming projects, with a view to…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-01",
-  "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
-  "link": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
-  "summary": "Valve cancelled February 2027's Steam Next Fest due to a \"substantial increase in games and related content\", which has caused delays in its submission and rev…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-01",
-  "title": "FREE: BPB Microspace reverb effect plugin by Bedroom Producers Blog",
-  "link": "https://rekkerd.org/free-bpb-microspace-reverb-effect-plugin-by-bedroom-producers-blog/",
-  "summary": "Bedroom Producers Blog has released a free reverb plugin for Windows and macOS. Microspace features all 16 reverb modes from the Microverb II, a late ’80s 16-b…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-01",
-  "title": "Carbon Fiber Plugins releases Pyromaniac multi-algorithm distortion & saturation plugin",
-  "link": "https://rekkerd.org/carbon-fiber-plugins-releases-pyromaniac-multi-algorithm-distortion-saturation-plugin/",
-  "summary": "Carbon Fiber Plugins has announced the release of a multi-algorithm distortion, saturation, and sonic destruction effect plugin for Windows, macOS, and Linux.…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-01",
-  "title": "Star Wars Starfighter : première image, date de sortie, casting… tout savoir sur le film avec Ryan Gosling",
-  "link": "https://www.numerama.com/pop-culture/2048963-star-wars-starfighter-date-de-sortie-histoire-casting-tout-savoir-sur-le-film-avec-ryan-gosling.html",
-  "summary": "Star Wars: Starfighter a enfin sa première bande-annonce. Mise en ligne par Lucasfilm le 30 novembre 2026, elle présente Kade Auberon, le personnage de Ryan Go…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-01",
-  "title": "« Slopaganda » : pourquoi ce mot sur la propagande bâclée par IA a été choisi par Oxford pour résumer 2026",
-  "link": "https://www.numerama.com/tech/2388705-slopaganda-pourquoi-ce-mot-sur-la-propagande-baclee-par-ia-a-ete-choisi-par-oxford-pour-resumer-2026.html",
-  "summary": "Oxford University Press a désigné « slopaganda » comme mot de l'année ce mardi 1er décembre 2026. Un terme qui désigne la propagande bâclée produite par l'IA g…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-01",
-  "title": "Un résultat « galactique » : qu’est-ce que l’attaque quantique d’Anthropic prouve réellement ?",
-  "link": "https://www.numerama.com/cyberguerre/2388409-un-resultat-galactique-quest-ce-que-lattaque-quantique-danthropic-prouve-reellement.html",
-  "summary": "Anthropic a publié un algorithme quantique capable, en théorie, de s'attaquer aux nouveaux standards de chiffrement. En pratique, il reste inutilisable, et ses…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-01",
-  "title": "☕️ Après quatre ans, Free Pro obtient sa qualification SecNumCloud 3.2 de l’ANSSI",
-  "link": "https://next.ink/brief-article/apres-quatre-ans-free-pro-obtient-sa-qualification-secnumcloud-3-2-de-lanssi/",
-  "summary": "Dans un communiqué, iliad annonce que sa branche Free Pro « obtient ce jour la qualification SecNumCloud 3.2, délivrée par l’Agence nationale de la sécurité de…",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Improve My Game Jam 48",
-  "link": "https://itch.io/jam/improve-my-game-jam-48",
-  "summary": "Hosted by anomrac21 Starts in 2026-12-11T04:00:00Z · Lasts 15 days 40 joined Ranked Next",
-  "at": "2026-12-01T11:10:26.079219+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "fait",
   "src": "OpenAI - news",
@@ -1288,5 +578,315 @@
   "link": "https://itch.io/jam/opengameartorgs-winter-game-jam-2027",
   "summary": "Hosted by with the love studios Starts in 2027-01-01T06:00:00Z · Lasts 30 days 38 joined Ranked Next",
   "at": "2026-12-01T21:56:05.017306+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI - releases",
+  "date": "2026-12-02",
+  "title": "v0.47.1",
+  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1",
+  "summary": "ComfyUI v0.47.1",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-02",
+  "title": "Code-driven AI illustrations are more useful than images from image models",
+  "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 305 # Comm…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-02",
+  "title": "Mesh Saver: A free Blender add-on to improve the game development workflow",
+  "link": "https://forum.godotengine.org/t/mesh-saver-a-free-blender-add-on-to-improve-the-game-development-workflow/147987",
+  "summary": "Hello, everyone! This time, I’d like to introduce a free Blender add-on that we’ve just released. It’s called Mesh Saver , and it’s a great tool for improving…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-01",
+  "title": "Last day, 40% off: Ember VFX 3D for Godot 4 (36 fire, magic and explosion effects); free Lite to try",
+  "link": "https://forum.godotengine.org/t/last-day-40-off-ember-vfx-3d-for-godot-4-36-fire-magic-and-explosion-effects-free-lite-to-try/147979",
+  "summary": "My Black Friday sale ends tonight at 19:00 Copenhagen time: Ember VFX 3D is 40% off. It has 36 fire, magic and explosion effects as plain GPUParticles3D scenes…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-02",
+  "title": "Switching IK pose smoothly",
+  "link": "https://forum.godotengine.org/t/switching-ik-pose-smoothly/147984",
+  "summary": "Godot Version 4.7 Question In my model I have both FABRIK and IKSpline. I switch between them by tweening its influence: ### SWITCHING IK tween.tween_property(…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-02",
+  "title": "Small Interior in Blender – Full Tutorial",
+  "link": "https://www.blendernation.com/2026/12/02/small-interior-in-blender-full-tutorial/",
+  "summary": "Brunya shows how to make a small bedroom interior in Blender, inspired by 3ds Max interiors. He covers the whole process, from modeling and materials to lighti…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-02",
+  "title": "Retro Room Tutorial",
+  "link": "https://www.blendernation.com/2026/12/02/retro-room-tutorial/",
+  "summary": "Polygon Runway shows how to create a cozy rainy room composition in Blender, and explores more of the features available in the new Blender 5.3. Source",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-02",
+  "title": "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine",
+  "link": "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-contribution-guidelines-to-protect-the-ongoing-stability-and-maintainability-of-its-engine",
+  "summary": "Cross-platform game engine GameMaker is adopting the Godot Engine Project's AI contribution guidelines . Read more",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-02",
+  "title": "Pssst Instruments ports Avant-Gardist Tonally Prepared Cinematic Piano to VST3 / AU / AAX / Standalone",
+  "link": "https://www.kvraudio.com/news/pssst-instruments-ports-avant-gardist-tonally-prepared-cinematic-piano-to-vst3-au-aax-standalone-70328?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70328",
+  "summary": "Pssst Instruments has released version 1.6 of Avant-Gardist: Tonally Prepared Cinematic Piano . The instrument, previously available as a Kontakt library, now…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-02",
+  "title": "MPE Synth releases Pressling - free MPE instrument for macOS and Windows (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/mpe-synth-releases-pressling---free-mpe-instrument-for-macos-and-windows-au-and-vst3-70324?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70324",
+  "summary": "MPE Synth has released Pressling , a free MPE instrument built around per-note pressure, glide and timbre. Each note responds on its own: pressure shapes that…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-01",
+  "title": "Darwin Studio releases free Set & Forget plug-in suite",
+  "link": "https://www.kvraudio.com/news/darwin-studio-releases-free-set-and-forget-plug-in-suite-70319?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70319",
+  "summary": "Darwin Studio has released the Set & Forget suite, six free effect plug-ins for Windows and macOS. Each plug-in has one main knob and a mode selector, while ga…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-01",
+  "title": "Targeted organization model rules are closing down",
+  "link": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+  "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-01",
+  "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+  "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+  "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-01",
+  "title": "datasette 1.0a46",
+  "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+  "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-02",
+  "title": "Get MNTRA QUASAR-106 filter and chorus FREE with any Plugin Boutique purchase",
+  "link": "https://bedroomproducersblog.com/2026/12/02/mntra-quasar-106-free/",
+  "summary": "This Juno-inspired filter, chorus, and drive plugin normally costs $49, but it’s now free with any paid purchase at Plugin Boutique. I’m not a big fan of the i…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-02",
+  "title": "FREE: Riemann Synth open-source synthesizer (VST3/AU)",
+  "link": "https://rekkerd.org/free-riemann-synth-open-source-synthesizer-vst3-au/",
+  "summary": "Daniel Breyer of Berlin-based music duo Acado has introduced a free, open source synthesizer instrument which uses the zeros of the Riemann zeta function for t…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-02",
+  "title": "Luke Bradford updates Waveboard modular synth for iPad to v1.9",
+  "link": "https://rekkerd.org/luke-bradford-updates-waveboard-modular-synth-for-ipad-to-v1-9/",
+  "summary": "Luke Bradford has announced an update to the touch-patching modular synth first released for the iPad in 2012. Rebuilt for current iPads, Waveboard is now free…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-02",
+  "title": "FREE: GE10 Graphic Equalizer effect plugin by Parish Audio (limited time)",
+  "link": "https://rekkerd.org/free-ge10-graphic-equalizer-effect-plugin-by-parish-audio-limited-time/",
+  "summary": "Parish Audio has introduced a new hardware-inspired 10-band EQ plugin, available as a free download for a limited time. Inspired by classic hardware graphic eq…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-02",
+  "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+  "link": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+  "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search featu…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-01",
+  "title": "Google will allow you to opt out of AI training without losing your search history",
+  "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earli…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-02",
+  "title": "Objectif, rattraper la Chine : Amazon lance Ergo, le modèle d’IA américain que « le monde attendait »",
+  "link": "https://www.numerama.com/cyberguerre/2389757-objectif-rattraper-la-chine-amazon-lance-ergo-le-modele-dia-americain-que-le-monde-attendait.html",
+  "summary": "Amazon a dévoilé le 1er décembre Ergo, un modèle d'IA spécialisé dans le code dont les poids sont librement téléchargeables. Le géant américain le présente com…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-02",
+  "title": "Avec Rayman Legends Retold, la mascotte d’Ubisoft fait un retour en fanfare",
+  "link": "https://www.numerama.com/pop-culture/2389579-test-de-rayman-legends-retold-sur-ps5-pro.html",
+  "summary": "Réinterprétation en 3D de l'une des meilleures aventures 2D de la mascotte d'Ubisoft, Rayman Legends Retold est un bijou visuel qui met des étoiles dans les ye…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-02",
+  "title": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y paraît",
+  "link": "https://www.numerama.com/pop-culture/2389631-lia-de-tesla-et-spacex-a-passe-trois-heures-a-jouer-a-diablo-4-avec-des-humains-et-cest-moins-anecdotique-quil-ny-parait.html",
+  "summary": "Le 1er décembre 2026, Tesla et SpaceX ont diffusé en direct une IA baptisée Groktimus en train de jouer à Diablo 4, au clavier et à la souris. Derrière la démo…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-02",
+  "title": "Trainium3SR : la mémoire HBM est trop lente, Amazon passe à la SRAM",
+  "link": "https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram/",
+  "summary": "Pour exploiter au mieux son modèle d’IA générative Ergo, Amazon présente sa nouvelle puce dédiée à l’inférence : Trainium3SR, dopée à la SRAM, qui travaille de…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-02",
+  "title": "Google attaquée en justice pour l’intégration forcée de Gemini dans les écoles américaines",
+  "link": "https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/",
+  "summary": "L’entreprise est accusée d’utiliser sa position dominante dans l’éducation aux États-Unis pour imposer son IA générative auprès du jeune public. Des parents on…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-02",
+  "title": "AWS re:Invent : un premier modèle ouvert, du contrôle d’agents et une suite bureautique",
+  "link": "https://next.ink/271598/aws-reinvent-un-premier-modele-ouvert-du-controle-dagents-et-une-suite-bureautique/",
+  "summary": "Dans le cadre de sa conférence re:Invent, AWS a déployé un déluge d’annonces de nouveaux produits. La plupart concernent l’intelligence artificielle, avec nota…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Méthodes prouvées",
+  "kind": "avis",
+  "src": "Scott H. Young",
+  "date": "2026-12-01",
+  "title": "Understanding is Memory in Disguise",
+  "link": "https://www.scotthyoung.com/blog/2026/12/01/understanding-is-memory-in-disguise/",
+  "summary": "The biggest mistake I made in my early writing about learning was arguing that rote memorization was the enemy of understanding. Here's why I was wrong. The po…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-12-01",
+  "title": "NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions | Live",
+  "link": "https://www.youtube.com/watch?v=RqZM1E16sDc",
+  "summary": "Watch NVIDIA leaders live from GTC Washington, D.C. on December 1 for announcements across infrastructure, security, open models, agents, and physical AI. Join…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-12-01",
+  "title": "NVIDIA Foundational Technology Montage | GTC Washington, D.C. 2026 Edition",
+  "link": "https://www.youtube.com/watch?v=aW-ehZLLXQY",
+  "summary": "Explore the technologies powering the next wave of industrial and physical AI. NVIDIA accelerated computing and CUDA-X libraries bring together simulation, rob…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-01",
+  "title": "NVIDIA Just Announced Nemotron 4",
+  "link": "https://www.youtube.com/shorts/liEfmKZZDTY",
+  "summary": "At #nvidiagtc D.C., we announced Nemotron 4 Super for coding and enterprise agents, expected in early 2027, alongside new open models and tools for finance, ro…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-02",
+  "title": "DeepMind Just Showed Us What AI Was Made For",
+  "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/scienc…",
+  "at": "2026-12-02T13:50:19.654828+00:00"
  }
 ]
