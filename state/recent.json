@@ -888,5 +888,105 @@
   "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The WeatherNext 3 paper is available here: https://deepmind.google/scienc…",
   "at": "2026-12-02T13:50:19.654828+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-02",
+  "title": "Looking for playtesters: Tiger Economy, a national-economy city-builder (free browser demo)",
+  "link": "https://forum.godotengine.org/t/looking-for-playtesters-tiger-economy-a-national-economy-city-builder-free-browser-demo/148006",
+  "summary": "Hi all! I’m a solo dev from Malaysia and I’m looking for a few playtesters for Tiger Economy , a Godot 4 city-builder where you run a whole national economy: y…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-02",
+  "title": "Inside Mava Games' 16,000-Game Browser Portal",
+  "link": "https://80.lv/articles/inside-mava-games-16-000-game-browser-portal/",
+  "summary": "Spain-based Mava Games publishes its browser games on the big platforms, and it also runs a portal of its own: MavaGames, with more than 16,000 free games in f…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-02",
+  "title": "69% of Steam users purchase games off-platform; nearly half are buying fewer full-price titles",
+  "link": "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
+  "summary": "Over two-thirds of Steam users purchase games outside Valve's storefront to save money, and nearly half are buying fewer full-price games than last year. Read…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-02",
+  "title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
+  "link": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+  "summary": "Digital distribution platform Itch.io is launching a festival for new games and demos following the cancellation of February's Steam Next Fest . Read more",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA - developer blog",
+  "date": "2026-12-02",
+  "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+  "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+  "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-02",
+  "title": "Best Service updates Forest Kingdom 3 by Eduardo Tarilonte to v3.4.0",
+  "link": "https://rekkerd.org/best-service-updates-forest-kingdom-3-by-eduardo-tarilonte-to-v3-4-0/",
+  "summary": "Best Service has announced an update to Eduardo Tarilonte’s Forest Kingdom 3 virtual instrument. Version 3.4.0 brings new sounds and a redesigned interface. So…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-02",
+  "title": "OpenAI just dropped the cost of Dots by $80 a month",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in Septe…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-02",
+  "title": "OpenAI lance dots en Europe : j’ai testé l’agent IA qui travaille pendant que je dors",
+  "link": "https://www.numerama.com/tech/2388809-openai-lance-dots-en-europe-jai-teste-lagent-ia-qui-travaille-pendant-que-je-dors.html",
+  "summary": "Lancé aux États-Unis fin septembre, dots arrive en France et dans l'Union européenne ce 2 décembre pour les abonnés ChatGPT Plus et Pro. L'agent proactif d'Ope…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-02",
+  "title": "Dots are now available to Plus users worldwide.",
+  "link": "https://www.youtube.com/watch?v=p-44TsNnK6A",
+  "summary": "Dots are now available to all Plus, Pro, Business, and Enterprise users worldwide. Yes, even in the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender Studio (YouTube : Blender Studio)",
+  "date": "2026-12-02",
+  "title": "Bowie Unleashed: Clay Pencil Showcase",
+  "link": "https://www.youtube.com/watch?v=yTQJ8duzcH0",
+  "summary": "Bowie is an adorable dachshund bursting with excitement. In this animated short, Rik used the expressive power of Clay Pencil, a Blender add-on in development,…",
+  "at": "2026-12-02T15:40:58.939968+00:00"
  }
 ]
