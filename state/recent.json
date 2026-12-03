@@ -1,176 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-01",
-  "title": "Best / Good way to approach in-level short animations/cutscenes",
-  "link": "https://forum.godotengine.org/t/best-good-way-to-approach-in-level-short-animations-cutscenes/147973",
-  "summary": "Godot Version 4.51 Question Hi, I’m looking for advice on the right / best / a good way to approach in-level cutscenes / animations. I don’t want to change sce…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-01",
-  "title": "Mouse click input event not perfectly centering turret (duck) placement",
-  "link": "https://forum.godotengine.org/t/mouse-click-input-event-not-perfectly-centering-turret-duck-placement/147974",
-  "summary": "Godot Version 4.4.1 Question Hi y’all, not to sound like a broken record (because I just asked this on Discord) but I’m having issues with the placement of the…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA - developer blog",
-  "date": "2026-12-01",
-  "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-  "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-  "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA - developer blog",
-  "date": "2026-12-01",
-  "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-  "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
-  "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - blog",
-  "date": "2026-12-01",
-  "title": "The little things that shipped in November",
-  "link": "https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1",
-  "summary": "A fullscreen Bounding Boxes editor, video deflicker, tidier links in local ComfyUI, and faster model downloads are just the tip of the iceberg",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-01",
-  "title": "AT Protocol: The Spaces Public Beta is Now Live",
-  "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-  "summary": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everythi…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-01",
-  "title": "German company sets its sights on super heavy rocket after historic launch",
-  "link": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
-  "summary": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-01",
-  "title": "Xerox printers’ QR codes send UK users to Chinese porn",
-  "link": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
-  "summary": "Xerox is making new QR code stickers for the affected devices in the UK.",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-01",
-  "title": "Anthropic seemed poised to end privacy — then its research dropped",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-  "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know i…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-01",
-  "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-  "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-  "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-01",
-  "title": "Inside Quadrillion’s “research lab in a box”",
-  "link": "https://www.youtube.com/watch?v=rpBDJkxxut8",
-  "summary": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI mod…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-01",
-  "title": "Super Agents Put Enterprise Expertise to Work With NVIDIA Agent Toolkit",
-  "link": "https://www.youtube.com/watch?v=_2VmshgnBWQ",
-  "summary": "See how Synopsys, Danaher, and Rockwell Automation use super agents powered by NVIDIA Agent Toolkit to put enterprise expertise to work. From turning circuit s…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-01",
-  "title": "How NVIDIA and CrowdStrike Check Agent Actions in Real Time",
-  "link": "https://www.youtube.com/watch?v=PGrboy9AscU",
-  "summary": "An agent is asked to review 40 supplier bids, rank the top three, and draft a purchase order. What happens when a security check flags content in one of the bi…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-01",
-  "title": "Who Decides What an Agent Can Do?",
-  "link": "https://www.youtube.com/watch?v=c_D02NbFzhk",
-  "summary": "An agent may need to read a file, run a tool, or connect to a service to finish a task. How do you give it the access it needs and enforce the limits you set?…",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Mini Jame Gam #62",
-  "link": "https://itch.io/jam/mini-jame-gam-62",
-  "summary": "Hosted by Jame Gam , tiimo , AcidBurritos , AmiableVegetable Starts in 2026-12-11T12:00:00Z · Lasts 2 days 39 joined",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "🍊Мандариновый джем🍊",
-  "link": "https://itch.io/jam/mandarine-game-jam",
-  "summary": "Hosted by Shvap Games Studio , Stegoss , KLeyDev Starts in 2026-12-11T17:00:00Z · Lasts 9 days 38 joined Ranked",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "OpenGameArt.org's Winter Game Jam 2027",
-  "link": "https://itch.io/jam/opengameartorgs-winter-game-jam-2027",
-  "summary": "Hosted by with the love studios Starts in 2027-01-01T06:00:00Z · Lasts 30 days 38 joined Ranked Next",
-  "at": "2026-12-01T21:56:05.017306+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "fait",
   "src": "ComfyUI - releases",
   "date": "2026-12-02",
@@ -868,5 +698,75 @@
   "link": "https://www.youtube.com/watch?v=SSHSg_Qvd3s",
   "summary": "3D asset generation keeps getting closer to the pipeline. This release raises the ceiling on both geometry and texture: → Geometry up to 2M faces, up from 1.5M…",
   "at": "2026-12-02T22:40:40.970397+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-02",
+  "title": "Visual shader varrying getter distortion",
+  "link": "https://forum.godotengine.org/t/visual-shader-varrying-getter-distortion/148018",
+  "summary": "Godot Version 4.5.2 Question Is the varying getter/setter supposed to distort data as it’s passed from vertex to fragment? I’ve tested the exact same set up of…",
+  "at": "2026-12-03T00:46:18.604764+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-02",
+  "title": "Play animation from position where previous one ended in AnimationPlayer",
+  "link": "https://forum.godotengine.org/t/play-animation-from-position-where-previous-one-ended-in-animationplayer/148019",
+  "summary": "Godot Version godot v4.7.2 stable Question How i can play new animation starting from the anim position where previous one was when calling AnimationPlayer.pla…",
+  "at": "2026-12-03T00:46:18.604764+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-02",
+  "title": "Retro Street Cup — looking for Android playtesters for a 7-a-side arcade football game",
+  "link": "https://forum.godotengine.org/t/retro-street-cup-looking-for-android-playtesters-for-a-7-a-side-arcade-football-game/148020",
+  "summary": "I’m making Retro Street Cup, an arcade football game in Godot. It’s 7-a-side with special moves. You can jump into a quick match or build your own team and tak…",
+  "at": "2026-12-03T00:46:18.604764+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-02",
+  "title": "Datasette Charts: Datasette Advent Day 2",
+  "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+  "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your d…",
+  "at": "2026-12-03T00:46:18.604764+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-02",
+  "title": "Inside Quadrillion’s “research lab in a box”",
+  "link": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
+  "summary": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI mod…",
+  "at": "2026-12-03T00:46:18.604764+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Queble's Jam - 2027",
+  "link": "https://itch.io/jam/quebles-jam-2027",
+  "summary": "Hosted by Queble Starts in 2027-01-09T20:00:00Z · Lasts 8 days 71 joined Ranked",
+  "at": "2026-12-03T00:46:18.604764+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Honest AI Jam",
+  "link": "https://itch.io/jam/honest-ai-jam",
+  "summary": "Hosted by EazyDstudio Starts in 2026-12-04T19:00:00Z · Lasts 9 days 45 joined Ranked",
+  "at": "2026-12-03T00:46:18.604764+00:00"
  }
 ]
