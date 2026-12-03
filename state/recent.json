@@ -1,185 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-02",
-  "title": "UniEdge Remesher (Geometry Node)",
-  "link": "https://www.blendernation.com/2026/12/02/uniedge-remesher-geometry-node/",
-  "summary": "UniEdge Remesher is a Geometry Nodes setup that generates uniform vertex density across a mesh, as a base for further manipulation and procedural workflows. So…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-02",
-  "title": "Breakdown: Stylized High-Speed Car Chase with YMA Painterly Shaders",
-  "link": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders/",
-  "summary": "Theodore Daley shared how he created a cinematic car chase inspired by Bullitt as a painterly 3D animation, showcased his custom-coded “smear and streak” motio…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-02",
-  "title": "Free Browser-Based Procedural Toolkit For Lighting & Texturing",
-  "link": "https://80.lv/articles/free-browser-based-procedural-toolkit-for-lighting-texturing/",
-  "summary": "Give SHAPER a try.",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-02",
-  "title": "Disney's Former CEO Criticized The Avengers Script for Long Dialogues",
-  "link": "https://80.lv/articles/disney-s-former-ceo-criticized-the-avengers-script-for-long-dialogues/",
-  "summary": "The House of Mouse: Bob Iger and the War of Succession at Disney by The Wall Street Journal's Robbie Whelan brought some of Bob Iger's takes to the surface.",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-02",
-  "title": "Drop Duchy publisher The Arcade Crew folds into parent Dotemu to \"benefit from the large audience Dotemu has grown\"",
-  "link": "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
-  "summary": "French developer and publisher Dotemu is bringing its indie label The Arcade Crew into its main company portfolio, combining new indie releases and the firm's…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-12-02",
-  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-  "link": "https://huggingface.co/blog/allenai/molmoweb2",
-  "summary": "",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA - developer blog",
-  "date": "2026-12-02",
-  "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
-  "link": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
-  "summary": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-02",
-  "title": "Godlike Loops releases Loft Piano, a FREE upright piano plugin for macOS and Windows",
-  "link": "https://bedroomproducersblog.com/2026/12/02/godlike-loops-loft-piano/",
-  "summary": "Developer Godlike Loops has released Loft Piano, a free upright piano plugin for macOS and Windows. We’ve been on a good run with free pianos over the last cou…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-02",
-  "title": "OD Examer is a FREE plugin and hardware analyzer for Windows, macOS, and Linux",
-  "link": "https://bedroomproducersblog.com/2026/12/02/od-examer/",
-  "summary": "OD Examer lets you see what your audio plugins are doing and compare two of them in the same graph. It’s from Ohlhorst Digital and is a free standalone analysi…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-02",
-  "title": "Get 2B Played Music’s SlimVerb 2 reverb plugin FREE with code SLIM2FREE",
-  "link": "https://bedroomproducersblog.com/2026/12/02/slimverb-2-free/",
-  "summary": "The original SlimVerb was already free in the past, and now SlimVerb 2, 2B Played Music’s updated stereo reverb, is free with the code SLIM2FREE. Its regular p…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-02",
-  "title": "Kintsugi Audio releases EKLA instrument library for Decent Player",
-  "link": "https://rekkerd.org/kintsugi-audio-releases-ekla-instrument-library-for-decent-player/",
-  "summary": "Kintsugi Audio has announced the release of its debut instrument library for the free Decent Sampler player. A found-percussion instrument, EKLA was built from…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-02",
-  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-  "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-  "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announ…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-02",
-  "title": "« Ce qui paraît détestable aujourd’hui sera banal dans dix ans » : Tacit dévoile un casque pour parler à ses agents IA sans être entendu",
-  "link": "https://www.numerama.com/tech/2390277-ce-qui-parait-detestable-aujourdhui-sera-banal-dans-dix-ans-tacit-devoile-un-casque-pour-parler-a-ses-agents-ia-sans-etre-entendu.html",
-  "summary": "La start-up californienne Tacit a dévoilé un casque capable de transformer en texte des mots simplement articulés, sans que la voix ne soit utilisée. Une techn…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-02",
-  "title": "L’IA CellGemma a trouvé comment rendre des tumeurs résistantes attaquables, et n’importe quel labo peut l’utiliser",
-  "link": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html",
-  "summary": "Google DeepMind a publié ce mardi 1er décembre CellGemma, un modèle d'IA ouvert qui prédit comment une cellule humaine réagit à un médicament ou à une modifica…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-02",
-  "title": "Stratégie puces 2035 : la France choisit ses batailles plutôt que de vouloir tout fabriquer",
-  "link": "https://www.numerama.com/tech/2390177-strategie-puces-2035-la-france-choisit-ses-batailles-plutot-que-de-vouloir-tout-fabriquer.html",
-  "summary": "Le gouvernement a présenté ce mardi 1er décembre 2026 sa Stratégie électronique 2035. Elle doit placer la France sur les puces pour une IA moins gourmande en é…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-02",
-  "title": "[MàJ] Les contenus générés par IA devront être tatoués, sauf s’ils sont vérifiés par un humain",
-  "link": "https://next.ink/237971/les-contenus-generes-par-ia-devront-etre-tatoues-sauf-sils-sont-verifies-par-un-humain/",
-  "summary": "L’article 50 de l’AI Act oblige les fournisseurs et exploitants de contenus (textes, images, sons, vidéos) synthétiques générés par IA à les marquer comme tels…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-02",
-  "title": "Distill World Models for Faster Inference with NVIDIA Cosmos | Cosmos Lab",
-  "link": "https://www.youtube.com/watch?v=UqHyjMF1FNo",
-  "summary": "Learn how to distill world models for faster image and video generation and interactive streaming simulation with NVIDIA Cosmos. We’ll explain the ideas behind…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "Blender Studio (YouTube : Blender Studio)",
-  "date": "2026-12-02",
-  "title": "Clay Pencil Showcase: Bowie Unleashed",
-  "link": "https://www.youtube.com/shorts/21VNDhYRoIs",
-  "summary": "Meet Bowie, a dachshund who can't sit still. Brought to life by Rik using Clay Pencil add-on, a new tool being developed as a part of Blender Lab. #BlenderStud…",
-  "at": "2026-12-02T17:49:10.970816+00:00"
- },
- {
   "cat": "Jeu indé / marché",
   "kind": "fait",
   "src": "Game Developer",
@@ -828,5 +648,65 @@
   "link": "https://itch.io/jam/the-brainless-merry-music-jam",
   "summary": "Hosted by Brainless. Starts in 2026-12-08T19:00:00Z · Lasts 7 days 46 joined Ranked",
   "at": "2026-12-03T18:05:15.656485+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-03",
+  "title": "Any reason to not give colors to textures through tints and shaders?",
+  "link": "https://forum.godotengine.org/t/any-reason-to-not-give-colors-to-textures-through-tints-and-shaders/148049",
+  "summary": "For my game, I think it would be very convenient if I make most of my textures monochrome and tint the objects using them in the editor, or make them with plac…",
+  "at": "2026-12-03T20:13:34.316841+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind (YouTube : Google DeepMind)",
+  "date": "2026-12-03",
+  "title": "AI, jobs and the future of the economy",
+  "link": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+  "summary": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Directo…",
+  "at": "2026-12-03T20:13:34.316841+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-03",
+  "title": "How doctors and developers are using MedGemma",
+  "link": "https://www.youtube.com/watch?v=GaPpzKrdoLk",
+  "summary": "Healthcare workers in hospitals and remote clinics around the world face high patient volumes and limited access to specialized support. MedGemma is a collecti…",
+  "at": "2026-12-03T20:13:34.316841+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google (YouTube : Google)",
+  "date": "2026-12-03",
+  "title": "Are we measuring what really matters? | Prof. Dame Diane Coyle & Fabien Curto Millet",
+  "link": "https://www.youtube.com/watch?v=LT1VOFzSLxo",
+  "summary": "How do you measure productivity in the age of AI? Traditional economic metrics like GDP were built for the 20th century, missing the true economic impact of AI…",
+  "at": "2026-12-03T20:13:34.316841+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-03",
+  "title": "Red Hat Small Models Hack Winners Spotlight",
+  "link": "https://www.youtube.com/watch?v=uwNZwYO4XJw",
+  "summary": "Join the NVIDIA Developer Community for a live interview with winning teams from the NVIDIA x Red Hat Small Models Hack in Raleigh, where developers were chall…",
+  "at": "2026-12-03T20:13:34.316841+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-03",
+  "title": "Bria Upscale Exact by Bria AI is now in ComfyUI",
+  "link": "https://www.youtube.com/watch?v=HGYuTXaN-cQ",
+  "summary": "It upscales to 4K, 8K and beyond with real detail, and nothing gets made up. → Outputs up to 72 MP → Restores low-res and heavily compressed photos → Keeps fac…",
+  "at": "2026-12-03T20:13:34.316841+00:00"
  }
 ]
