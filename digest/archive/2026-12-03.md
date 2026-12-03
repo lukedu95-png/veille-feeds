@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-03 00:46 UTC (collecté sur les dernières 26 h)
-77 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-03 03:03 UTC (collecté sur les dernières 26 h)
+77 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Queble's Jam - 2027** — Hosted by Queble Starts in 2027-01-09T20:00:00Z · Lasts 8 days 71 joined Ranked <https://itch.io/jam/quebles-jam-2027>
