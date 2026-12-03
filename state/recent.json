@@ -708,5 +708,55 @@
   "link": "https://www.youtube.com/watch?v=HGYuTXaN-cQ",
   "summary": "It upscales to 4K, 8K and beyond with real detail, and nothing gets made up. → Outputs up to 72 MP → Restores low-res and heavily compressed photos → Keeps fac…",
   "at": "2026-12-03T20:13:34.316841+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-03",
+  "title": ".back() vs .front()",
+  "link": "https://forum.godotengine.org/t/back-vs-front/148053",
+  "summary": "Godot Version 4.7.2 Question Hi, I’ve been working on a card match game to learn Godot and stumbled upon a strange issue #main.gd extends Node2D var chosen_car…",
+  "at": "2026-12-03T21:47:09.053325+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-03",
+  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+  "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+  "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+  "at": "2026-12-03T21:47:09.053325+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-03",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the…",
+  "at": "2026-12-03T21:47:09.053325+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-03",
+  "title": "Seed Audio 1.5 by BytePlus is now in ComfyUI via Partner Nodes.",
+  "link": "https://www.youtube.com/watch?v=_QJ8aieXeJc",
+  "summary": "Give it a script or a video and it gives you back finished audio: voiceover, music, dubbing and soundtracks, all in one model. → Speech and music from a script…",
+  "at": "2026-12-03T21:47:09.053325+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Wrapped Up 2026",
+  "link": "https://itch.io/jam/wrapped-up-2026",
+  "summary": "Hosted by t0m_ok Starts in 2026-12-04T18:00:00Z · Lasts 16 days 41 joined Ranked Next",
+  "at": "2026-12-03T21:47:09.053325+00:00"
  }
 ]
