@@ -1,115 +1,5 @@
 [
  {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "Game Developer",
-  "date": "2026-12-02",
-  "title": "Undead Labs links up with Star Wars: Galactic Racer publisher Secret Mode to release State of Decay 3",
-  "link": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
-  "summary": "State of Decay 3, the former Xbox Game Studios title, will now be published by Secret Mode with an Early Access launch in March.",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-02",
-  "title": "\"No export template found at the expected path\" error even tho the export template is there",
-  "link": "https://forum.godotengine.org/t/no-export-template-found-at-the-expected-path-error-even-tho-the-export-template-is-there/148014",
-  "summary": "Godot Version 4.7.2 Question Heya, i’m currently trying to export a game I made, however it’s giving me the error “No export template found at the expected pat…",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-02",
-  "title": "Save system: better to have one big file or several small ones?",
-  "link": "https://forum.godotengine.org/t/save-system-better-to-have-one-big-file-or-several-small-ones/148015",
-  "summary": "Godot Version 4.7 Question I am making my very first save system and wondering what is the best solution to handle saving data between one big file with all th…",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-02",
-  "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
-  "link": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
-  "summary": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, con…",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-02",
-  "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-  "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-  "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-02",
-  "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-  "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-  "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.…",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-02",
-  "title": "Sur LCP, cette neuropsychologue nous explique qu’une réponse d’IA a « de fortes chances » d’être fausse : merci, mais on n’est plus en 2022",
-  "link": "https://www.numerama.com/tech/2390287-sur-lcp-cette-neuropsychologue-nous-explique-quune-reponse-dia-a-de-fortes-chances-detre-fausse-merci-mais-on-nest-plus-en-2022.html",
-  "summary": "Dans un extrait publié par LCP le 1er décembre 2026, la neuropsychologue Sylvie Chokron a affirmé qu'une réponse d'IA avait « de fortes chances » d'être fausse…",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-02",
-  "title": "Meet your dot in ChatGPT | Will",
-  "link": "https://www.youtube.com/watch?v=psqFjxfPap0",
-  "summary": "Will’s dot takes on software builds and code reviews, helping him bring ideas to life without spending his whole day at a screen.",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-02",
-  "title": "Meet your dot in ChatGPT | James",
-  "link": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
-  "summary": "James’ dot catches paperwork errors before they delay permits, giving him more time to win construction jobs and get home to his family.",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-02",
-  "title": "Meet your dot in ChatGPT | Keith",
-  "link": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
-  "summary": "Keith’s dot helps turn photos of aging servers into a cloud migration plan, freeing him to solve bigger IT problems for his clients.",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-12-02",
-  "title": "Tencent's HY3D 3.6 is now available in ComfyUI",
-  "link": "https://www.youtube.com/watch?v=SSHSg_Qvd3s",
-  "summary": "3D asset generation keeps getting closer to the pipeline. This release raises the ceiling on both geometry and texture: → Geometry up to 2M faces, up from 1.5M…",
-  "at": "2026-12-02T22:40:40.970397+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -758,5 +648,105 @@
   "link": "https://itch.io/jam/wrapped-up-2026",
   "summary": "Hosted by t0m_ok Starts in 2026-12-04T18:00:00Z · Lasts 16 days 41 joined Ranked Next",
   "at": "2026-12-03T21:47:09.053325+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI - releases",
+  "date": "2026-12-04",
+  "title": "v0.47.2",
+  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
+  "summary": "ComfyUI v0.47.2",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-03",
+  "title": "Automatic UV plugin?",
+  "link": "https://forum.godotengine.org/t/automatic-uv-plugin/148054",
+  "summary": "Godot Version 4.7 Question Is there a plugin for godot 4.7 that helps with making meshinstance3d’s have automatic uv gen for stuff like repeating textures? bec…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-03",
+  "title": "Resetting global_position from transformation/translation and global_mouse_position",
+  "link": "https://forum.godotengine.org/t/resetting-global-position-from-transformation-translation-and-global-mouse-position/148055",
+  "summary": "(topic deleted by author) 1 post - 1 participant Read full topic",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-04",
+  "title": "GitHub Copilot server-to-server authentication is now generally available",
+  "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+  "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agent…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-03",
+  "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+  "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+  "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-03",
+  "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+  "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+  "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering t…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "OBS - releases",
+  "date": "2026-12-03",
+  "title": "33.1.0-beta1: OBS Studio 33.1.0",
+  "link": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1",
+  "summary": "33.1 New Features Added support for VST3 filters [pkv] ( #12752 ) Added support for ASIO devices on Windows [pkv] ( #12733 )",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-03",
+  "title": "Silicon Valley, is this your king?",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+  "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do wit…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-03",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitc…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-04",
+  "title": "Build Something Real with ChatGPT Sites",
+  "link": "https://www.youtube.com/watch?v=XpP1A9elAGU",
+  "summary": "Pilates instructor Geetha Bheema thought she needed a perfect prompt. Instead, she talked through what she wanted and built a class planner with ChatGPT Sites.…",
+  "at": "2026-12-04T01:57:32.482089+00:00"
  }
 ]
