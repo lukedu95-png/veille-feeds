@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-04 03:23 UTC (collecté sur les dernières 26 h)
-72 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-04 04:45 UTC (collecté sur les dernières 26 h)
+73 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **VibeGame — AI Game Jam #1** — Hosted by Vibe_On Starts in 2027-01-14T17:00:00Z · Lasts 3 days 52 joined Ranked <https://itch.io/jam/vibegame-ai-game-jam-1>
@@ -32,6 +32,7 @@
 - [fait] OpenAI (YouTube : OpenAI) · 2026-12-04 · **Built-in delegation with Decisions** — In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how… <https://www.youtube.com/watch?v=1Wg2EFB9hvs>
 - [fait] OpenAI (YouTube : OpenAI) · 2026-12-04 · **Built-in delegation with Responses** — In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegat… <https://www.youtube.com/watch?v=KaJxrRVUeDE>
 - [fait] OpenAI (YouTube : OpenAI) · 2026-12-04 · **Evaluating GPT-Live** — In this final lesson, we’ll learn how to evaluate GPT-Live performance along two axes, conversation quality and task completion. We’ll look at which metrics to… <https://www.youtube.com/watch?v=Sxn7LP2ijrg>
+- [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-04 · **GTC DC Dev Community Spotlight** — What are developers building with the latest advances in AI, and what can we learn from their experiences? Join the NVIDIA Developer Community live from GTC Wa… <https://www.youtube.com/watch?v=ON4Jq8aajWI>
 - [fait] Hugging Face - blog · 2026-12-03 · **Molmo 3: Bringing 3D understanding and grounding to an open vision-language model** —  <https://huggingface.co/blog/allenai/molmo3>
 - [fait] NVIDIA - developer blog · 2026-12-03 · **Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile** — NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads. You load a tile of data, operate on it as a whole, and store the result… <https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/>
 - [fait] NVIDIA - developer blog · 2026-12-03 · **How to Validate an AI Factory Software Stack Ahead of Hardware Delivery** — Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform. AI factories bring together some of the most… <https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/>
