@@ -1,75 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-02",
-  "title": "Visual shader varrying getter distortion",
-  "link": "https://forum.godotengine.org/t/visual-shader-varrying-getter-distortion/148018",
-  "summary": "Godot Version 4.5.2 Question Is the varying getter/setter supposed to distort data as it’s passed from vertex to fragment? I’ve tested the exact same set up of…",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-02",
-  "title": "Play animation from position where previous one ended in AnimationPlayer",
-  "link": "https://forum.godotengine.org/t/play-animation-from-position-where-previous-one-ended-in-animationplayer/148019",
-  "summary": "Godot Version godot v4.7.2 stable Question How i can play new animation starting from the anim position where previous one was when calling AnimationPlayer.pla…",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-02",
-  "title": "Retro Street Cup — looking for Android playtesters for a 7-a-side arcade football game",
-  "link": "https://forum.godotengine.org/t/retro-street-cup-looking-for-android-playtesters-for-a-7-a-side-arcade-football-game/148020",
-  "summary": "I’m making Retro Street Cup, an arcade football game in Godot. It’s 7-a-side with special moves. You can jump into a quick match or build your own team and tak…",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-02",
-  "title": "Datasette Charts: Datasette Advent Day 2",
-  "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-  "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your d…",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-02",
-  "title": "Inside Quadrillion’s “research lab in a box”",
-  "link": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
-  "summary": "Quadrillion’s research agents have run experiments for over a month and found new insights right up to the last day. CEO E Chi shows how Qualia uses OpenAI mod…",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Queble's Jam - 2027",
-  "link": "https://itch.io/jam/quebles-jam-2027",
-  "summary": "Hosted by Queble Starts in 2027-01-09T20:00:00Z · Lasts 8 days 71 joined Ranked",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Honest AI Jam",
-  "link": "https://itch.io/jam/honest-ai-jam",
-  "summary": "Hosted by EazyDstudio Starts in 2026-12-04T19:00:00Z · Lasts 9 days 45 joined Ranked",
-  "at": "2026-12-03T00:46:18.604764+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -748,5 +678,45 @@
   "link": "https://www.youtube.com/watch?v=XpP1A9elAGU",
   "summary": "Pilates instructor Geetha Bheema thought she needed a perfect prompt. Instead, she talked through what she wanted and built a class planner with ChatGPT Sites.…",
   "at": "2026-12-04T01:57:32.482089+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-04",
+  "title": "Built-in delegation with Decisions",
+  "link": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+  "summary": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how…",
+  "at": "2026-12-04T03:23:32.489032+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-04",
+  "title": "Built-in delegation with Responses",
+  "link": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+  "summary": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegat…",
+  "at": "2026-12-04T03:23:32.489032+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-04",
+  "title": "Evaluating GPT-Live",
+  "link": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+  "summary": "In this final lesson, we’ll learn how to evaluate GPT-Live performance along two axes, conversation quality and task completion. We’ll look at which metrics to…",
+  "at": "2026-12-04T03:23:32.489032+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero",
+  "link": "https://itch.io/jam/tripo-game-jam-chapter-zero",
+  "summary": "Hosted by Tripoai Starts in 2026-12-31T16:00:01Z · Lasts 30 days 42 joined",
+  "at": "2026-12-04T03:23:32.489032+00:00"
  }
 ]
