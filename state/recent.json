@@ -1,56 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-03",
-  "title": ".back() vs .front()",
-  "link": "https://forum.godotengine.org/t/back-vs-front/148053",
-  "summary": "Godot Version 4.7.2 Question Hi, I’ve been working on a card match game to learn Godot and stumbled upon a strange issue #main.gd extends Node2D var chosen_car…",
-  "at": "2026-12-03T21:47:09.053325+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-03",
-  "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-  "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-  "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-  "at": "2026-12-03T21:47:09.053325+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-03",
-  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-  "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the…",
-  "at": "2026-12-03T21:47:09.053325+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-12-03",
-  "title": "Seed Audio 1.5 by BytePlus is now in ComfyUI via Partner Nodes.",
-  "link": "https://www.youtube.com/watch?v=_QJ8aieXeJc",
-  "summary": "Give it a script or a video and it gives you back finished audio: voiceover, music, dubbing and soundtracks, all in one model. → Speech and music from a script…",
-  "at": "2026-12-03T21:47:09.053325+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Wrapped Up 2026",
-  "link": "https://itch.io/jam/wrapped-up-2026",
-  "summary": "Hosted by t0m_ok Starts in 2026-12-04T18:00:00Z · Lasts 16 days 41 joined Ranked Next",
-  "at": "2026-12-03T21:47:09.053325+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "fait",
   "src": "ComfyUI - releases",
   "date": "2026-12-04",
@@ -848,5 +798,55 @@
   "link": "https://itch.io/jam/5-minute-horror-jam",
   "summary": "Hosted by 0racle_2022 , Natasha White Starts in 2027-01-17T11:00:05Z · Lasts 21 days 34 joined Next Page 1 of 6",
   "at": "2026-12-04T23:11:18.337076+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI - releases",
+  "date": "2026-12-05",
+  "title": "v0.47.3",
+  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3",
+  "summary": "ComfyUI v0.47.3",
+  "at": "2026-12-05T01:54:53.419374+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-04",
+  "title": "Need Help with a Unique Physics-Based Movement Engine!",
+  "link": "https://forum.godotengine.org/t/need-help-with-a-unique-physics-based-movement-engine/148098",
+  "summary": "Godot Version 4.5 Question Hi everybody! I’ve been working on a movement engine for a game. The basic idea is that you use the two analog sticks on the control…",
+  "at": "2026-12-05T01:54:53.419374+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-04",
+  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+  "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+  "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunc…",
+  "at": "2026-12-05T01:54:53.419374+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-04",
+  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+  "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+  "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web applica…",
+  "at": "2026-12-05T01:54:53.419374+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)",
+  "link": "https://itch.io/jam/slapjam-ai-4",
+  "summary": "Hosted by slapjam Starts in 2026-12-29T15:00:00Z · Lasts 2 days 33 joined Ranked Next",
+  "at": "2026-12-05T01:54:53.419374+00:00"
  }
 ]
