@@ -798,5 +798,55 @@
   "link": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
   "summary": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € av…",
   "at": "2026-12-05T10:57:47.244470+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-05",
+  "title": "How to connect signal with parameters using C#?",
+  "link": "https://forum.godotengine.org/t/how-to-connect-signal-with-parameters-using-c/148107",
+  "summary": "Godot Version Godot 4.7.2.stable.mono Question I have my root node of the scene emitting a custom signal (which emits a reference to itself in the scene tree):…",
+  "at": "2026-12-05T12:33:49.096926+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-05",
+  "title": "how do i make infinite wave system",
+  "link": "https://forum.godotengine.org/t/how-do-i-make-infinite-wave-system/148111",
+  "summary": "Godot Version 4.7.2 stable Question ive been trying to create an infinite wave system for 3 days but there are no tutorials and i dont want to use AI. i have a…",
+  "at": "2026-12-05T12:33:49.096926+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-05",
+  "title": "Unsafe Call when calling function on Global script",
+  "link": "https://forum.godotengine.org/t/unsafe-call-when-calling-function-on-global-script/148112",
+  "summary": "Godot Version 4.7.2 Question I have a StateManager that I added to the globals as GlobalStateManager (since it can’t be the same name.) Then I have a resume bu…",
+  "at": "2026-12-05T12:33:49.096926+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-05",
+  "title": "Mesh Saver: Export assets directly to your game engine",
+  "link": "https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine/",
+  "summary": "Game projects usually keep many assets in one .blend file, but game engines expect one file per asset. Mesh Saver is a free Blender add-on that exports every m…",
+  "at": "2026-12-05T12:33:49.096926+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-05",
+  "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
+  "link": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
+  "summary": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the…",
+  "at": "2026-12-05T12:33:49.096926+00:00"
  }
 ]
