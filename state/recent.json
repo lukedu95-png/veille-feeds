@@ -2,156 +2,6 @@
  {
   "cat": "Risques outils",
   "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-12-04",
-  "title": "v0.47.2",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2",
-  "summary": "ComfyUI v0.47.2",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-03",
-  "title": "Automatic UV plugin?",
-  "link": "https://forum.godotengine.org/t/automatic-uv-plugin/148054",
-  "summary": "Godot Version 4.7 Question Is there a plugin for godot 4.7 that helps with making meshinstance3d’s have automatic uv gen for stuff like repeating textures? bec…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-03",
-  "title": "Resetting global_position from transformation/translation and global_mouse_position",
-  "link": "https://forum.godotengine.org/t/resetting-global-position-from-transformation-translation-and-global-mouse-position/148055",
-  "summary": "(topic deleted by author) 1 post - 1 participant Read full topic",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-04",
-  "title": "GitHub Copilot server-to-server authentication is now generally available",
-  "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-  "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agent…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-03",
-  "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-  "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-  "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-03",
-  "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-  "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-  "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering t…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "OBS - releases",
-  "date": "2026-12-03",
-  "title": "33.1.0-beta1: OBS Studio 33.1.0",
-  "link": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0-beta1",
-  "summary": "33.1 New Features Added support for VST3 filters [pkv] ( #12752 ) Added support for ASIO devices on Windows [pkv] ( #12733 )",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-03",
-  "title": "Silicon Valley, is this your king?",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-  "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do wit…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-03",
-  "title": "Rumors of the encryption AI apocalypse keep coming",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-  "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitc…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Build Something Real with ChatGPT Sites",
-  "link": "https://www.youtube.com/watch?v=XpP1A9elAGU",
-  "summary": "Pilates instructor Geetha Bheema thought she needed a perfect prompt. Instead, she talked through what she wanted and built a class planner with ChatGPT Sites.…",
-  "at": "2026-12-04T01:57:32.482089+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Built-in delegation with Decisions",
-  "link": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
-  "summary": "In this lesson, we’ll integrate GPT-Live with the Decisions API to get quick answers to predefined questions. We’ll cover the supported question types and how…",
-  "at": "2026-12-04T03:23:32.489032+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Built-in delegation with Responses",
-  "link": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
-  "summary": "In this lesson, we’ll explore how GPT-Live delegates more complex work to a backend while the conversation continues. We’ll compare built-in and client delegat…",
-  "at": "2026-12-04T03:23:32.489032+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Evaluating GPT-Live",
-  "link": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
-  "summary": "In this final lesson, we’ll learn how to evaluate GPT-Live performance along two axes, conversation quality and task completion. We’ll look at which metrics to…",
-  "at": "2026-12-04T03:23:32.489032+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero",
-  "link": "https://itch.io/jam/tripo-game-jam-chapter-zero",
-  "summary": "Hosted by Tripoai Starts in 2026-12-31T16:00:01Z · Lasts 30 days 42 joined",
-  "at": "2026-12-04T03:23:32.489032+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-04",
-  "title": "GTC DC Dev Community Spotlight",
-  "link": "https://www.youtube.com/watch?v=ON4Jq8aajWI",
-  "summary": "What are developers building with the latest advances in AI, and what can we learn from their experiences? Join the NVIDIA Developer Community live from GTC Wa…",
-  "at": "2026-12-04T04:45:56.749475+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
   "src": "Godot - blog",
   "date": "2026-12-04",
   "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
@@ -858,5 +708,55 @@
   "link": "https://www.kvraudio.com/news/rawl-releases-mixsphere-plugin-vst3-au-and-aax-70359?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70359",
   "summary": "RAWL has released Mixsphere , a real-time 3D mix visualization and frequency masking analysis plugin suite for macOS and Windows. Mixsphere maps each track in…",
   "at": "2026-12-05T03:47:53.033403+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-05",
+  "title": "Quoting Lawrence Lessig",
+  "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking.…",
+  "at": "2026-12-05T08:58:05.825399+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-05",
+  "title": "GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?",
+  "link": "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html",
+  "summary": "Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Stree…",
+  "at": "2026-12-05T08:58:05.825399+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-05",
+  "title": "Le pack Switch 2 avec Zelda: Ocarina of Time passe sous les 480 € avec un code promo",
+  "link": "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html",
+  "summary": "[Deal du jour] Un mois après la sortie du remake de The Legend of Zelda: Ocarina of Time, Cdiscount vend le pack Nintendo Switch 2 qui l'inclut à 479,99 € au l…",
+  "at": "2026-12-05T08:58:05.825399+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "GoedWare Game Jam Community Edition #2",
+  "link": "https://itch.io/jam/goedware-game-jam-community-edition-2",
+  "summary": "Hosted by GoedWare Starts in 2026-12-07T10:00:00Z · Lasts 7 days 33 joined Ranked",
+  "at": "2026-12-05T08:58:05.825399+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "RPG Maker Horror Game Jam #18: Cursed Hotel",
+  "link": "https://itch.io/jam/rpg-maker-horror-game-jam-18",
+  "summary": "Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 31 joined Ranked",
+  "at": "2026-12-05T08:58:05.825399+00:00"
  }
 ]
