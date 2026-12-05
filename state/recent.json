@@ -4,136 +4,6 @@
   "kind": "fait",
   "src": "Godot - blog",
   "date": "2026-12-04",
-  "title": "Godot Foundation Receives donation of console porting technology from W4 Games",
-  "link": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
-  "summary": "This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers.",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-04",
-  "title": "Basalt: The Cursed Vein announced at Devolver Direct",
-  "link": "https://forum.godotengine.org/t/basalt-the-cursed-vein-announced-at-devolver-direct/148064",
-  "summary": "Hello fellow game developers! Yesterday, our game Basalt: The Cursed Vein was announced at Devolver Direct. Yes, we are working with Devolver on bringing this…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-04",
-  "title": "“How I Turn Mocap Into Production-Ready Animation in Blender”",
-  "link": "https://www.blendernation.com/2026/12/04/2103-how-i-turn-mocap-into-production-ready-animation-in-blender/",
-  "summary": "Brian Kouhi shows his workflow for turning raw motion capture into production-ready animation in Blender. Source",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-04",
-  "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
-  "link": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-  "summary": "W4 Games, a partner of the open-source Godot game engine, has donated its commercial console porting technology to the Godot Foundation. Read more",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-04",
-  "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
-  "link": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-  "summary": "Back in October, I wrote about the \"slop grenade\" problem facing digital storefronts – the flood of AI-generated games that was overwhelming the input channels…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-12-04",
-  "title": "Scramble releases Chopped - Auto-Chop Sampler (Free & Pro; AU & VST3)",
-  "link": "https://www.kvraudio.com/news/scramble-releases-chopped---auto-chop-sampler-free-and-pro-au-and-vst3-70369?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70369",
-  "summary": "Scramble has released Chopped , an auto-chop sampler for macOS and Windows (VST3 / AU). Drop in any sample and Chopped reads its key and tempo, cuts the 16 str…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-04",
-  "title": "FL Studio 2026.2: PitchHiker pitch correction, Pressure compressor, and 6-stem separation",
-  "link": "https://rekkerd.org/fl-studio-2026-2-pitchhiker-pitch-correction-pressure-compressor-and-6-stem-separation/",
-  "summary": "Image-Line has released an update to its music production software for Windows and macOS. The latest version adds real-time pitch correction, a new compressor,…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-04",
-  "title": "Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts",
-  "link": "https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/",
-  "summary": "Après avoir inauguré sa nouvelle famille Qwen4 avec un énorme modèle Max mi-novembre, Alibaba vient de mettre à disposition un LLM beaucoup plus réduit, Qwen4-…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
-  "link": "https://www.youtube.com/watch?v=la8wDFOcAbM",
-  "summary": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stor…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-  "link": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
-  "summary": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones int…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-04",
-  "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
-  "link": "https://www.youtube.com/watch?v=7WAElql7uJM",
-  "summary": "So far, we’ve used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you upload a photo and get a co…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-04",
-  "title": "Open-Model Indic Language AI with NVIDIA Nemotron 3.5 Super VL",
-  "link": "https://www.youtube.com/watch?v=qtsh2OmbQqM",
-  "summary": "India is home to 1.4 billion people speaking 22 scheduled languages , yet most AI models are built for English. In this inaugural Nemotron Livestream India ses…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-04",
-  "title": "How to Secure AI Agents with OpenShell | Nemotron Labs",
-  "link": "https://www.youtube.com/watch?v=XzRPsWW4ROQ",
-  "summary": "Autonomous agents that run for hours to accomplish complex tasks need governance and controls outside the agent itself. The NVIDIA OpenShell Reference Architec…",
-  "at": "2026-12-04T11:14:36.994245+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "Godot - blog",
-  "date": "2026-12-04",
   "title": "Release candidate: Godot 4.8 RC 2",
   "link": "https://godotengine.org/article/release-candidate-godot-4-8-rc-2/",
   "summary": "Race to the finish!",
@@ -848,5 +718,115 @@
   "link": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
   "summary": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the…",
   "at": "2026-12-05T12:33:49.096926+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-05",
+  "title": "LLM's are overqualified",
+  "link": "https://forum.godotengine.org/t/llms-are-overqualified/148129",
+  "summary": "Training Sand to Think: Artificial General Intelligence & Future of Physics 7 posts - 5 participants Read full topic",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-05",
+  "title": "Some bugs around movement code",
+  "link": "https://forum.godotengine.org/t/some-bugs-around-movement-code/148116",
+  "summary": "Godot Version godot 4.4 Question dive kicking in my game causes some weird stuff its supposed to land me in the ground but it bounces me a bit losing speed, ca…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-05",
+  "title": "2D Button not working",
+  "link": "https://forum.godotengine.org/t/2d-button-not-working/148130",
+  "summary": "Godot Version Replace this line with your Godot version Question Anyone know why my button in 2d is not working? it just passes through and doesnt press and do…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-05",
+  "title": "Fixing ugly deformations with corrective bones in Blender and Rigify",
+  "link": "https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify/",
+  "summary": "Pierrick Picaut shows how corrective bones keep fingers, elbows and knees from collapsing when they bend, and how to build them into a Rigify meta rig so the s…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-05",
+  "title": "Quoting Joint statement from OpenAI and Anthropic",
+  "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects th…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-05",
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These fl…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-05",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company build…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-05",
+  "title": "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
+  "link": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
+  "summary": "Intermarché a dévoilé ce samedi 5 décembre 2026 la suite de sa publicité de Noël avec le loup « mal-aimé ». Cette fois, c'est la chanson Toi et moi contre le m…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-05",
+  "title": "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
+  "link": "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html",
+  "summary": "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de GTA 6, l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseig…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-05",
+  "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
+  "link": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
+  "summary": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie b…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-05",
+  "title": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
+  "link": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
+  "summary": "Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé…",
+  "at": "2026-12-05T22:41:07.968757+00:00"
  }
 ]
