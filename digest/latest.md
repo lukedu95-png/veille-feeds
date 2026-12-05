@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-05 01:54 UTC (collecté sur les dernières 26 h)
-85 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-05 03:47 UTC (collecté sur les dernières 26 h)
+86 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **[$10,0000+ Cash Prize + GDC 2027] Tripothon S1.5 Game Jam: Chapter Zero** — Hosted by Tripoai Starts in 2026-12-31T16:00:01Z · Lasts 30 days 42 joined <https://itch.io/jam/tripo-game-jam-chapter-zero>
@@ -19,6 +19,7 @@
 - [fait] GameDiscoverCo · 2026-12-04 · **November 2026’s top new PC & console games, revealed...** — Wonder what’s #1? Also: the latest discovery news & this/last week in new releases... <https://newsletter.gamediscover.co/p/november-2026s-top-new-pc-and-console>
 
 ## Musique
+- [fait] KVR - effets · 2026-12-05 · **RAWL Releases Mixsphere Plugin (VST3, AU & AAX)** — RAWL has released Mixsphere , a real-time 3D mix visualization and frequency masking analysis plugin suite for macOS and Windows. Mixsphere maps each track in… <https://www.kvraudio.com/news/rawl-releases-mixsphere-plugin-vst3-au-and-aax-70359?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70359>
 - [fait] KVR - instruments · 2026-12-04 · **Scramble releases Chopped - Auto-Chop Sampler (Free & Pro; AU & VST3)** — Scramble has released Chopped , an auto-chop sampler for macOS and Windows (VST3 / AU). Drop in any sample and Chopped reads its key and tempo, cuts the 16 str… <https://www.kvraudio.com/news/scramble-releases-chopped---auto-chop-sampler-free-and-pro-au-and-vst3-70369?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70369>
 - [fait] Rekkerd.org · 2026-12-04 · **FL Studio 2026.2: PitchHiker pitch correction, Pressure compressor, and 6-stem separation** — Image-Line has released an update to its music production software for Windows and macOS. The latest version adds real-time pitch correction, a new compressor,… <https://rekkerd.org/fl-studio-2026-2-pitchhiker-pitch-correction-pressure-compressor-and-6-stem-separation/>
 - [fait] KVR - top stories · 2026-12-04 · **Best Audio and MIDI Software - 2026 KVR Readers' Choice Awards Winners** — The votes are in and we can reveal the winners of the KVR Readers' Choice Awards 2026 . Every year KVR members nominate and vote for the software and hardware… <https://www.kvraudio.com/news/-70341?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70341>
