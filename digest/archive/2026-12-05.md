@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-05 08:58 UTC (collecté sur les dernières 26 h)
-76 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-05 10:57 UTC (collecté sur les dernières 26 h)
+80 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **$40 Unremarkable Game Jam 3** — Hosted by Unremarkable1 Starts in 2026-12-26T18:59:59Z · Lasts 14 days 44 joined Ranked <https://itch.io/jam/unremarkable-game-jam-3>
@@ -54,6 +54,8 @@
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-04 · **Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)** — Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web applica… <https://simonwillison.net/2026/Dec/4/datasette-lite/>
 
 ## Outils gratuits
+- [fait] BlenderNation · 2026-12-05 · **Realtime lens flares in Blender with the new Compositing and Effects tab** — Zach Reinhardt shows how to add realtime lens flares in Eevee and Cycles using the new Compositing and Effects tab in Blender 5.3. Because the effect is compos… <https://www.blendernation.com/2026/12/05/realtime-lens-flares-in-blender-with-the-new-compositing-and-effects-tab/>
+- [fait] BlenderNation · 2026-12-05 · **Best of Blender Artists: 2026-49** — Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen… <https://www.blendernation.com/2026/12/05/best-of-blender-artists-2026-49/>
 - [fait] BlenderNation · 2026-12-04 · **“How I Turn Mocap Into Production-Ready Animation in Blender”** — Brian Kouhi shows his workflow for turning raw motion capture into production-ready animation in Blender. Source <https://www.blendernation.com/2026/12/04/2103-how-i-turn-mocap-into-production-ready-animation-in-blender/>
 - [avis] Hacker News - front page · 2026-12-04 · **Did AI rediscover a cryptographic attack NSA had known since 2015?** — Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 660 # Comments: 470 <https://an.dywa.ng/ecc.html>
 - [avis] Hacker News - front page · 2026-12-04 · **Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)** — Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/it… <https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/>
@@ -67,6 +69,7 @@
 ## Rapport à l'IA
 - [fait] Numerama · 2026-12-05 · **GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?** — Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Stree… <https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html>
 - [fait] Numerama · 2026-12-05 · **Le pack Switch 2 avec Zelda: Ocarina of Time passe sous les 480 € avec un code promo** — [Deal du jour] Un mois après la sortie du remake de The Legend of Zelda: Ocarina of Time, Cdiscount vend le pack Nintendo Switch 2 qui l'inclut à 479,99 € au l… <https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html>
+- [fait] Numerama · 2026-12-05 · **GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher** — Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € av… <https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html>
 - [fait] Next.ink · 2026-12-04 · **Qwen4-35B-A3B : 35 milliards de paramètres et une architecture hybride à poids ouverts** — Après avoir inauguré sa nouvelle famille Qwen4 avec un énorme modèle Max mi-novembre, Alibaba vient de mettre à disposition un LLM beaucoup plus réduit, Qwen4-… <https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/>
 - [fait] Ars Technica · 2026-12-04 · **California to chatbot-weary customers: Starting in 2027, you can demand a human agent** — Large companies must offer a real person within 15 minutes or schedule a call. <https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/>
 - [fait] Ars Technica · 2026-12-04 · **Ars Live: How to make sure AI benefits society** — Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights. <https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/>
@@ -80,6 +83,7 @@
 
 ## Risques outils
 - [fait] ComfyUI - releases · 2026-12-05 · **v0.47.3** — ComfyUI v0.47.3 <https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3>
+- [avis] Forum Godot (top jour) · 2026-12-05 · **How do u make a save funnction 4 nodes** — How do u create save function for instantated() stuff Godot 4.7.2 stable, mobile How do u make a save function that can save an instance u make, like i have a… <https://forum.godotengine.org/t/how-do-u-make-a-save-funnction-4-nodes/148099>
 - [fait] Godot - blog · 2026-12-04 · **Godot Foundation Receives donation of console porting technology from W4 Games** — This major contribution will allow the Godot Foundation to make console porting tools available free of charge to authorized developers. <https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/>
 - [avis] Forum Godot (top jour) · 2026-12-04 · **Basalt: The Cursed Vein announced at Devolver Direct** — Hello fellow game developers! Yesterday, our game Basalt: The Cursed Vein was announced at Devolver Direct. Yes, we are working with Devolver on bringing this… <https://forum.godotengine.org/t/basalt-the-cursed-vein-announced-at-devolver-direct/148064>
 - [fait] Godot - blog · 2026-12-04 · **Release candidate: Godot 4.8 RC 2** — Race to the finish! <https://godotengine.org/article/release-candidate-godot-4-8-rc-2/>
