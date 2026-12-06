@@ -1,65 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-12-05",
-  "title": "v0.47.3",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3",
-  "summary": "ComfyUI v0.47.3",
-  "at": "2026-12-05T01:54:53.419374+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-04",
-  "title": "Need Help with a Unique Physics-Based Movement Engine!",
-  "link": "https://forum.godotengine.org/t/need-help-with-a-unique-physics-based-movement-engine/148098",
-  "summary": "Godot Version 4.5 Question Hi everybody! I’ve been working on a movement engine for a game. The basic idea is that you use the two analog sticks on the control…",
-  "at": "2026-12-05T01:54:53.419374+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-04",
-  "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-  "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
-  "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunc…",
-  "at": "2026-12-05T01:54:53.419374+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-04",
-  "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-  "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-  "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web applica…",
-  "at": "2026-12-05T01:54:53.419374+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)",
-  "link": "https://itch.io/jam/slapjam-ai-4",
-  "summary": "Hosted by slapjam Starts in 2026-12-29T15:00:00Z · Lasts 2 days 33 joined Ranked Next",
-  "at": "2026-12-05T01:54:53.419374+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - effets",
-  "date": "2026-12-05",
-  "title": "RAWL Releases Mixsphere Plugin (VST3, AU & AAX)",
-  "link": "https://www.kvraudio.com/news/rawl-releases-mixsphere-plugin-vst3-au-and-aax-70359?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70359",
-  "summary": "RAWL has released Mixsphere , a real-time 3D mix visualization and frequency masking analysis plugin suite for macOS and Windows. Mixsphere maps each track in…",
-  "at": "2026-12-05T03:47:53.033403+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "avis",
   "src": "Simon Willison (tests d'outils IA)",
@@ -338,5 +278,25 @@
   "link": "https://itch.io/jam/micro-jam-072",
   "summary": "Hosted by tommy Starts in 2026-12-26T01:00:00Z · Lasts 2 days 31 joined Ranked",
   "at": "2026-12-06T01:01:53.893848+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "My 3D game is pixelated, static like",
+  "link": "https://forum.godotengine.org/t/my-3d-game-is-pixelated-static-like/148147",
+  "summary": "Godot Version I am currently using godot 4.7.2 Forward+ Vulkan (with fallback to D3D12) Problem I have been making a short 3d game to test this side of the eng…",
+  "at": "2026-12-06T08:47:52.295940+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-06",
+  "title": "On dirait une lampe à lave des années 70, mais ce petit radiateur réchauffe une pièce en quelques minutes",
+  "link": "https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html",
+  "summary": "Il a la taille d'une lampe de chevet, il en a presque l'allure, et pourtant ce n'est pas sa fonction. Avec son chapeau qui se soulève, le Dreo 720S permet de c…",
+  "at": "2026-12-06T08:47:52.295940+00:00"
  }
 ]

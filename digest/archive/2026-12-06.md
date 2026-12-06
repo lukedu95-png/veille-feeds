@@ -1,14 +1,12 @@
-# Digest veille — 2026-12-06 03:28 UTC (collecté sur les dernières 26 h)
-34 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-06 08:47 UTC (collecté sur les dernières 26 h)
+30 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)** — Hosted by slapjam Starts in 2026-12-29T15:00:00Z · Lasts 2 days 33 joined Ranked Next <https://itch.io/jam/slapjam-ai-4>
 - [fait] itch.io - jams à venir · ? · **GoedWare Game Jam Community Edition #2** — Hosted by GoedWare Starts in 2026-12-07T10:00:00Z · Lasts 7 days 33 joined Ranked <https://itch.io/jam/goedware-game-jam-community-edition-2>
 - [fait] itch.io - jams à venir · ? · **RPG Maker Horror Game Jam #18: Cursed Hotel** — Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 31 joined Ranked <https://itch.io/jam/rpg-maker-horror-game-jam-18>
 - [fait] itch.io - jams à venir · ? · **Micro Jam 072: Constellations ($350+ Prizes)** — Hosted by tommy Starts in 2026-12-26T01:00:00Z · Lasts 2 days 31 joined Ranked <https://itch.io/jam/micro-jam-072>
 
 ## Musique
-- [fait] KVR - effets · 2026-12-05 · **RAWL Releases Mixsphere Plugin (VST3, AU & AAX)** — RAWL has released Mixsphere , a real-time 3D mix visualization and frequency masking analysis plugin suite for macOS and Windows. Mixsphere maps each track in… <https://www.kvraudio.com/news/rawl-releases-mixsphere-plugin-vst3-au-and-aax-70359?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70359>
 - [fait] Bedroom Producers Blog · 2026-12-05 · **DBridge is a FREE diode-bridge compressor from Analog Obsession** — You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the… <https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/>
 
 ## Opportunités IA
@@ -16,8 +14,6 @@
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **Quoting Joint statement from OpenAI and Anthropic** — In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects th… <https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)** — Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasett… <https://simonwillison.net/2026/Dec/5/datasette-agent/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **datasette-llm 0.2a0** — Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a data… <https://simonwillison.net/2026/Dec/5/datasette-llm/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-04 · **Talk Python: Hello Python 3.15, now we can use 3.11** — Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunc… <https://simonwillison.net/2026/Dec/4/talk-python/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-04 · **Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)** — Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web applica… <https://simonwillison.net/2026/Dec/4/datasette-lite/>
 
 ## Outils gratuits
 - [fait] BlenderNation · 2026-12-05 · **Realtime lens flares in Blender with the new Compositing and Effects tab** — Zach Reinhardt shows how to add realtime lens flares in Eevee and Cycles using the new Compositing and Effects tab in Blender 5.3. Because the effect is compos… <https://www.blendernation.com/2026/12/05/realtime-lens-flares-in-blender-with-the-new-compositing-and-effects-tab/>
@@ -26,6 +22,7 @@
 - [fait] BlenderNation · 2026-12-05 · **Fixing ugly deformations with corrective bones in Blender and Rigify** — Pierrick Picaut shows how corrective bones keep fingers, elbows and knees from collapsing when they bend, and how to build them into a Rigify meta rig so the s… <https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify/>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-06 · **On dirait une lampe à lave des années 70, mais ce petit radiateur réchauffe une pièce en quelques minutes** — Il a la taille d'une lampe de chevet, il en a presque l'allure, et pourtant ce n'est pas sa fonction. Avec son chapeau qui se soulève, le Dreo 720S permet de c… <https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html>
 - [fait] Numerama · 2026-12-05 · **GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?** — Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Stree… <https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html>
 - [fait] Numerama · 2026-12-05 · **Le pack Switch 2 avec Zelda: Ocarina of Time passe sous les 480 € avec un code promo** — [Deal du jour] Un mois après la sortie du remake de The Legend of Zelda: Ocarina of Time, Cdiscount vend le pack Nintendo Switch 2 qui l'inclut à 479,99 € au l… <https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html>
 - [fait] Numerama · 2026-12-05 · **GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher** — Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € av… <https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html>
@@ -37,7 +34,7 @@
 - [fait] Next.ink · 2026-12-05 · **Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?** — Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé… <https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/>
 
 ## Risques outils
-- [fait] ComfyUI - releases · 2026-12-05 · **v0.47.3** — ComfyUI v0.47.3 <https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3>
+- [avis] Forum Godot (top jour) · 2026-12-06 · **My 3D game is pixelated, static like** — Godot Version I am currently using godot 4.7.2 Forward+ Vulkan (with fallback to D3D12) Problem I have been making a short 3d game to test this side of the eng… <https://forum.godotengine.org/t/my-3d-game-is-pixelated-static-like/148147>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **How do u make a save funnction 4 nodes** — How do u create save function for instantated() stuff Godot 4.7.2 stable, mobile How do u make a save function that can save an instance u make, like i have a… <https://forum.godotengine.org/t/how-do-u-make-a-save-funnction-4-nodes/148099>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **How to connect signal with parameters using C#?** — Godot Version Godot 4.7.2.stable.mono Question I have my root node of the scene emitting a custom signal (which emits a reference to itself in the scene tree):… <https://forum.godotengine.org/t/how-to-connect-signal-with-parameters-using-c/148107>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **how do i make infinite wave system** — Godot Version 4.7.2 stable Question ive been trying to create an infinite wave system for 3 days but there are no tutorials and i dont want to use AI. i have a… <https://forum.godotengine.org/t/how-do-i-make-infinite-wave-system/148111>
@@ -45,5 +42,4 @@
 - [avis] Forum Godot (top jour) · 2026-12-05 · **LLM's are overqualified** — Training Sand to Think: Artificial General Intelligence & Future of Physics 7 posts - 5 participants Read full topic <https://forum.godotengine.org/t/llms-are-overqualified/148129>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **Some bugs around movement code** — Godot Version godot 4.4 Question dive kicking in my game causes some weird stuff its supposed to land me in the ground but it bounces me a bit losing speed, ca… <https://forum.godotengine.org/t/some-bugs-around-movement-code/148116>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **2D Button not working** — Godot Version Replace this line with your Godot version Question Anyone know why my button in 2d is not working? it just passes through and doesnt press and do… <https://forum.godotengine.org/t/2d-button-not-working/148130>
-- [avis] Forum Godot (top jour) · 2026-12-04 · **Need Help with a Unique Physics-Based Movement Engine!** — Godot Version 4.5 Question Hi everybody! I’ve been working on a movement engine for a game. The basic idea is that you use the two analog sticks on the control… <https://forum.godotengine.org/t/need-help-with-a-unique-physics-based-movement-engine/148098>
 
