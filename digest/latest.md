@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-06 08:47 UTC (collecté sur les dernières 26 h)
-30 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-06 10:38 UTC (collecté sur les dernières 26 h)
+31 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **GoedWare Game Jam Community Edition #2** — Hosted by GoedWare Starts in 2026-12-07T10:00:00Z · Lasts 7 days 33 joined Ranked <https://itch.io/jam/goedware-game-jam-community-edition-2>
@@ -35,6 +35,7 @@
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-12-06 · **My 3D game is pixelated, static like** — Godot Version I am currently using godot 4.7.2 Forward+ Vulkan (with fallback to D3D12) Problem I have been making a short 3d game to test this side of the eng… <https://forum.godotengine.org/t/my-3d-game-is-pixelated-static-like/148147>
+- [avis] Forum Godot (top jour) · 2026-12-06 · **Need help with Graph2D plugin** — Godot Version Godot_v4.7.2-stable_win64 Question So, I am making a satirical game about the stock market for a college project, and I wanted to use a plugin to… <https://forum.godotengine.org/t/need-help-with-graph2d-plugin/148154>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **How do u make a save funnction 4 nodes** — How do u create save function for instantated() stuff Godot 4.7.2 stable, mobile How do u make a save function that can save an instance u make, like i have a… <https://forum.godotengine.org/t/how-do-u-make-a-save-funnction-4-nodes/148099>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **How to connect signal with parameters using C#?** — Godot Version Godot 4.7.2.stable.mono Question I have my root node of the scene emitting a custom signal (which emits a reference to itself in the scene tree):… <https://forum.godotengine.org/t/how-to-connect-signal-with-parameters-using-c/148107>
 - [avis] Forum Godot (top jour) · 2026-12-05 · **how do i make infinite wave system** — Godot Version 4.7.2 stable Question ive been trying to create an infinite wave system for 3 days but there are no tutorials and i dont want to use AI. i have a… <https://forum.godotengine.org/t/how-do-i-make-infinite-wave-system/148111>

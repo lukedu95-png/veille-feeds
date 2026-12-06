@@ -298,5 +298,15 @@
   "link": "https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html",
   "summary": "Il a la taille d'une lampe de chevet, il en a presque l'allure, et pourtant ce n'est pas sa fonction. Avec son chapeau qui se soulève, le Dreo 720S permet de c…",
   "at": "2026-12-06T08:47:52.295940+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "Need help with Graph2D plugin",
+  "link": "https://forum.godotengine.org/t/need-help-with-graph2d-plugin/148154",
+  "summary": "Godot Version Godot_v4.7.2-stable_win64 Question So, I am making a satirical game about the stock market for a college project, and I wanted to use a plugin to…",
+  "at": "2026-12-06T10:38:17.979315+00:00"
  }
 ]
