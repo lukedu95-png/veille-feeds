@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-05",
-  "title": "Quoting Lawrence Lessig",
-  "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-  "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking.…",
-  "at": "2026-12-05T08:58:05.825399+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-05",
-  "title": "GTA 6, Liberty City, mode zombies… Et si un moddeur avait découvert le prochain DLC de Rockstar ?",
-  "link": "https://www.numerama.com/pop-culture/2392809-gta-6-liberty-city-mode-zombies-et-si-un-moddeur-avait-decouvert-le-prochain-dlc-de-rockstar.html",
-  "summary": "Rockstar Games aurait-il caché une nouvelle ville dans GTA 6 ? En explorant les fichiers du jeu, un moddeur a réussi à dévoiler l'intégralité du décor de Stree…",
-  "at": "2026-12-05T08:58:05.825399+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-05",
-  "title": "Le pack Switch 2 avec Zelda: Ocarina of Time passe sous les 480 € avec un code promo",
-  "link": "https://www.numerama.com/tech/2392799-le-pack-switch-2-avec-zelda-ocarina-of-time-passe-sous-les-480-e-avec-un-code-promo.html",
-  "summary": "[Deal du jour] Un mois après la sortie du remake de The Legend of Zelda: Ocarina of Time, Cdiscount vend le pack Nintendo Switch 2 qui l'inclut à 479,99 € au l…",
-  "at": "2026-12-05T08:58:05.825399+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "GoedWare Game Jam Community Edition #2",
-  "link": "https://itch.io/jam/goedware-game-jam-community-edition-2",
-  "summary": "Hosted by GoedWare Starts in 2026-12-07T10:00:00Z · Lasts 7 days 33 joined Ranked",
-  "at": "2026-12-05T08:58:05.825399+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "RPG Maker Horror Game Jam #18: Cursed Hotel",
-  "link": "https://itch.io/jam/rpg-maker-horror-game-jam-18",
-  "summary": "Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 31 joined Ranked",
-  "at": "2026-12-05T08:58:05.825399+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -308,5 +258,55 @@
   "link": "https://forum.godotengine.org/t/need-help-with-graph2d-plugin/148154",
   "summary": "Godot Version Godot_v4.7.2-stable_win64 Question So, I am making a satirical game about the stock market for a college project, and I wanted to use a plugin to…",
   "at": "2026-12-06T10:38:17.979315+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "Looking for a godot teamate",
+  "link": "https://forum.godotengine.org/t/looking-for-a-godot-teamate/148163",
+  "summary": "Godot Version Replace this line with your Godot version Question Hi! I’m looking for a partner to program with in Godot 4. Level: intermediate I want to make:…",
+  "at": "2026-12-06T12:34:05.315771+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "Game Development Long Term Group",
+  "link": "https://forum.godotengine.org/t/game-development-long-term-group/148162",
+  "summary": "Looking for beginner developers to form a small indie team I’m looking for 2–3 other beginner Godot developers to create a game together. I have some programmi…",
+  "at": "2026-12-06T12:34:05.315771+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "Sports in Motion: Motion Sports game where your phone is the controller",
+  "link": "https://forum.godotengine.org/t/sports-in-motion-motion-sports-game-where-your-phone-is-the-controller/148161",
+  "summary": "Hi all! I’ve been building a motion sports game in Godot and I just finished the announcement trailer. TRAILER The idea: your phone is the controller. You scan…",
+  "at": "2026-12-06T12:34:05.315771+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-06",
+  "title": "How to make your first 3D character in Blender",
+  "link": "https://www.blendernation.com/2026/12/06/how-to-make-your-first-3d-character-in-blender/",
+  "summary": "Keelan Jon builds a low poly space knight out of the default cube in ten minutes, and you can follow along. Source",
+  "at": "2026-12-06T12:34:05.315771+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-06",
+  "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+  "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+  "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+  "at": "2026-12-06T12:34:05.315771+00:00"
  }
 ]
