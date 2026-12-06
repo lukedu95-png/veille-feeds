@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-05 22:41 UTC (collecté sur les dernières 26 h)
-83 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-06 01:01 UTC (collecté sur les dernières 26 h)
+86 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **$40 Unremarkable Game Jam 3** — Hosted by Unremarkable1 Starts in 2026-12-26T18:59:59Z · Lasts 14 days 44 joined Ranked <https://itch.io/jam/unremarkable-game-jam-3>
@@ -10,6 +10,7 @@
 - [fait] itch.io - jams à venir · ? · **Slapjam #4: Monthly AI Game Jam (48-hour game hackathon)** — Hosted by slapjam Starts in 2026-12-29T15:00:00Z · Lasts 2 days 33 joined Ranked Next <https://itch.io/jam/slapjam-ai-4>
 - [fait] itch.io - jams à venir · ? · **GoedWare Game Jam Community Edition #2** — Hosted by GoedWare Starts in 2026-12-07T10:00:00Z · Lasts 7 days 33 joined Ranked <https://itch.io/jam/goedware-game-jam-community-edition-2>
 - [fait] itch.io - jams à venir · ? · **RPG Maker Horror Game Jam #18: Cursed Hotel** — Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 31 joined Ranked <https://itch.io/jam/rpg-maker-horror-game-jam-18>
+- [fait] itch.io - jams à venir · ? · **Micro Jam 072: Constellations ($350+ Prizes)** — Hosted by tommy Starts in 2026-12-26T01:00:00Z · Lasts 2 days 31 joined Ranked <https://itch.io/jam/micro-jam-072>
 
 ## Jeu indé / marché
 - [fait] Game Developer · 2026-12-04 · **Developers using Godot Engine can now port to console without going through W4 Games** — W4 Games has donated its console porting technology to the Godot Foundation, which will make its console porting tools available for free. <https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4>
@@ -31,6 +32,8 @@
 ## Opportunités IA
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **Quoting Lawrence Lessig** — The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking.… <https://simonwillison.net/2026/Dec/5/lawrence-lessig/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **Quoting Joint statement from OpenAI and Anthropic** — In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects th… <https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/>
+- [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)** — Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasett… <https://simonwillison.net/2026/Dec/5/datasette-agent/>
+- [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **datasette-llm 0.2a0** — Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a data… <https://simonwillison.net/2026/Dec/5/datasette-llm/>
 - [fait] OpenAI - news · 2026-12-04 · **Expanding AI access for California’s public servants** — Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote. <https://openai.com/index/expanding-ai-access-california-government>
 - [fait] Hugging Face - blog · 2026-12-04 · **Ash: a leading Physical AI model built for the edge** —  <https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model>
 - [fait] GitHub - changelog · 2026-12-04 · **Copilot usage metrics API adds user pull request activity** — The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row inc… <https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/>
