@@ -4,96 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-05",
-  "title": "How do u make a save funnction 4 nodes",
-  "link": "https://forum.godotengine.org/t/how-do-u-make-a-save-funnction-4-nodes/148099",
-  "summary": "How do u create save function for instantated() stuff Godot 4.7.2 stable, mobile How do u make a save function that can save an instance u make, like i have a…",
-  "at": "2026-12-05T10:57:47.244470+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-05",
-  "title": "Realtime lens flares in Blender with the new Compositing and Effects tab",
-  "link": "https://www.blendernation.com/2026/12/05/realtime-lens-flares-in-blender-with-the-new-compositing-and-effects-tab/",
-  "summary": "Zach Reinhardt shows how to add realtime lens flares in Eevee and Cycles using the new Compositing and Effects tab in Blender 5.3. Because the effect is compos…",
-  "at": "2026-12-05T10:57:47.244470+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-05",
-  "title": "Best of Blender Artists: 2026-49",
-  "link": "https://www.blendernation.com/2026/12/05/best-of-blender-artists-2026-49/",
-  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen…",
-  "at": "2026-12-05T10:57:47.244470+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-05",
-  "title": "GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €, ou l’imprimer vous-même pour moins cher",
-  "link": "https://www.numerama.com/pop-culture/2392837-gta-6-vous-pouvez-acheter-la-carte-officielle-de-leonida-pour-12-e-ou-limprimer-vous-meme-pour-moins-cher.html",
-  "summary": "Rockstar Games commercialise enfin la carte physique de GTA 6. Affichée à seulement 0,99 € sur sa boutique officielle, elle revient toutefois à près de 13 € av…",
-  "at": "2026-12-05T10:57:47.244470+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
-  "title": "How to connect signal with parameters using C#?",
-  "link": "https://forum.godotengine.org/t/how-to-connect-signal-with-parameters-using-c/148107",
-  "summary": "Godot Version Godot 4.7.2.stable.mono Question I have my root node of the scene emitting a custom signal (which emits a reference to itself in the scene tree):…",
-  "at": "2026-12-05T12:33:49.096926+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
-  "title": "how do i make infinite wave system",
-  "link": "https://forum.godotengine.org/t/how-do-i-make-infinite-wave-system/148111",
-  "summary": "Godot Version 4.7.2 stable Question ive been trying to create an infinite wave system for 3 days but there are no tutorials and i dont want to use AI. i have a…",
-  "at": "2026-12-05T12:33:49.096926+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
-  "title": "Unsafe Call when calling function on Global script",
-  "link": "https://forum.godotengine.org/t/unsafe-call-when-calling-function-on-global-script/148112",
-  "summary": "Godot Version 4.7.2 Question I have a StateManager that I added to the globals as GlobalStateManager (since it can’t be the same name.) Then I have a resume bu…",
-  "at": "2026-12-05T12:33:49.096926+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-05",
-  "title": "Mesh Saver: Export assets directly to your game engine",
-  "link": "https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine/",
-  "summary": "Game projects usually keep many assets in one .blend file, but game engines expect one file per asset. Mesh Saver is a free Blender add-on that exports every m…",
-  "at": "2026-12-05T12:33:49.096926+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-05",
-  "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
-  "link": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
-  "summary": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the…",
-  "at": "2026-12-05T12:33:49.096926+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
   "title": "LLM's are overqualified",
   "link": "https://forum.godotengine.org/t/llms-are-overqualified/148129",
   "summary": "Training Sand to Think: Artificial General Intelligence & Future of Physics 7 posts - 5 participants Read full topic",
@@ -308,5 +218,165 @@
   "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
   "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
   "at": "2026-12-06T12:34:05.315771+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-06",
+  "title": "Making open-source models reliable research assistants for mathematicians",
+  "link": "https://hy.tencent.ai/research/hymath?langVersion=en",
+  "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 685 # Comments: 267",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-06",
+  "title": "LLM UI smells and how to avoid them",
+  "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 563 # Comments:…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "Invalid Call. Nonexistent function 'is_empty' in base 'Nil'",
+  "link": "https://forum.godotengine.org/t/invalid-call-nonexistent-function-is-empty-in-base-nil/148187",
+  "summary": "Godot Version 4.7 stable Question Hi all, first time posting here. I’m getting the above error despite following a tutorial to the T and I’m hoping someone can…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "I'm building a hobby game development studio for free-to-play, open-source games",
+  "link": "https://forum.godotengine.org/t/im-building-a-hobby-game-development-studio-for-free-to-play-open-source-games/148185",
+  "summary": "Introducing The Free Game Society We are looking for unfinished games with potential that our community can wrap up, polish and then release as free-to-play an…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "Any way to browse files outside of the project in the Godot Editor?",
+  "link": "https://forum.godotengine.org/t/any-way-to-browse-files-outside-of-the-project-in-the-godot-editor/148173",
+  "summary": "Godot Version 4.7 Question Often when I’m working on a Godot project, there will be files relevant to the project that are not part of the project itself. So,…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-06",
+  "title": "Simpler: a free, open-source rendering app built on Blender and Cycles",
+  "link": "https://www.blendernation.com/2026/12/06/simpler-a-free-open-source-rendering-app-built-on-blender-and-cycles/",
+  "summary": "Simpler is a free, GPL-licensed Windows application that puts Blender 5.2 and Cycles behind a simpler interface focused on photorealistic stills for architectu…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-06",
+  "title": "CG General: a diagnostic add-on that finds what’s wrong with your scene before you render it",
+  "link": "https://www.blendernation.com/2026/12/06/cg-general-a-diagnostic-add-on-that-finds-whats-wrong-with-your-scene-before-you-render-it/",
+  "summary": "CG General is a Blender add-on that checks your scene for problems before you render, and tells you what to fix without changing anything on its own. Source",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-06",
+  "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+  "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+  "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live in…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-06",
+  "title": "Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
+  "link": "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/",
+  "summary": "I love Tom Wolfe’s patches, and I’d easily rate them among the best around, alongside Luftrum’s. The great news is that his Synth Vault Advent calendar is back…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-06",
+  "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+  "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+  "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-06",
+  "title": "Apple could build an App Store for AI agents",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-06",
+  "title": "YouTube is demonetizing AI music",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-06",
+  "title": "Des cryptographes devinent ce que l’IA aurait cassé, Google Chrome va lâcher une partie des certificats HTTPS et une faille prend le contrôle de Linux sans un…",
+  "link": "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html",
+  "summary": "Trois actualités à retenir cette semaine dans le cyberespace, des cryptographes qui déduisent des consignes de la NSA quels algorithmes l'IA aurait fragilisés,…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-06",
+  "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+  "link": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+  "summary": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts »…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-06",
+  "title": "The habit that gets your PR merged at OpenClaw",
+  "link": "https://www.youtube.com/shorts/rAeUoja09uU",
+  "summary": "Throwing an unverified pull request over the fence and disappearing rarely works in open source. In this short, OpenClaw's creator explains the simple habits t…",
+  "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "20 Million Second Game Jam",
+  "link": "https://itch.io/jam/20ms-game-jam-2",
+  "summary": "Hosted by marc , Akzidenz , xenobrain Starts in 2026-12-12T19:00:00Z · Lasts 231 days 34 joined",
+  "at": "2026-12-06T22:45:22.881161+00:00"
  }
 ]
