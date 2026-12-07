@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-07 01:17 UTC
+Run : 2026-12-07 03:46 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Run : 2026-12-07 01:17 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 8 | 0 |
-| Forum Godot (top jour) | OK | 21 | 1 |
+| Forum Godot (top jour) | OK | 21 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -59,7 +59,7 @@ Run : 2026-12-07 01:17 UTC
 | Google (YouTube : Google) | OK | 15 | 0 |
 | Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
-| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
+| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 1 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |

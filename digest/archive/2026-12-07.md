@@ -1,18 +1,16 @@
-# Digest veille — 2026-12-07 01:17 UTC (collecté sur les dernières 26 h)
-28 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-07 03:46 UTC (collecté sur les dernières 26 h)
+26 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **Micro Jam 072: Constellations ($350+ Prizes)** — Hosted by tommy Starts in 2026-12-26T01:00:00Z · Lasts 2 days 31 joined Ranked <https://itch.io/jam/micro-jam-072>
 - [fait] itch.io - jams à venir · ? · **20 Million Second Game Jam** — Hosted by marc , Akzidenz , xenobrain Starts in 2026-12-12T19:00:00Z · Lasts 231 days 34 joined <https://itch.io/jam/20ms-game-jam-2>
 
 ## Musique
 - [fait] Bedroom Producers Blog · 2026-12-06 · **Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva** — I love Tom Wolfe’s patches, and I’d easily rate them among the best around, alongside Luftrum’s. The great news is that his Synth Vault Advent calendar is back… <https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/>
 
 ## Opportunités IA
+- [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-07 · **Live from NeurIPS: Meet the Researchers | Nemotron Labs** — NeurIPS is underway in Sydney, and Nemotron Labs is broadcasting live from the conference. In this Meet the Researchers session, you'll hear directly from the… <https://www.youtube.com/watch?v=PjmrQ4hxhug>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-06 · **Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)** — Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live in… <https://simonwillison.net/2026/Dec/6/datasette-apps/>
 - [fait] GitHub (YouTube : GitHub) · 2026-12-06 · **The habit that gets your PR merged at OpenClaw** — Throwing an unverified pull request over the fence and disappearing rarely works in open source. In this short, OpenClaw's creator explains the simple habits t… <https://www.youtube.com/shorts/rAeUoja09uU>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)** — Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasett… <https://simonwillison.net/2026/Dec/5/datasette-agent/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-05 · **datasette-llm 0.2a0** — Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a data… <https://simonwillison.net/2026/Dec/5/datasette-llm/>
 
 ## Outils gratuits
 - [fait] BlenderNation · 2026-12-06 · **How to make your first 3D character in Blender** — Keelan Jon builds a low poly space knight out of the default cube in ten minutes, and you can follow along. Source <https://www.blendernation.com/2026/12/06/how-to-make-your-first-3d-character-in-blender/>

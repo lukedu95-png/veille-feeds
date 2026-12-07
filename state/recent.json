@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-05",
-  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-  "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-  "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasett…",
-  "at": "2026-12-06T01:01:53.893848+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-05",
-  "title": "datasette-llm 0.2a0",
-  "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-  "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a data…",
-  "at": "2026-12-06T01:01:53.893848+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Micro Jam 072: Constellations ($350+ Prizes)",
-  "link": "https://itch.io/jam/micro-jam-072",
-  "summary": "Hosted by tommy Starts in 2026-12-26T01:00:00Z · Lasts 2 days 31 joined Ranked",
-  "at": "2026-12-06T01:01:53.893848+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -278,5 +248,15 @@
   "link": "https://forum.godotengine.org/t/v4-8-can-both-windows-11-and-macos-platforms-be-exported-under-linux-godot-engine/148196",
   "summary": "Godot Version v4.8.rc2.official [5ba7e0ac4] - CachyOS KDE Plasma x86_64 mini PC Question Can both Windows 11 and macOS platforms be exported under Linux Godot…",
   "at": "2026-12-07T01:17:37.972110+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-07",
+  "title": "Live from NeurIPS: Meet the Researchers | Nemotron Labs",
+  "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
+  "summary": "NeurIPS is underway in Sydney, and Nemotron Labs is broadcasting live from the conference. In this Meet the Researchers session, you'll hear directly from the…",
+  "at": "2026-12-07T03:46:30.418848+00:00"
  }
 ]
