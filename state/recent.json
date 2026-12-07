@@ -258,5 +258,115 @@
   "link": "https://www.youtube.com/watch?v=PjmrQ4hxhug",
   "summary": "NeurIPS is underway in Sydney, and Nemotron Labs is broadcasting live from the conference. In this Meet the Researchers session, you'll hear directly from the…",
   "at": "2026-12-07T03:46:30.418848+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-07",
+  "title": "I'm confused about class names",
+  "link": "https://forum.godotengine.org/t/im-confused-about-class-names/148201",
+  "summary": "Godot Version Godot 4.7.2 Stable Question Hi, i'm quite new to Godot and i've been seeing people use Class_Name in they're scripts for stuff like Health and Da…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-07",
+  "title": "Need advice on vehicle armor, crew systems, interaction points and entity communication in Godot 4.5.1",
+  "link": "https://forum.godotengine.org/t/need-advice-on-vehicle-armor-crew-systems-interaction-points-and-entity-communication-in-godot-4-5-1/148204",
+  "summary": "Hello there, hope that everything’s going good. I’m currently trying to develop a ww2 battle sandbox game I would like to do for several months, but I have som…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-07",
+  "title": "HDRIs for complete beginners",
+  "link": "https://www.blendernation.com/2026/12/07/hdris-for-complete-beginners/",
+  "summary": "In this beginner video, Jamie Dunbar shows how to set up the fastest and easiest lighting in Blender: the humble HDRI. Source",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-07",
+  "title": "Concept101 Launches a New Series of Free Events for Concept Artists",
+  "link": "https://80.lv/articles/concept101-launches-a-new-series-of-free-events-for-concept-artists/",
+  "summary": "Concept101, the London-based non-profit community for concept artists, is changing its format. After bringing hundreds of artists together at its annual confer…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-07",
+  "title": "LLM UI Smells & How to Avoid Them",
+  "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+  "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-07",
+  "title": "Giveaway Contest: Win XPSURF sampler plugin for Windows, macOS & Linux",
+  "link": "https://rekkerd.org/giveaway-contest-win-xpsurf-sampler-plugin-for-windows-macos-linux/",
+  "summary": "Following the recent release of the free FANDUST lo-fi and slowed and reverb effect, Sunfish Software has released another plugin with a similar Windows 98 loo…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-07",
+  "title": "Et si une IA était intégrée dans les verres d’une paire de lunettes ? Les RayNeo iO passent à 466,65 € pour Noël [Sponso]",
+  "link": "https://www.numerama.com/tech/2383965-et-si-une-ia-etait-integree-dans-les-verres-dune-paire-de-lunettes-les-rayneo-io-passent-a-46665-e-pour-noel.html",
+  "summary": "Cet article a été réalisé en collaboration avec RayNeo Les RayNeo iO sont des lunettes de réalité augmentée qui affichent les réponses d'une IA directement sur…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-07",
+  "title": "J’ai essayé le Skoda Peaq : le SUV électrique 7 places que les familles vont s’arracher",
+  "link": "https://www.numerama.com/vroom/2391285-jai-essaye-le-skoda-peaq-le-suv-electrique-7-places-que-les-familles-vont-sarracher.html",
+  "summary": "Skoda a un nouveau vaisseau amiral dans sa gamme : le Peaq. Ce grand SUV électrique vise les familles et embarque 7 places de série, pour un prix débutant à 56…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-07",
+  "title": "☕️ Microsoft alerte sur une faille XSS au niveau d’Outlook Web Access (OWA)",
+  "link": "https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/",
+  "summary": "Microsoft a dévoilé dimanche l’existence d’une vulnérabilité (CVE-2026-145693, notée à 9,3 sur l’échelle CVSS) affectant Outlook Web Access (OWA) pour les boît…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-07",
+  "title": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
+  "link": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
+  "summary": "Les incidents ayant agité le petit monde de l’IA cet été, durant lesquels des agents IA ont attaqué des plateformes et des organisations, n’ont pas laissé la C…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Hugging Face (YouTube : Hugging Face)",
+  "date": "2026-12-07",
+  "title": "Don't Train the Model, Evolve the Harness",
+  "link": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+  "summary": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hu…",
+  "at": "2026-12-07T09:45:45.344497+00:00"
  }
 ]
