@@ -1,115 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
-  "title": "LLM's are overqualified",
-  "link": "https://forum.godotengine.org/t/llms-are-overqualified/148129",
-  "summary": "Training Sand to Think: Artificial General Intelligence & Future of Physics 7 posts - 5 participants Read full topic",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
-  "title": "Some bugs around movement code",
-  "link": "https://forum.godotengine.org/t/some-bugs-around-movement-code/148116",
-  "summary": "Godot Version godot 4.4 Question dive kicking in my game causes some weird stuff its supposed to land me in the ground but it bounces me a bit losing speed, ca…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-05",
-  "title": "2D Button not working",
-  "link": "https://forum.godotengine.org/t/2d-button-not-working/148130",
-  "summary": "Godot Version Replace this line with your Godot version Question Anyone know why my button in 2d is not working? it just passes through and doesnt press and do…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-05",
-  "title": "Fixing ugly deformations with corrective bones in Blender and Rigify",
-  "link": "https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify/",
-  "summary": "Pierrick Picaut shows how corrective bones keep fingers, elbows and knees from collapsing when they bend, and how to build them into a Rigify meta rig so the s…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-05",
-  "title": "Quoting Joint statement from OpenAI and Anthropic",
-  "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-  "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects th…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-05",
-  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-  "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These fl…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-05",
-  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-  "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-  "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company build…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-05",
-  "title": "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
-  "link": "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
-  "summary": "Intermarché a dévoilé ce samedi 5 décembre 2026 la suite de sa publicité de Noël avec le loup « mal-aimé ». Cette fois, c'est la chanson Toi et moi contre le m…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-05",
-  "title": "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
-  "link": "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html",
-  "summary": "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de GTA 6, l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseig…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-05",
-  "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
-  "link": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
-  "summary": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie b…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-05",
-  "title": "Les résultats de notre concours et la liste des 15 gagnants… alors heureux ?",
-  "link": "https://next.ink/266061/les-resultats-de-notre-concours-et-la-liste-des-15-gagnants-alors-heureux/",
-  "summary": "Les résultats de notre concours sont là, avec 15 gagnants, et une sélection des « mauvaises » réponses proposées par certains. Cet été nous vous avons proposé…",
-  "at": "2026-12-05T22:41:07.968757+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "avis",
   "src": "Simon Willison (tests d'outils IA)",
@@ -378,5 +268,15 @@
   "link": "https://itch.io/jam/20ms-game-jam-2",
   "summary": "Hosted by marc , Akzidenz , xenobrain Starts in 2026-12-12T19:00:00Z · Lasts 231 days 34 joined",
   "at": "2026-12-06T22:45:22.881161+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-06",
+  "title": "[v4.8] - Can both Windows 11 and macOS platforms be exported under Linux Godot Engine?",
+  "link": "https://forum.godotengine.org/t/v4-8-can-both-windows-11-and-macos-platforms-be-exported-under-linux-godot-engine/148196",
+  "summary": "Godot Version v4.8.rc2.official [5ba7e0ac4] - CachyOS KDE Plasma x86_64 mini PC Question Can both Windows 11 and macOS platforms be exported under Linux Godot…",
+  "at": "2026-12-07T01:17:37.972110+00:00"
  }
 ]
