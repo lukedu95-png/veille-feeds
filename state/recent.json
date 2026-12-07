@@ -4,26 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-06",
-  "title": "My 3D game is pixelated, static like",
-  "link": "https://forum.godotengine.org/t/my-3d-game-is-pixelated-static-like/148147",
-  "summary": "Godot Version I am currently using godot 4.7.2 Forward+ Vulkan (with fallback to D3D12) Problem I have been making a short 3d game to test this side of the eng…",
-  "at": "2026-12-06T08:47:52.295940+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-06",
-  "title": "On dirait une lampe à lave des années 70, mais ce petit radiateur réchauffe une pièce en quelques minutes",
-  "link": "https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html",
-  "summary": "Il a la taille d'une lampe de chevet, il en a presque l'allure, et pourtant ce n'est pas sa fonction. Avec son chapeau qui se soulève, le Dreo 720S permet de c…",
-  "at": "2026-12-06T08:47:52.295940+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-06",
   "title": "Need help with Graph2D plugin",
   "link": "https://forum.godotengine.org/t/need-help-with-graph2d-plugin/148154",
   "summary": "Godot Version Godot_v4.7.2-stable_win64 Question So, I am making a satirical game about the stock market for a college project, and I wanted to use a plugin to…",
@@ -368,5 +348,55 @@
   "link": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
   "summary": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hu…",
   "at": "2026-12-07T09:45:45.344497+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-07",
+  "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
+  "link": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
+  "summary": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on D…",
+  "at": "2026-12-07T11:49:58.051460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-07",
+  "title": "« Une sorte de régime réglementaire secret » : en coulisses, la NSA aurait déjà gelé les travaux d’Anthropic, OpenAI et Google sur le chiffrement",
+  "link": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
+  "summary": "Les laboratoires d'IA auraient suspendu leurs travaux en cryptographie à la demande de la NSA, dès octobre 2026 pour certains. Selon Axios et Reuters, l'agence…",
+  "at": "2026-12-07T11:49:58.051460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-07",
+  "title": "Ces failles ont « toujours existé » : OpenAI et Anthropic en disent plus sur leurs découvertes qui inquiètent la NSA",
+  "link": "https://www.numerama.com/tech/2394107-ces-failles-ont-toujours-existe-openai-et-anthropic-en-disent-plus-sur-leurs-decouvertes-qui-inquietent-la-nsa.html",
+  "summary": "Dans un communiqué commun publié le samedi 5 décembre 2026, OpenAI et Anthropic ont confirmé être à l'origine des découvertes qui ont poussé la NSA à sonner l'…",
+  "at": "2026-12-07T11:49:58.051460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-07",
+  "title": "L’ANSSI pousse à muscler la gouvernance open source pour augmenter la sécurité",
+  "link": "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/",
+  "summary": "Après avoir mené une enquête auprès de ses bénéficiaires, l’ANSSI constate que l’open source est massivement utilisé alors qu’une majorité n’a pas de « gouvern…",
+  "at": "2026-12-07T11:49:58.051460+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Cozy Christmas jam",
+  "link": "https://itch.io/jam/cozy-christmas-jam",
+  "summary": "Hosted by Frenchie_Lucky Starts in 2026-12-10T13:00:00Z · Lasts 14 days 30 joined Next Page 1 of 6",
+  "at": "2026-12-07T11:49:58.051460+00:00"
  }
 ]
