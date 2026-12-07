@@ -4,16 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-06",
-  "title": "Need help with Graph2D plugin",
-  "link": "https://forum.godotengine.org/t/need-help-with-graph2d-plugin/148154",
-  "summary": "Godot Version Godot_v4.7.2-stable_win64 Question So, I am making a satirical game about the stock market for a college project, and I wanted to use a plugin to…",
-  "at": "2026-12-06T10:38:17.979315+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-06",
   "title": "Looking for a godot teamate",
   "link": "https://forum.godotengine.org/t/looking-for-a-godot-teamate/148163",
   "summary": "Godot Version Replace this line with your Godot version Question Hi! I’m looking for a partner to program with in Godot 4. Level: intermediate I want to make:…",
@@ -398,5 +388,135 @@
   "link": "https://itch.io/jam/cozy-christmas-jam",
   "summary": "Hosted by Frenchie_Lucky Starts in 2026-12-10T13:00:00Z · Lasts 14 days 30 joined Next Page 1 of 6",
   "at": "2026-12-07T11:49:58.051460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender - news",
+  "date": "2026-12-07",
+  "title": "Customised Blender Workflow for Game Assets at Arrowhead",
+  "link": "https://www.blender.org/user-stories/customised-blender-workflow-for-game-assets-at-arrowhead/",
+  "summary": "Learn about concept art workflows for game development and ways to tailor the Blender user experience through customisation.",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-07",
+  "title": "OctoRig Studio: an open-source UniRig + Blender toolkit for body and facial character animation",
+  "link": "https://www.blendernation.com/2026/12/07/octorig-studio-an-open-source-unirig-blender-toolkit-for-body-and-facial-character-animation/",
+  "summary": "Antonio J. Bergoños released OctoRig Studio, a free, open-source set of local tools for rigging 3D characters and creating editable body and facial animation i…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-07",
+  "title": "Add Realistic Liquid Effects To Any 3D Surface With This Tool",
+  "link": "https://80.lv/articles/add-realistic-liquid-effects-to-any-3d-surface-with-this-tool/",
+  "summary": "Drippy is procedural, so every frame can be scrubbed independently.",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-07",
+  "title": "discoDSP updates OB-Xd to 4.3, Retromulator to 2.5, TED-8 to 1.6 and more",
+  "link": "https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70401",
+  "summary": "discoDSP has released OB-Xd 4.3, an update to its analog modeled synthesizer with three new filters, along with updates to Retromulator , TED-8 , WavePrompt ,…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-07",
+  "title": "Bad Kid Audio Releases Creepy v2.0 - Expression Pedal, NAM & IR Loaders",
+  "link": "https://www.kvraudio.com/news/bad-kid-audio-releases-creepy-v2-0---expression-pedal-nam-and-ir-loaders-70402?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70402",
+  "summary": "Bad Kid Audio has released Creepy v2.0 , a free update to its nu-metal lead tone plugin for macOS and Windows (VST3 / AU). Creepy turns a dry DI guitar into a…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-07",
+  "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
+  "link": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
+  "summary": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. Th…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-07",
+  "title": "ZOKKU updates zokku dj app for Windows, macOS and Linux to v0.3.11",
+  "link": "https://rekkerd.org/zokku-updates-zokku-dj-app-for-windows-macos-and-linux-to-v0-3-11/",
+  "summary": "ZOKKU has released an update to its DJ software, which is currently in beta. Recent additions in zokku dj include support for Italian, Spanish, French and Germ…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-07",
+  "title": "Hertz Instruments End of Year Sale: Save 35% on virtual drum kits, expansions & more",
+  "link": "https://rekkerd.org/hertz-instruments-virtual-drum-instruments-expansions-sale/",
+  "summary": "Hertz Instruments has launched a limited time End of Year Sale on its virtual drum instruments, expansions, bundles, and more. The promotion includes the Hertz…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-07",
+  "title": "FREE: loadNgo dual cabinet IR processor plugin by fedDSP",
+  "link": "https://rekkerd.org/free-loadngo-dual-cabinet-ir-processor-plugin-by-feddsp/",
+  "summary": "fedDSP has released a free cabinet impulse response (IR) processor plugin designed to help guitarists and bass players create their own cabinet tones by blendi…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-07",
+  "title": "Welcome to the age of AI paranoia",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+  "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets,…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-07",
+  "title": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
+  "link": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+  "summary": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applic…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-07",
+  "title": "YouTube va réduire la monétisation des vidéos musicales générées par IA",
+  "link": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/",
+  "summary": "YouTube a annoncé vendredi que les vidéos musicales générées par IA seraient exclues du partage des revenus liés aux abonnements. La plateforme promet égalemen…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-07",
+  "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
+  "link": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
+  "summary": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text,…",
+  "at": "2026-12-07T14:09:36.763657+00:00"
  }
 ]
