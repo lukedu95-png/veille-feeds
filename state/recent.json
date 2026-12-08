@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-07",
-  "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
-  "link": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
-  "summary": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on D…",
-  "at": "2026-12-07T11:49:58.051460+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-07",
-  "title": "« Une sorte de régime réglementaire secret » : en coulisses, la NSA aurait déjà gelé les travaux d’Anthropic, OpenAI et Google sur le chiffrement",
-  "link": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
-  "summary": "Les laboratoires d'IA auraient suspendu leurs travaux en cryptographie à la demande de la NSA, dès octobre 2026 pour certains. Selon Axios et Reuters, l'agence…",
-  "at": "2026-12-07T11:49:58.051460+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-07",
-  "title": "Ces failles ont « toujours existé » : OpenAI et Anthropic en disent plus sur leurs découvertes qui inquiètent la NSA",
-  "link": "https://www.numerama.com/tech/2394107-ces-failles-ont-toujours-existe-openai-et-anthropic-en-disent-plus-sur-leurs-decouvertes-qui-inquietent-la-nsa.html",
-  "summary": "Dans un communiqué commun publié le samedi 5 décembre 2026, OpenAI et Anthropic ont confirmé être à l'origine des découvertes qui ont poussé la NSA à sonner l'…",
-  "at": "2026-12-07T11:49:58.051460+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-07",
-  "title": "L’ANSSI pousse à muscler la gouvernance open source pour augmenter la sécurité",
-  "link": "https://next.ink/272445/lanssi-pousse-a-muscler-la-gouvernance-open-source-pour-augmenter-la-securite/",
-  "summary": "Après avoir mené une enquête auprès de ses bénéficiaires, l’ANSSI constate que l’open source est massivement utilisé alors qu’une majorité n’a pas de « gouvern…",
-  "at": "2026-12-07T11:49:58.051460+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Cozy Christmas jam",
-  "link": "https://itch.io/jam/cozy-christmas-jam",
-  "summary": "Hosted by Frenchie_Lucky Starts in 2026-12-10T13:00:00Z · Lasts 14 days 30 joined Next Page 1 of 6",
-  "at": "2026-12-07T11:49:58.051460+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "fait",
   "src": "Blender - news",
@@ -778,5 +728,55 @@
   "link": "https://www.numerama.com/cyberguerre/2395551-faille-linux-dans-les-ports-tcp-ce-raccourci-de-code-cachait-une-breche-au-coeur-du-noyau-depuis-neuf-ans.html",
   "summary": "Une faille vieille de neuf ans dans le noyau Linux permettait à n'importe quel utilisateur sans privilège de détourner le trafic réseau d'un service tournant s…",
   "at": "2026-12-08T13:30:09.461389+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-08",
+  "title": "The Verge’s 2026 in review",
+  "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+  "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12…",
+  "at": "2026-12-08T14:52:16.013417+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-08",
+  "title": "Une manœuvre quasi hors de portée humaine : l’Ukraine affirme avoir abattu un Geran-5 de front grâce à un drone dopé à l’IA",
+  "link": "https://www.numerama.com/tech/2395747-une-manoeuvre-quasi-hors-de-portee-humaine-lukraine-affirme-avoir-abattu-un-geran-5-de-front-grace-a-un-drone-dope-a-lia.html",
+  "summary": "Un intercepteur guidé par l'intelligence artificielle a détruit un Geran-5 russe en l'attaquant de front, une première en Ukraine. Face à ces drones à réaction…",
+  "at": "2026-12-08T14:52:16.013417+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-08",
+  "title": "Comment Next teste les IA qui génèrent du code : scripts, Rust piégé, assembleur, debug…",
+  "link": "https://next.ink/272438/comment-next-teste-les-ia-qui-generent-du-code-script-rust-piege-assembleur-debug/",
+  "summary": "Les IA génératives ont une particularité : leurs réponses sont statistiques, et peuvent donc varier pour deux questions strictement identiques. Comment, dans c…",
+  "at": "2026-12-08T14:52:16.013417+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-08",
+  "title": "☕️ Suno veut étiqueter la musique IA contenant une dose de créativité humaine",
+  "link": "https://next.ink/brief-article/suno-veut-etiqueter-la-musique-ia-contenant-une-dose-de-creativite-humaine/",
+  "summary": "Suno est d’accord avec les plateformes de streaming qui démonétisent les chansons entièrement générées par IA à l’image cette semaine de YouTube. La position a…",
+  "at": "2026-12-08T14:52:16.013417+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-08",
+  "title": "This AI Should Not Be Free",
+  "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B S…",
+  "at": "2026-12-08T14:52:16.013417+00:00"
  }
 ]

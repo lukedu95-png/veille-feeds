@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-08 13:30 UTC
+Run : 2026-12-08 14:52 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -9,14 +9,14 @@ Run : 2026-12-08 13:30 UTC
 | Blender - developers blog | OK | 10 | 0 |
 | LMMS - releases | OK | 10 | 0 |
 | ComfyUI - releases | OK | 10 | 0 |
-| OpenAI - news | OK | 1447 | 0 |
+| OpenAI - news | OK | 1448 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 12 | 0 |
-| Forum Godot (top jour) | OK | 12 | 1 |
-| BlenderNation | OK | 10 | 1 |
+| Hacker News - front page | OK | 15 | 0 |
+| Forum Godot (top jour) | OK | 11 | 0 |
+| BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
-| GamesIndustry.biz | OK | 100 | 1 |
+| GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
@@ -39,11 +39,11 @@ Run : 2026-12-08 13:30 UTC
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
 | Bedroom Producers Blog | OK | 16 | 0 |
-| Rekkerd.org | OK | 100 | 1 |
+| Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 0 |
+| The Verge - IA | OK | 10 | 1 |
 | Numerama | OK | 15 | 1 |
-| Next.ink | OK | 50 | 0 |
+| Next.ink | OK | 50 | 2 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |
@@ -66,7 +66,7 @@ Run : 2026-12-08 13:30 UTC
 | Runway (YouTube : Runway) | OK | 15 | 0 |
 | Claude (YouTube : Claude) | OK | 15 | 0 |
 | ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
-| Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
+| Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 1 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
