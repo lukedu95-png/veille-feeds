@@ -1,4 +1,4 @@
-# Digest veille — 2026-12-08 04:58 UTC (collecté sur les dernières 26 h)
+# Digest veille — 2026-12-08 06:29 UTC (collecté sur les dernières 26 h)
 69 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
@@ -26,7 +26,7 @@
 
 ## Opportunités IA
 - [fait] NVIDIA (YouTube : NVIDIA) · 2026-12-08 · **Reindustrializing America: Advanced Semiconductors and AI Supply Chains** — Explore how NVIDIA and its partners are investing in U.S. semiconductor manufacturing and the AI supply chain. This GTC Washington, D.C. panel looks at how bri… <https://www.youtube.com/watch?v=QBOMbphmJQI>
-- [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-07 · **Live from NeurIPS: Meet the Researchers | Nemotron Labs** — NeurIPS is underway in Sydney, and Nemotron Labs is broadcasting live from the conference. In this Meet the Researchers session, you'll hear directly from the… <https://www.youtube.com/watch?v=PjmrQ4hxhug>
+- [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-08 · **Introducing BioNeMo Agent for Life Sciences: Behind the Demo** — Go behind the scenes with BioNeMo Agent for Life Sciences in a live, interactive deep dive. Starting with the demo platform, we’ll explore the convenience feat… <https://www.youtube.com/watch?v=XAI9L2ovPTE>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-07 · **LLM UI Smells & How to Avoid Them** — LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - "worth naming", "No X, no Y", "that's why X mattered", etc . The… <https://simonwillison.net/2026/Dec/7/llm-ui-smells/>
 - [fait] Hugging Face (YouTube : Hugging Face) · 2026-12-07 · **Don't Train the Model, Evolve the Harness** — What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hu… <https://www.youtube.com/watch?v=yZS9o1nhwBw>
 - [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-07 · **Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron** — Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text,… <https://www.youtube.com/watch?v=jiMTU8y0sJ8>
