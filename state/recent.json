@@ -728,5 +728,55 @@
   "link": "https://www.youtube.com/watch?v=ffIzLfEg2zQ",
   "summary": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder quest…",
   "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-08",
+  "title": ".get_script() returns null for custom type scripts",
+  "link": "https://forum.godotengine.org/t/get-script-returns-null-for-custom-type-scripts/148259",
+  "summary": "(topic deleted by author) 1 post - 1 participant Read full topic",
+  "at": "2026-12-08T13:30:09.461389+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-08",
+  "title": "SkyKit: Modular Steampunk Airship & Sky-City Builder for Blender",
+  "link": "https://www.blendernation.com/2026/12/08/skykit-modular-steampunk-airship-sky-city-builder-for-blender/",
+  "summary": "SkyKit is a modular kit for building steampunk airships and floating sky-towns in Blender, with 135 modules, a socket snap add-on and 6 example builds. Source",
+  "at": "2026-12-08T13:30:09.461389+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-08",
+  "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+  "link": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+  "summary": "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube. Read mo…",
+  "at": "2026-12-08T13:30:09.461389+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-08",
+  "title": "FREE: Radio Ranger theremin inside a space radio by Audio Oddities",
+  "link": "https://rekkerd.org/free-radio-ranger-theremin-inside-a-space-radio-by-audio-oddities/",
+  "summary": "Super Bon has introduced its first Audio Oddities series audio plugin. Available for Windows and macOS (VST3/AU and standalone), Radio Ranger is a theremin in…",
+  "at": "2026-12-08T13:30:09.461389+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-08",
+  "title": "Faille Linux dans les ports TCP : ce raccourci de code cachait une brèche au cœur du noyau depuis neuf ans",
+  "link": "https://www.numerama.com/cyberguerre/2395551-faille-linux-dans-les-ports-tcp-ce-raccourci-de-code-cachait-une-breche-au-coeur-du-noyau-depuis-neuf-ans.html",
+  "summary": "Une faille vieille de neuf ans dans le noyau Linux permettait à n'importe quel utilisateur sans privilège de détourner le trafic réseau d'un service tournant s…",
+  "at": "2026-12-08T13:30:09.461389+00:00"
  }
 ]
