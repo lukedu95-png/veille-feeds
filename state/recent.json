@@ -1,115 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-07",
-  "title": "I'm confused about class names",
-  "link": "https://forum.godotengine.org/t/im-confused-about-class-names/148201",
-  "summary": "Godot Version Godot 4.7.2 Stable Question Hi, i'm quite new to Godot and i've been seeing people use Class_Name in they're scripts for stuff like Health and Da…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-07",
-  "title": "Need advice on vehicle armor, crew systems, interaction points and entity communication in Godot 4.5.1",
-  "link": "https://forum.godotengine.org/t/need-advice-on-vehicle-armor-crew-systems-interaction-points-and-entity-communication-in-godot-4-5-1/148204",
-  "summary": "Hello there, hope that everything’s going good. I’m currently trying to develop a ww2 battle sandbox game I would like to do for several months, but I have som…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-07",
-  "title": "HDRIs for complete beginners",
-  "link": "https://www.blendernation.com/2026/12/07/hdris-for-complete-beginners/",
-  "summary": "In this beginner video, Jamie Dunbar shows how to set up the fastest and easiest lighting in Blender: the humble HDRI. Source",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-07",
-  "title": "Concept101 Launches a New Series of Free Events for Concept Artists",
-  "link": "https://80.lv/articles/concept101-launches-a-new-series-of-free-events-for-concept-artists/",
-  "summary": "Concept101, the London-based non-profit community for concept artists, is changing its format. After bringing hundreds of artists together at its annual confer…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-07",
-  "title": "LLM UI Smells & How to Avoid Them",
-  "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-  "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-07",
-  "title": "Giveaway Contest: Win XPSURF sampler plugin for Windows, macOS & Linux",
-  "link": "https://rekkerd.org/giveaway-contest-win-xpsurf-sampler-plugin-for-windows-macos-linux/",
-  "summary": "Following the recent release of the free FANDUST lo-fi and slowed and reverb effect, Sunfish Software has released another plugin with a similar Windows 98 loo…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-07",
-  "title": "Et si une IA était intégrée dans les verres d’une paire de lunettes ? Les RayNeo iO passent à 466,65 € pour Noël [Sponso]",
-  "link": "https://www.numerama.com/tech/2383965-et-si-une-ia-etait-integree-dans-les-verres-dune-paire-de-lunettes-les-rayneo-io-passent-a-46665-e-pour-noel.html",
-  "summary": "Cet article a été réalisé en collaboration avec RayNeo Les RayNeo iO sont des lunettes de réalité augmentée qui affichent les réponses d'une IA directement sur…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-07",
-  "title": "J’ai essayé le Skoda Peaq : le SUV électrique 7 places que les familles vont s’arracher",
-  "link": "https://www.numerama.com/vroom/2391285-jai-essaye-le-skoda-peaq-le-suv-electrique-7-places-que-les-familles-vont-sarracher.html",
-  "summary": "Skoda a un nouveau vaisseau amiral dans sa gamme : le Peaq. Ce grand SUV électrique vise les familles et embarque 7 places de série, pour un prix débutant à 56…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-07",
-  "title": "☕️ Microsoft alerte sur une faille XSS au niveau d’Outlook Web Access (OWA)",
-  "link": "https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/",
-  "summary": "Microsoft a dévoilé dimanche l’existence d’une vulnérabilité (CVE-2026-145693, notée à 9,3 sur l’échelle CVSS) affectant Outlook Web Access (OWA) pour les boît…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-07",
-  "title": "☕️ Bruxelles pourrait enquêter sur OpenAI et Anthropic après les attaques de leurs agents IA",
-  "link": "https://next.ink/brief-article/bruxelles-pourrait-enqueter-sur-openai-et-anthropic-apres-les-attaques-de-leurs-agents-ia/",
-  "summary": "Les incidents ayant agité le petit monde de l’IA cet été, durant lesquels des agents IA ont attaqué des plateformes et des organisations, n’ont pas laissé la C…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face (YouTube : Hugging Face)",
-  "date": "2026-12-07",
-  "title": "Don't Train the Model, Evolve the Harness",
-  "link": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
-  "summary": "What if you could make a small open model competitive with frontier models without touching its weights? This video walks through Joel Niklaus's research at Hu…",
-  "at": "2026-12-07T09:45:45.344497+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "Bedroom Producers Blog",
@@ -698,5 +588,145 @@
   "link": "https://next.ink/272695/micron-delaisse-le-stockage-des-smartphones-pour-les-ssd-de-lia/",
   "summary": "Micron va là où les marges sont les plus juteuses. Et à l’heure actuelle, ce n’est pas du tout sur celui du marché grand public. Après avoir abandonné sa marqu…",
   "at": "2026-12-08T07:51:28.392930+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-08",
+  "title": "Ten years ago I asked HN for help",
+  "link": "https://news.ycombinator.com/item?id=50805617",
+  "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't k…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-08",
+  "title": "RayCast2D not working!",
+  "link": "https://forum.godotengine.org/t/raycast2d-not-working/148255",
+  "summary": "Godot Version 4.6 Question I have a RayCast2D to detect the player but it doesn’t detect them in the raycast and will only detect them when they go in where th…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-08",
+  "title": "Animations not working",
+  "link": "https://forum.godotengine.org/t/animations-not-working/148256",
+  "summary": "Godot Version Godot 4.7 Question Im coding a very basic rpg, and when i move down, it plays my walking animation. but when i move up, it stays in the idle anim…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-08",
+  "title": "The 3 Questions That Make Blender Geometry Nodes Click",
+  "link": "https://www.blendernation.com/2026/12/08/the-3-questions-that-make-blender-geometry-nodes-click/",
+  "summary": "Richard Yot breaks down Blender's Geometry Nodes into three fundamental questions: what, where and how. Once you understand this framework, creating and readin…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-08",
+  "title": "How to Build an Anime Toon Shader with Blender 5.3's Lighting Nodes",
+  "link": "https://80.lv/articles/how-to-build-an-anime-toon-shader-with-blender-5-3-s-lighting-nodes/",
+  "summary": "SouthernShotty shared a new tutorial.",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-08",
+  "title": "Tonfors opens free public beta of Modesty synth for macOS and Windows (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/tonfors-opens-free-public-beta-of-modesty-synth-for-macos-and-windows-au-and-vst3-70415?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70415",
+  "summary": "Tonfors has opened a free public beta of Modesty , a new polyphonic software synthesizer for macOS and Windows (VST3, plus AU on macOS). Modesty layers up to f…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-08",
+  "title": "Airshow Audio updates Slipstream to v1.0.2 and releases it for macOS",
+  "link": "https://www.kvraudio.com/news/airshow-audio-updates-slipstream-to-v1-0-2-and-releases-it-for-macos-70413?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70413",
+  "summary": "Airshow Audio has updated Slipstream to v1.0.2 and released it for macOS. On macOS, the 10 plugins are available in VST3, AU and AAX formats, with a standalone…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-08",
+  "title": "Round-Up: Web-based tools for recording, tuning, mastering, music production & more (incl. FREE)",
+  "link": "https://rekkerd.org/round-up-web-based-tools-for-recording-tuning-mastering-music-production-more-incl-free/",
+  "summary": "Here’s the latest round-up of web-based tools related to music production. It’s probably also going to be the last one as it looks like much of these tools are…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-08",
+  "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+  "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatb…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-08",
+  "title": "Nébuleuse de la Carène : le télescope Roman fait passer l’image culte de James Webb pour un simple timbre-poste",
+  "link": "https://www.numerama.com/sciences/2395487-nebuleuse-de-la-carene-le-telescope-roman-fait-passer-limage-culte-de-james-webb-pour-un-simple-timbre-poste.html",
+  "summary": "La Nasa a publié ce lundi 7 décembre 2026 l'image de la nébuleuse de la Carène prise par son télescope Roman. Elle compte plus d'un milliard de pixels et couvr…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-08",
+  "title": "C’est quoi PANAME, ce nouvel outil français qui attaque les IA pour tester leur mémoire ?",
+  "link": "https://www.numerama.com/tech/2395357-cest-quoi-paname-ce-nouvel-outil-francais-qui-attaque-les-ia-pour-tester-leur-memoire.html",
+  "summary": "La CNIL, Inria, l'ANSSI et le PEReN ont publié ce lundi 7 décembre 2026 la première version de PANAME, une bibliothèque open source qui vérifie si un modèle d'…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-08",
+  "title": "Free lance un dispositif inédit pour ses Freebox : ce module 5G remplace la fibre",
+  "link": "https://www.numerama.com/tech/2395319-free-lance-un-dispositif-inedit-pour-ses-freebox-ce-module-5g-remplace-la-fibre.html",
+  "summary": "Free annonce le Kit 5G, un modem à installer à l'extérieur de sa résidence qui relie une vraie Freebox Pop ou Freebox Ultra au réseau mobile de l'opérateur. Le…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-08",
+  "title": "Copilot Code : Microsoft souhaite que les utilisateurs créent leurs propres applications",
+  "link": "https://next.ink/272787/copilot-code-microsoft-souhaite-que-les-utilisateurs-creent-leurs-propres-applications/",
+  "summary": "Microsoft a bien remarqué qu’un nombre croissant de personnes se servaient des IA génératives pour construire des solutions personnalisées à leurs problèmes du…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-08",
+  "title": "Introduction to the Customer Scenario",
+  "link": "https://www.youtube.com/watch?v=ffIzLfEg2zQ",
+  "summary": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder quest…",
+  "at": "2026-12-08T11:49:55.337361+00:00"
  }
 ]
