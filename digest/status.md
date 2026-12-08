@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-08 06:29 UTC
+Run : 2026-12-08 07:51 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-08 06:29 UTC
 | OpenAI - news | OK | 1447 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 11 | 0 |
+| Hacker News - front page | OK | 11 | 0 |
+| Forum Godot (top jour) | OK | 10 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -22,7 +22,7 @@ Run : 2026-12-08 06:29 UTC
 | KVR - top stories | OK | 30 | 0 |
 | KVR - instruments | OK | 30 | 0 |
 | KVR - effets | OK | 30 | 0 |
-| Hugging Face - blog | OK | 929 | 0 |
+| Hugging Face - blog | OK | 930 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
 | GitHub - blog | OK | 10 | 0 |
 | GitHub - changelog | OK | 10 | 0 |
@@ -43,7 +43,7 @@ Run : 2026-12-08 06:29 UTC
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
 | Numerama | OK | 15 | 0 |
-| Next.ink | OK | 50 | 0 |
+| Next.ink | OK | 50 | 1 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |
@@ -59,7 +59,7 @@ Run : 2026-12-08 06:29 UTC
 | Google (YouTube : Google) | OK | 15 | 0 |
 | Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
-| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 1 |
+| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |

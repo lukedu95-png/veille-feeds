@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-08 06:29 UTC (collecté sur les dernières 26 h)
-69 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-08 07:51 UTC (collecté sur les dernières 26 h)
+70 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Cozy Christmas jam** — Hosted by Frenchie_Lucky Starts in 2026-12-10T13:00:00Z · Lasts 14 days 30 joined Next Page 1 of 6 <https://itch.io/jam/cozy-christmas-jam>
@@ -51,6 +51,7 @@
 - [fait] BlenderNation · 2026-12-07 · **SmartUndo+: Undo Only What’s Selected** — SmartUndo+ is a Blender add-on that undoes only what's selected, so a single step no longer takes back everything on the linear undo stack. Source <https://www.blendernation.com/2026/12/07/smartundo-undo-only-whats-selected/>
 
 ## Rapport à l'IA
+- [fait] Next.ink · 2026-12-08 · **Micron délaisse le stockage des smartphones pour les SSD de l’IA** — Micron va là où les marges sont les plus juteuses. Et à l’heure actuelle, ce n’est pas du tout sur celui du marché grand public. Après avoir abandonné sa marqu… <https://next.ink/272695/micron-delaisse-le-stockage-des-smartphones-pour-les-ssd-de-lia/>
 - [fait] Numerama · 2026-12-07 · **Et si une IA était intégrée dans les verres d’une paire de lunettes ? Les RayNeo iO passent à 466,65 € pour Noël [Sponso]** — Cet article a été réalisé en collaboration avec RayNeo Les RayNeo iO sont des lunettes de réalité augmentée qui affichent les réponses d'une IA directement sur… <https://www.numerama.com/tech/2383965-et-si-une-ia-etait-integree-dans-les-verres-dune-paire-de-lunettes-les-rayneo-io-passent-a-46665-e-pour-noel.html>
 - [fait] Numerama · 2026-12-07 · **J’ai essayé le Skoda Peaq : le SUV électrique 7 places que les familles vont s’arracher** — Skoda a un nouveau vaisseau amiral dans sa gamme : le Peaq. Ce grand SUV électrique vise les familles et embarque 7 places de série, pour un prix débutant à 56… <https://www.numerama.com/vroom/2391285-jai-essaye-le-skoda-peaq-le-suv-electrique-7-places-que-les-familles-vont-sarracher.html>
 - [fait] Next.ink · 2026-12-07 · **☕️ Microsoft alerte sur une faille XSS au niveau d’Outlook Web Access (OWA)** — Microsoft a dévoilé dimanche l’existence d’une vulnérabilité (CVE-2026-145693, notée à 9,3 sur l’échelle CVSS) affectant Outlook Web Access (OWA) pour les boît… <https://next.ink/brief-article/microsoft-alerte-sur-une-faille-xss-au-niveau-doutlook-web-access-owa/>
