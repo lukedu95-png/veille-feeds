@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-09 01:49 UTC (collecté sur les dernières 26 h)
-112 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-09 04:09 UTC (collecté sur les dernières 26 h)
+114 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **DECEMBER GAME FESTIVAL 2026** — Hosted by ltbClyde Starts in 2026-12-10T16:00:00Z · Lasts 15 days 37 joined Ranked <https://itch.io/jam/december-game-festival-2026>
@@ -34,6 +34,7 @@
 
 ## Opportunités IA
 - [fait] Google for Developers (YouTube : Google for Developers) · 2026-12-09 · **What Googlers built with Gemini 4 Neon** — Jack and Sam walk through seven builds Googlers made with Gemini 4 Neon, from 3D worlds and generative art to knowledge work in Google Sheets and Drive. Try Ge… <https://www.youtube.com/watch?v=wr_RP850CIY>
+- [avis] Simon Willison (tests d'outils IA) · 2026-12-09 · **dbshare.town publishes SQLite databases via AT Protocol and Bluesky** — dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is most… <https://simonwillison.net/2026/Dec/9/dbshare-town/>
 - [fait] NVIDIA (YouTube : NVIDIA) · 2026-12-08 · **Reindustrializing America: Advanced Semiconductors and AI Supply Chains** — Explore how NVIDIA and its partners are investing in U.S. semiconductor manufacturing and the AI supply chain. This GTC Washington, D.C. panel looks at how bri… <https://www.youtube.com/watch?v=QBOMbphmJQI>
 - [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-08 · **Introducing BioNeMo Agent for Life Sciences: Behind the Demo** — Go behind the scenes with BioNeMo Agent for Life Sciences in a live, interactive deep dive. Starting with the demo platform, we’ll explore the convenience feat… <https://www.youtube.com/watch?v=XAI9L2ovPTE>
 - [fait] Microsoft Developer (YouTube : Microsoft Developer) · 2026-12-08 · **Introduction to the Customer Scenario** — Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder quest… <https://www.youtube.com/watch?v=ffIzLfEg2zQ>
@@ -108,6 +109,7 @@
 
 ## Risques outils
 - [fait] ComfyUI (Comfy Org) (YouTube : ComfyUI) · 2026-12-09 · **Comfy Desktop now has Apps: ready-made tools built on ComfyUI.** — Open one, add your input, and hit run. All the power of ComfyUI, none of the nodes. Six apps are available now: → Remove Background → SDR to HDR → Product Ads… <https://www.youtube.com/shorts/tQ8RLdtUf3w>
+- [avis] Forum Godot (top jour) · 2026-12-09 · **Makehuman asset problem** — 4.7 I’m customizing my character using assets from makehuman but it wont show the model func _ready() -> void: var config = HumanConfig.new() config.set_target… <https://forum.godotengine.org/t/makehuman-asset-problem/148313>
 - [fait] ComfyUI (Comfy Org) (YouTube : ComfyUI) · 2026-12-08 · **ComfyUI Agent: Build Workflows & Custom Nodes with AI (Runs Locally)** — Comfy Agent now runs locally in ComfyUI Desktop. Describe what you want, and the AI agent builds the ComfyUI workflow on your canvas, runs it, and writes custo… <https://www.youtube.com/watch?v=LzZHppaxv9c>
 - [avis] Forum Godot (top jour) · 2026-12-08 · **RayCast2D not working!** — Godot Version 4.6 Question I have a RayCast2D to detect the player but it doesn’t detect them in the raycast and will only detect them when they go in where th… <https://forum.godotengine.org/t/raycast2d-not-working/148255>
 - [avis] Forum Godot (top jour) · 2026-12-08 · **Animations not working** — Godot Version Godot 4.7 Question Im coding a very basic rpg, and when i move down, it plays my walking animation. but when i move up, it stays in the idle anim… <https://forum.godotengine.org/t/animations-not-working/148256>
