@@ -2,136 +2,6 @@
  {
   "cat": "Risques outils",
   "kind": "fait",
-  "src": "Blender - news",
-  "date": "2026-12-07",
-  "title": "Customised Blender Workflow for Game Assets at Arrowhead",
-  "link": "https://www.blender.org/user-stories/customised-blender-workflow-for-game-assets-at-arrowhead/",
-  "summary": "Learn about concept art workflows for game development and ways to tailor the Blender user experience through customisation.",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-07",
-  "title": "OctoRig Studio: an open-source UniRig + Blender toolkit for body and facial character animation",
-  "link": "https://www.blendernation.com/2026/12/07/octorig-studio-an-open-source-unirig-blender-toolkit-for-body-and-facial-character-animation/",
-  "summary": "Antonio J. Bergoños released OctoRig Studio, a free, open-source set of local tools for rigging 3D characters and creating editable body and facial animation i…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-07",
-  "title": "Add Realistic Liquid Effects To Any 3D Surface With This Tool",
-  "link": "https://80.lv/articles/add-realistic-liquid-effects-to-any-3d-surface-with-this-tool/",
-  "summary": "Drippy is procedural, so every frame can be scrubbed independently.",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-07",
-  "title": "discoDSP updates OB-Xd to 4.3, Retromulator to 2.5, TED-8 to 1.6 and more",
-  "link": "https://www.kvraudio.com/news/discodsp-updates-ob-xd-to-4-3-retromulator-to-2-5-ted-8-to-1-6-and-more-70401?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70401",
-  "summary": "discoDSP has released OB-Xd 4.3, an update to its analog modeled synthesizer with three new filters, along with updates to Retromulator , TED-8 , WavePrompt ,…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - effets",
-  "date": "2026-12-07",
-  "title": "Bad Kid Audio Releases Creepy v2.0 - Expression Pedal, NAM & IR Loaders",
-  "link": "https://www.kvraudio.com/news/bad-kid-audio-releases-creepy-v2-0---expression-pedal-nam-and-ir-loaders-70402?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70402",
-  "summary": "Bad Kid Audio has released Creepy v2.0 , a free update to its nu-metal lead tone plugin for macOS and Windows (VST3 / AU). Creepy turns a dry DI guitar into a…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-07",
-  "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
-  "link": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
-  "summary": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. Th…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-07",
-  "title": "ZOKKU updates zokku dj app for Windows, macOS and Linux to v0.3.11",
-  "link": "https://rekkerd.org/zokku-updates-zokku-dj-app-for-windows-macos-and-linux-to-v0-3-11/",
-  "summary": "ZOKKU has released an update to its DJ software, which is currently in beta. Recent additions in zokku dj include support for Italian, Spanish, French and Germ…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-07",
-  "title": "Hertz Instruments End of Year Sale: Save 35% on virtual drum kits, expansions & more",
-  "link": "https://rekkerd.org/hertz-instruments-virtual-drum-instruments-expansions-sale/",
-  "summary": "Hertz Instruments has launched a limited time End of Year Sale on its virtual drum instruments, expansions, bundles, and more. The promotion includes the Hertz…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-07",
-  "title": "FREE: loadNgo dual cabinet IR processor plugin by fedDSP",
-  "link": "https://rekkerd.org/free-loadngo-dual-cabinet-ir-processor-plugin-by-feddsp/",
-  "summary": "fedDSP has released a free cabinet impulse response (IR) processor plugin designed to help guitarists and bass players create their own cabinet tones by blendi…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-07",
-  "title": "Welcome to the age of AI paranoia",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-  "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets,…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-07",
-  "title": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
-  "link": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
-  "summary": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applic…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-07",
-  "title": "YouTube va réduire la monétisation des vidéos musicales générées par IA",
-  "link": "https://next.ink/272493/youtube-va-reduire-la-monetisation-des-videos-musicales-generees-par-ia/",
-  "summary": "YouTube a annoncé vendredi que les vidéos musicales générées par IA seraient exclues du partage des revenus liés aux abonnements. La plateforme promet égalemen…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-07",
-  "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
-  "link": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
-  "summary": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text,…",
-  "at": "2026-12-07T14:09:36.763657+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
   "src": "ComfyUI - releases",
   "date": "2026-12-07",
   "title": "v0.47.4",
@@ -778,5 +648,475 @@
   "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B S…",
   "at": "2026-12-08T14:52:16.013417+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI - releases",
+  "date": "2026-12-08",
+  "title": "v0.47.5",
+  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5",
+  "summary": "ComfyUI v0.47.5",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google - AI blog",
+  "date": "2026-12-08",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google - AI blog",
+  "date": "2026-12-08",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "Game Developer",
+  "date": "2026-12-08",
+  "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+  "link": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+  "summary": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "Game Developer",
+  "date": "2026-12-08",
+  "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
+  "link": "https://www.gamedeveloper.com/pc/blizzard-vet-rob-pardo-s-studio-announces-shutdown-eleven-days-after-game-launch",
+  "summary": "Bonfire Studios has shut down after its debut game failed to make a splash, ending a 10-year run that started when Pardo left Blizzard to found the company.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-08",
+  "title": "State of AI, 2026",
+  "link": "https://openrouter.ai/state-of-ai/2026",
+  "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 302 # Comments: 113",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-08",
+  "title": "Can I get a node that is in the same scene tree, but isn't a child of the node I'm scripting?",
+  "link": "https://forum.godotengine.org/t/can-i-get-a-node-that-is-in-the-same-scene-tree-but-isnt-a-child-of-the-node-im-scripting/148293",
+  "summary": "Hi, I’m trying to call the “Ground” node and access it’s transform parameters to use it’s size as restriction for how far the player character can move, but it…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-08",
+  "title": "Release candidate: Godot 4.8 RC 3",
+  "link": "https://forum.godotengine.org/t/release-candidate-godot-4-8-rc-3/148290",
+  "summary": "A handful of critical regressions were resolved because of extensive release candidate testing; thank you to everyone who participated! To ensure everything is…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-08",
+  "title": "Bevel: 3D level editor addon for Godot 4.7+ (blockout, UVs, hotspots, vertex painting, physics)",
+  "link": "https://forum.godotengine.org/t/bevel-3d-level-editor-addon-for-godot-4-7-blockout-uvs-hotspots-vertex-painting-physics/148304",
+  "summary": "Hey everyone, I have been building Bevel , a native (Rust / GDExtension) 3D level editor addon for Godot 4.7+ so you can block out, texture, and ship 3D levels…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-08",
+  "title": "Bento UV: Standalone GPU UV Unwrapper & Packer with a 1-Click Blender Bridge (Free Open Beta)",
+  "link": "https://www.blendernation.com/2026/12/08/bento-uv-standalone-gpu-uv-unwrapper-packer-with-a-1-click-blender-bridge-free-open-beta/",
+  "summary": "Bento UV is a standalone C++ GPU UV unwrapper and packer aimed at heavy meshes like dense 3D scans and Nanite geometry, where standard UV editors start choking…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-08",
+  "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
+  "link": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
+  "summary": "IGN Entertainment, the parent company of GamesIndustry.biz , has announced a new February showcase dedicated to highlighting indie games via a showcase stream…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "YouTube - blog officiel",
+  "date": "2026-12-08",
+  "title": "Smart policy decisions made now will drive the creator economy to new heights in the future",
+  "link": "https://blog.youtube/inside-youtube/modernizing-creator-economy-policy/",
+  "summary": "",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-09",
+  "title": "FRCTL Audio Releases SWRL v2.0 - Adds Modulation & Tempo Sync",
+  "link": "https://www.kvraudio.com/news/frctl-audio-releases-swrl-v2-0---adds-modulation-and-tempo-sync-70386?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70386",
+  "summary": "FRCTL Audio has updated SWRL , its movement effect plug-in, to version 2.0.0. SWRL runs six effects side by side, each on its own knob: chorus, spatial rotatio…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-08",
+  "title": "DyVision Works releases Video Tape Emulator 2 - VHS Audio Plugin for Windows VST3",
+  "link": "https://www.kvraudio.com/news/dyvision-works-releases-video-tape-emulator-2---vhs-audio-plugin-for-windows-vst3-70438?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70438",
+  "summary": "DyVision Works has released Video Tape Emulator 2 , a VHS audio plugin for Windows that gives any sound the hiss, wobble and warmth of video tape, from a clean…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-08",
+  "title": "FKFX Audio releases Opus 55 Chorophonic Synthesizer (incl. Free Mode)",
+  "link": "https://www.kvraudio.com/news/fkfx-audio-releases-opus-55-chorophonic-synthesizer-incl-free-mode-70435?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70435",
+  "summary": "FKFX Audio has released Opus 55 , a software synthesizer based on a chorophonic synthesis architecture combining independent processing of individual unison vo…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - blog",
+  "date": "2026-12-08",
+  "title": "Secure your repository in two minutes with gh secure",
+  "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+  "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-08",
+  "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+  "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+  "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the m…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA - developer blog",
+  "date": "2026-12-08",
+  "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+  "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+  "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can...",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA - developer blog",
+  "date": "2026-12-08",
+  "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+  "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+  "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these.…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-08",
+  "title": "The Datasette JSON API (Datasette Advent Day 8)",
+  "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+  "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modificati…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-08",
+  "title": "Earshot: speech to text that stays on your device",
+  "link": "https://simonwillison.net/2026/Dec/8/earshot/",
+  "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcri…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-08",
+  "title": "Quoting Anthropic",
+  "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+  "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematica…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GameDiscoverCo",
+  "date": "2026-12-08",
+  "title": "AI usage & Steam games: this is what’ll happen next",
+  "link": "https://newsletter.gamediscover.co/p/ai-usage-and-steam-games-this-is",
+  "summary": "Maybe - I’m not a mind-reader. Also: the latest news & the freshest GameDiscoverCo Show.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-08",
+  "title": "Elektron’s FREE Stretchy pack gives you 50 loops to chop up, no Tonverk required",
+  "link": "https://bedroomproducersblog.com/2026/12/08/elektron-stretchy-sample-pack/",
+  "summary": "Stretchy gives you 50 drum and melodic loops to stretch, slice, and rearrange, and Elektron is offering the pack as a free download. It was made to get Tonverk…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-08",
+  "title": "ML Sound Lab releases Amped Omni Free guitar amp for Windows and macOS",
+  "link": "https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/",
+  "summary": "Amped Omni Free puts three guitar amps, cabinet simulation, and a pedalboard into one free plugin for Windows and macOS. It’s the free edition of ML Sound Lab’…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-08",
+  "title": "AudioDeluxe offers six FREE gift choices when you spend $10 or more",
+  "link": "https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/",
+  "summary": "I often find deals at AudioDeluxe that I don’t see in other plugin stores, so it’s definitely worth checking once in a while. This month, they are letting cust…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-08",
+  "title": "Conceptual Machines releases Rhythmica drum machine",
+  "link": "https://rekkerd.org/conceptual-machines-releases-rhythmica-drum-machine/",
+  "summary": "Conceptual Machines has announced the release a new drum machine instrument for Windows, macOS and Linux (VST3, AU, CLAP, LV2 and standalone). Rhythmica is a d…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-08",
+  "title": "FREE: IX-BUS CORE multi-effect for mix and bus finishing",
+  "link": "https://rekkerd.org/free-ix-bus-core-multi-effect-for-mix-and-bus-finishing/",
+  "summary": "Push and Groove has introduced a new mix and bus finishing plugin series designed for electronic music production, particularly techno and house. IX-BUS combin…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-08",
+  "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+  "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+  "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-08",
+  "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+  "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+  "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-08",
+  "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+  "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+  "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-08",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropi…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-08",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier b…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-08",
+  "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+  "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-08",
+  "title": "☕️ OpenAI, Microsoft, NVIDIA et Notion veulent rendre le contexte des agents interopérable",
+  "link": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable/",
+  "summary": "Dans une déclaration, OpenAI, Microsoft, NVIDIA et Notion ont annoncé leur intention de favoriser l’interopérabilité des agents, afin de faciliter la vie des u…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-08",
+  "title": "IA générative et télétravail : le remake de Rayman cache un message contre Ubisoft",
+  "link": "https://next.ink/272965/ia-generative-et-teletravail-le-remake-de-rayman-cache-un-message-contre-ubisoft/",
+  "summary": "La direction d’Ubisoft mise sur l’IA générative pour accélérer la création de prototypes et le développement de jeux, une stratégie qui suscite de fortes réser…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-08",
+  "title": "Now available: ChatGPT for Real Estate",
+  "link": "https://www.youtube.com/watch?v=5dsbNngehvs",
+  "summary": "Just listed 🏡: ChatGPT for Real Estate. Here’s what our new Real Estate Agent plugin and partner plugins can help you do: - Build personalized home search site…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-08",
+  "title": "How Sierra used Codex to test 100+ pull requests",
+  "link": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+  "summary": "Sierra engineer Allen Chen rebuilt role-based access controls for Pinecone, the company’s internal AI platform, in two days with Codex. He estimates the work w…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-08",
+  "title": "How Sierra built role-based access control in 2 days with Codex",
+  "link": "https://www.youtube.com/shorts/jMTZpXBFiaw",
+  "summary": "Allen Chen put Codex agents to work on permissions for Pinecone, Sierra’s internal AI platform. They produced more than 100 pull requests in two days. Allen es…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind (YouTube : Google DeepMind)",
+  "date": "2026-12-08",
+  "title": "Nano Banana 3: Built for creative work",
+  "link": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+  "summary": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model unders…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-09",
+  "title": "What Googlers built with Gemini 4 Neon",
+  "link": "https://www.youtube.com/watch?v=wr_RP850CIY",
+  "summary": "Jack and Sam walk through seven builds Googlers made with Gemini 4 Neon, from 3D worlds and generative art to knowledge work in Google Sheets and Drive. Try Ge…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-12-08",
+  "title": "Your Spark, Your Story: Gerardo Delgado Cabrera | NVIDIA RTX Spark",
+  "link": "https://www.youtube.com/watch?v=rlro5E4qhkw",
+  "summary": "“RTX Spark is the first system where I don’t have to compromise.” Gerardo uses on-device AI to turn his family's ideas into personalized bedtime stories, all o…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-08",
+  "title": "Faster Video Understanding With Adaptive Efficient Video Sampling",
+  "link": "https://www.youtube.com/watch?v=816ivwNKZHw",
+  "summary": "How can AI understand hours of video more efficiently? Adaptive Efficient Video Sampling (EVS) reduces redundant visual tokens so vision language models can pr…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Runway (YouTube : Runway)",
+  "date": "2026-12-08",
+  "title": "Nano Banana 3 just raised the bar for AI images",
+  "link": "https://www.youtube.com/watch?v=ash4fgzWrQw",
+  "summary": "Try Runway: https://app.runwayml.com Nano Banana 3 is now available in Runway. See how it compares to Nano Banana Pro, GPT Image 2.6 and Seedream 5.5 across ed…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-09",
+  "title": "Comfy Desktop now has Apps: ready-made tools built on ComfyUI.",
+  "link": "https://www.youtube.com/shorts/tQ8RLdtUf3w",
+  "summary": "Open one, add your input, and hit run. All the power of ComfyUI, none of the nodes. Six apps are available now: → Remove Background → SDR to HDR → Product Ads…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-08",
+  "title": "HappyWan by Alibaba Cloud is now in Comfy via Partner Nodes.",
+  "link": "https://www.youtube.com/watch?v=qQ-sqW1NIQE",
+  "summary": "HappyWan generates up to 45 seconds in a single pass, and it's available now through Partner Nodes. What it can do: → Multiple scenes in the same video → Targe…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-08",
+  "title": "Gemini Nano Banana 3",
+  "link": "https://www.youtube.com/watch?v=WtfRXBappTY",
+  "summary": "Join Comfy's Purz live as he explores Nano Banana 3, Google's newest image model, now available in ComfyUI. Nano Banana 3 makes images from text and edits imag…",
+  "at": "2026-12-09T01:49:56.607460+00:00"
  }
 ]
