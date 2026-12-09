@@ -1,106 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-08",
-  "title": ".get_script() returns null for custom type scripts",
-  "link": "https://forum.godotengine.org/t/get-script-returns-null-for-custom-type-scripts/148259",
-  "summary": "(topic deleted by author) 1 post - 1 participant Read full topic",
-  "at": "2026-12-08T13:30:09.461389+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-08",
-  "title": "SkyKit: Modular Steampunk Airship & Sky-City Builder for Blender",
-  "link": "https://www.blendernation.com/2026/12/08/skykit-modular-steampunk-airship-sky-city-builder-for-blender/",
-  "summary": "SkyKit is a modular kit for building steampunk airships and floating sky-towns in Blender, with 135 modules, a socket snap add-on and 6 example builds. Source",
-  "at": "2026-12-08T13:30:09.461389+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-08",
-  "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
-  "link": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-  "summary": "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube. Read mo…",
-  "at": "2026-12-08T13:30:09.461389+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-08",
-  "title": "FREE: Radio Ranger theremin inside a space radio by Audio Oddities",
-  "link": "https://rekkerd.org/free-radio-ranger-theremin-inside-a-space-radio-by-audio-oddities/",
-  "summary": "Super Bon has introduced its first Audio Oddities series audio plugin. Available for Windows and macOS (VST3/AU and standalone), Radio Ranger is a theremin in…",
-  "at": "2026-12-08T13:30:09.461389+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-08",
-  "title": "Faille Linux dans les ports TCP : ce raccourci de code cachait une brèche au cœur du noyau depuis neuf ans",
-  "link": "https://www.numerama.com/cyberguerre/2395551-faille-linux-dans-les-ports-tcp-ce-raccourci-de-code-cachait-une-breche-au-coeur-du-noyau-depuis-neuf-ans.html",
-  "summary": "Une faille vieille de neuf ans dans le noyau Linux permettait à n'importe quel utilisateur sans privilège de détourner le trafic réseau d'un service tournant s…",
-  "at": "2026-12-08T13:30:09.461389+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-08",
-  "title": "The Verge’s 2026 in review",
-  "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-  "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12…",
-  "at": "2026-12-08T14:52:16.013417+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-08",
-  "title": "Une manœuvre quasi hors de portée humaine : l’Ukraine affirme avoir abattu un Geran-5 de front grâce à un drone dopé à l’IA",
-  "link": "https://www.numerama.com/tech/2395747-une-manoeuvre-quasi-hors-de-portee-humaine-lukraine-affirme-avoir-abattu-un-geran-5-de-front-grace-a-un-drone-dope-a-lia.html",
-  "summary": "Un intercepteur guidé par l'intelligence artificielle a détruit un Geran-5 russe en l'attaquant de front, une première en Ukraine. Face à ces drones à réaction…",
-  "at": "2026-12-08T14:52:16.013417+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-08",
-  "title": "Comment Next teste les IA qui génèrent du code : scripts, Rust piégé, assembleur, debug…",
-  "link": "https://next.ink/272438/comment-next-teste-les-ia-qui-generent-du-code-script-rust-piege-assembleur-debug/",
-  "summary": "Les IA génératives ont une particularité : leurs réponses sont statistiques, et peuvent donc varier pour deux questions strictement identiques. Comment, dans c…",
-  "at": "2026-12-08T14:52:16.013417+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-08",
-  "title": "☕️ Suno veut étiqueter la musique IA contenant une dose de créativité humaine",
-  "link": "https://next.ink/brief-article/suno-veut-etiqueter-la-musique-ia-contenant-une-dose-de-creativite-humaine/",
-  "summary": "Suno est d’accord avec les plateformes de streaming qui démonétisent les chansons entièrement générées par IA à l’image cette semaine de YouTube. La position a…",
-  "at": "2026-12-08T14:52:16.013417+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
-  "date": "2026-12-08",
-  "title": "This AI Should Not Be Free",
-  "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 Qwen 4 35B is available here: https://huggingface.co/Qwen/Qwen4-35B-A3B S…",
-  "at": "2026-12-08T14:52:16.013417+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "fait",
   "src": "ComfyUI - releases",
   "date": "2026-12-08",
@@ -1018,5 +918,125 @@
   "link": "https://itch.io/jam/hgl-first-steps-game-jam-2026",
   "summary": "Hosted by HER GAME LAB Starts in 2026-12-15T18:30:00Z · Lasts 6 days 34 joined Next Page 1 of 6",
   "at": "2026-12-09T15:10:05.909256+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI - news",
+  "date": "2026-12-09",
+  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google - AI blog",
+  "date": "2026-12-09",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-09",
+  "title": "Movement multiplied by direction suddenly goes to 0",
+  "link": "https://forum.godotengine.org/t/movement-multiplied-by-direction-suddenly-goes-to-0/148342",
+  "summary": "Godot Version 4.4 Question hello i hv a problem with my movement code whenever the horizontal speed is not the horizontal speed and is over the max walk speed…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-09",
+  "title": "CC0 Materials: free PBR textures with 3D previews",
+  "link": "https://www.blendernation.com/2026/12/09/cc0-materials-free-pbr-textures-with-3d-previews/",
+  "summary": "CC0 Materials is a new library of free PBR materials, all released under CC0, so you can use them in any project, including commercial work, without attributio…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-09",
+  "title": "Transfer Hair From ZBrush To Blender In One Click",
+  "link": "https://80.lv/articles/transfer-hair-from-zbrush-to-blender-in-one-click/",
+  "summary": "Get a hair system that is attached, masked, shaded, and ready to render.",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-09",
+  "title": "This Cascadeur-Style Tool Makes Character Posing Easier In Blender",
+  "link": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
+  "summary": "You can then keyframe the results or record an entire posing session to create animations.",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-09",
+  "title": "quietformat Cyber Week Sale: 70% off all plugins and bundles + Buy 2, Get 1 Free",
+  "link": "https://www.kvraudio.com/news/quietformat-cyber-week-sale-70-off-all-plugins-and-bundles-and-buy-2-get-1-free-70302?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70302",
+  "summary": "quietformat has launched its Cyber Week sale, offering 70% off all plugins and bundles , along with an additional Buy 2, Get 1 Free offer. Customers can choose…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-09",
+  "title": "Ueberschall Holiday Sale - 50% off all sample libraries and loop packs",
+  "link": "https://www.kvraudio.com/news/ueberschall-holiday-sale---50-off-all-sample-libraries-and-loop-packs-70466?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70466",
+  "summary": "Ueberschall has launched their Holiday Sale with all regular products at half price. This includes more than 200 products from over 40 different genres, coveri…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Hugging Face - blog",
+  "date": "2026-12-09",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "summary": "",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-09",
+  "title": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
+  "link": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
+  "summary": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées po…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-12-09",
+  "title": "How is AI changing molecular discovery?",
+  "link": "https://www.youtube.com/shorts/1gU7bYJtAag",
+  "summary": "Boltz’s Gabriele Corso joins the NVIDIA AI Podcast for a conversation on AI-driven molecular design and open science. Explore a perspective on bringing molecul…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-12-09",
+  "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+  "link": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
+  "summary": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He cover…",
+  "at": "2026-12-09T17:18:45.672899+00:00"
  }
 ]
