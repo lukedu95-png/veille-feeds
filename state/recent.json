@@ -1,155 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "Documentation 2D game tutorial - Start Button not launching game",
-  "link": "https://forum.godotengine.org/t/documentation-2d-game-tutorial-start-button-not-launching-game/148328",
-  "summary": "Godot Version Version 4.7.2 Question I'm reading through the documentation and following the 'Your First 2D Game' tutorial. I've made it to the end of the HUD…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "when i move my objects something doesnt",
-  "link": "https://forum.godotengine.org/t/when-i-move-my-objects-something-doesnt/148334",
-  "summary": "Godot Version 4.6 Question i have a script thath moves an object with my mouse. the object contains a label and a rigid body and inside the rigid body is a col…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "Motion Clerk: browser auto-rig + animation tool, GLB export tested in Godot 4.7",
-  "link": "https://forum.godotengine.org/t/motion-clerk-browser-auto-rig-animation-tool-glb-export-tested-in-godot-4-7/148335",
-  "summary": "Hi all. We’re building Motion Clerk , a browser tool for people who have a finished 3D character that can’t move yet. You upload the character, it gets a skele…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-12-09",
-  "title": "Tensorpunk releases Vaelis - Neural Resampler for Windows and Mac",
-  "link": "https://www.kvraudio.com/news/tensorpunk-releases-vaelis---neural-resampler-for-windows-and-mac-70447?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70447",
-  "summary": "Tensorpunk has released Vaelis , a neural resampler instrument for Windows and macOS. Vaelis encodes audio into the latent space of Stable Audio 3 diffusion mo…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-09",
-  "title": "Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt",
-  "link": "https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/",
-  "summary": "naive Test Drive lets you play through layers of worn-out tape recordings with your keyboard’s velocity, and Sound Dust offers it as a free Kontakt instrument.…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-09",
-  "title": "ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig",
-  "link": "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/",
-  "summary": "ToneGrid lets you build a guitar rig from NAM amp captures, pedals, cabinets, and rack effects, or even bring in an external VST3 amp. It’s a free guitar app f…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-09",
-  "title": "FREE: HIEKKA reverb Max for Live device by tonfall",
-  "link": "https://rekkerd.org/free-hiekka-reverb-max-for-live-device-by-tonfall/",
-  "summary": "tonfall has released a free Max for Live reverb in which your sound shakes a steel plate covered in sand, with the plate ringing in the key of your song and th…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-09",
-  "title": "FREE: ToneGrid complete NAM A2 guitar rig for desktop and iPad",
-  "link": "https://rekkerd.org/free-tonegrid-complete-nam-a2-guitar-rig-for-desktop-and-ipad/",
-  "summary": "ToneGrid combines guitar tones, effects, practice tools and recording in a free application. Built by a team of eight musicians and techs, the project brings t…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-09",
-  "title": "Google is rolling out its Gemini AI agent for work",
-  "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-  "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected ser…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-09",
-  "title": "Le code d’attaque est déjà public : Microsoft alerte sur NemesIIS, une faille critique qui menace les serveurs Windows",
-  "link": "https://www.numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html",
-  "summary": "Microsoft a publié un correctif pour cette faille, qui ne demande aucun identifiant et menace les serveurs pas encore mis à jour.",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-09",
-  "title": "« L’IA échappe au contrôle humain » : Microsoft réclame un cadre juridique contraignant",
-  "link": "https://next.ink/273065/lia-echappe-au-controle-humain-microsoft-reclame-un-cadre-juridique-contraignant/",
-  "summary": "Le 8 décembre 2026, Microsoft a demandé au Congrès des États-Unis une loi bipartisane sur la sécurité de l’IA. Brad Smith, président de l’entreprise, a publié…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "Steamworks Development (annonces Valve)",
-  "date": "2026-12-09",
-  "title": "Updates to Developer, Publisher, and Franchise Sales On Steam",
-  "link": "https://steamcommunity.com/groups/steamworks/events//696531338090514086",
-  "summary": "A lil somethin somethin: You can find the details for this event on the announcement page [url=https://steamcommunity.com/ogg/0/announcements/detail/6965313380…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "Steamworks Development (annonces Valve)",
-  "date": "2026-12-09",
-  "title": "Updates to Developer, Publisher, and Franchise Sales On Steam",
-  "link": "https://steamcommunity.com/groups/steamworks/announcements/detail/696531338090514087",
-  "summary": "We've just rolled out a set of new tools for creator homepages, adding better support for running limited-time sale events directly on your homepage. These too…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "Blender Studio (YouTube : Blender Studio)",
-  "date": "2026-12-09",
-  "title": "Bowie Unleashed: Blender Clay Pencil Animation Breakdown",
-  "link": "https://www.youtube.com/watch?v=d1cjv4So_Ys",
-  "summary": "See how the final shot was built step by step with Rik's breakdown video. Crafted in Blender using Clay Pencil, a Blender Lab project in development. Bowie Unl…",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "HGL FIRST STEPS GAME JAM 2026",
-  "link": "https://itch.io/jam/hgl-first-steps-game-jam-2026",
-  "summary": "Hosted by HER GAME LAB Starts in 2026-12-15T18:30:00Z · Lasts 6 days 34 joined Next Page 1 of 6",
-  "at": "2026-12-09T15:10:05.909256+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "fait",
   "src": "OpenAI - news",
@@ -1108,5 +958,115 @@
   "link": "https://itch.io/jam/untitled-game-jam-137",
   "summary": "Hosted by Thedrdevin , Dj Slimey , LexLoco Starts in 2026-12-11T01:00:00Z · Lasts 10 days 35 joined Ranked",
   "at": "2026-12-10T17:02:04.716187+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Animation onyl playing the first frame",
+  "link": "https://forum.godotengine.org/t/animation-onyl-playing-the-first-frame/148398",
+  "summary": "Godot Version 4.7.2 Question Hi, i don’t manage to get my animation play entirely, it only play the first frame… Here i tried the kick animation, but i get the…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Measure \"Non-Idle Time\" for Process when VSYNC is enabled?",
+  "link": "https://forum.godotengine.org/t/measure-non-idle-time-for-process-when-vsync-is-enabled/148401",
+  "summary": "Godot Version 4.8.rc3 Question Hello! I’m interested in profiling the performance of my current project. Specifically, I want to measure my “time budget” for b…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Ghost Runner, a 2D Android puzzle platformer made with Godot",
+  "link": "https://forum.godotengine.org/t/ghost-runner-a-2d-android-puzzle-platformer-made-with-godot/148399",
+  "summary": "Hi everyone! I’m the developer behind AT9 Games. I built Ghost Runner in Godot and released it as a free 2D puzzle platformer for Android. Step onto a purple c…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind - blog",
+  "date": "2026-12-10",
+  "title": "Accurate, robust transcription for real-world audio",
+  "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+  "summary": "",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-10",
+  "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+  "link": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+  "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focu…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-10",
+  "title": "Image generation in GitHub Copilot is generally available",
+  "link": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+  "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-10",
+  "title": "Sonora Cinematic releases Vespro Cinematic Pipe Organ for Soundbox",
+  "link": "https://rekkerd.org/sonora-cinematic-releases-vespro-cinematic-pipe-organ-for-soundbox/",
+  "summary": "Sonora Cinematic has announced the release of the latest instrument to join The Founder’s Locker, a series of experimental instruments for the free Soundbox in…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-10",
+  "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+  "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+  "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-10",
+  "title": "Cryptography for normies",
+  "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+  "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-10",
+  "title": "2,9 Wh et 1 mL par requête ChatGPT : on plonge dans les eaux troubles d’OpenAI",
+  "link": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/",
+  "summary": "OpenAI annonce une consommation moyenne de 2,9 Wh et 1 ml d’eau pour une requête à ChatGPT ou Codex, et 11 ml de plus en prenant en compte l’eau associée à la…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-10",
+  "title": "Claude Duet: Work has a new rhythm",
+  "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+  "summary": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without waiting to be asked, and kee…",
+  "at": "2026-12-10T18:53:02.259983+00:00"
  }
 ]
