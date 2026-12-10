@@ -858,5 +858,95 @@
   "link": "https://itch.io/jam/the-pixel-art-challenge-4",
   "summary": "Hosted by Erin DJV Starts in 2026-12-18T23:00:00Z · Lasts 2 days 51 joined Ranked",
   "at": "2026-12-10T06:14:43.656221+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Godot documentation code not working",
+  "link": "https://forum.godotengine.org/t/godot-documentation-code-not-working/148373",
+  "summary": "Godot Version Godot 4.7.2 Question so ive been trying to make a character that can spin to the direction of the mouse. and ive come to an issue while trying to…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Brainstorming a HTML/XML view for the node tree",
+  "link": "https://forum.godotengine.org/t/brainstorming-a-html-xml-view-for-the-node-tree/148372",
+  "summary": "I would honestly really like to be able to write my nodes in a XML format, I find it easier to build clean UI in HTML than Godot. And so I’m thinking about wri…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-10",
+  "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+  "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+  "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, bu…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-10",
+  "title": "Quoting Claude Model 4",
+  "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+  "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only w…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-10",
+  "title": "FREE: Pressure compressor effect plugin by Klangkern",
+  "link": "https://rekkerd.org/free-pressure-compressor-effect-plugin-by-klangkern/",
+  "summary": "Klangkern has announced the release of a public beta version of its compressor for focused dynamics, tone and flexible routing. Available for Windows, macOS an…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-10",
+  "title": "Plus besoin de tout refaire : Claude vous laisse chiper les créations de vos collègues avec Explore",
+  "link": "https://www.numerama.com/tech/2397045-plus-besoin-de-tout-refaire-claude-vous-laisse-chiper-les-creations-de-vos-collegues-avec-explore.html",
+  "summary": "Anthropic a lancé le 9 décembre 2026 Explore, une page qui rassemble les artefacts partagés au sein d'une entreprise, ainsi qu'une vitrine publique. Les utilis…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-10",
+  "title": "Meta veut chasser l’assistant français Twin de WhatsApp",
+  "link": "https://next.ink/273303/meta-veut-chasser-lassistant-francais-twin-de-whatsapp/",
+  "summary": "Meta donne jusqu’au 4 janvier à l’assistant IA français Twin pour cesser de répondre à ses utilisateurs sur WhatsApp dans la majeure partie du monde. Il rester…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-10",
+  "title": "Fixing AI's Knowledge Gap",
+  "link": "https://www.youtube.com/shorts/_Vnu6k-NPRQ",
+  "summary": "AI coding assistants learn from public web data, so when Azure ships a big change, they can fall behind and give you inaccurate code or answers. Watch the full…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-10",
+  "title": "Ep 01 Defining The Decision Boundary v06",
+  "link": "https://www.youtube.com/watch?v=1MwdP7SNazg",
+  "summary": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer tougher question…",
+  "at": "2026-12-10T08:21:45.366794+00:00"
  }
 ]
