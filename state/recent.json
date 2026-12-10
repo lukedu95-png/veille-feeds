@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-09",
-  "title": "datasette 1.0a48",
-  "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-  "summary": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search a…",
-  "at": "2026-12-09T07:05:08.048380+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Ultimate AI-Powered Game Jam #9",
-  "link": "https://itch.io/jam/ultimate-ai-powered-game-jam-9",
-  "summary": "Hosted by michyo Starts in 2026-12-11T12:00:00Z · Lasts 3 days 32 joined Ranked Next",
-  "at": "2026-12-09T07:05:08.048380+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -948,5 +928,145 @@
   "link": "https://www.youtube.com/watch?v=1MwdP7SNazg",
   "summary": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer tougher question…",
   "at": "2026-12-10T08:21:45.366794+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "How do you structure large Godot projects so scenes and signals stay easy to maintain?",
+  "link": "https://forum.godotengine.org/t/how-do-you-structure-large-godot-projects-so-scenes-and-signals-stay-easy-to-maintain/148377",
+  "summary": "Hi everyone, As a Godot project grows from a small prototype into something with dozens of scenes, UI menus, and gameplay systems, keeping dependencies clean c…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-10",
+  "title": "Behind the Scenes of the Red Bull x Free Fire Cinematic Trailer",
+  "link": "https://80.lv/articles/behind-the-scenes-of-the-red-bull-x-free-fire-cinematic-trailer/",
+  "summary": "Luigi De Roxas shared an insightful look at the parkour-style character movement.",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-10",
+  "title": "Inphonik releases REP2000 Vintage Digital Reverb - bit-accurate recreation of a 1985 digital reverb",
+  "link": "https://www.kvraudio.com/news/inphonik-releases-rep2000-vintage-digital-reverb---bit-accurate-recreation-of-a-1985-digital-reverb-70478?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70478",
+  "summary": "Inphonik has released the REP2000 Vintage Digital Reverb , an effect plug-in that recreates the SRV-2000, a digital reverb unit first launched in 1985. The REP…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-10",
+  "title": "FeelYourSound updates free SongEngine to v1.10.0 - adds new chord optimization features",
+  "link": "https://www.kvraudio.com/news/feelyoursound-updates-free-songengine-to-v1-10-0---adds-new-chord-optimization-features-70481?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70481",
+  "summary": "FeelYourSound has released version 1.10.0 of its free MIDI generator plug-in SongEngine . SongEngine automatically turns any chord progression into new arpeggi…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-10",
+  "title": "Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
+  "link": "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
+  "summary": "Keyspike, Kohina Audio’s first plugin, is a free multiband envelope shaper and gate for Windows and macOS that lets you draw how each part of a drum hit opens…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-10",
+  "title": "D’Orchestra is a FREE sampled Crumar string machine for Windows and macOS",
+  "link": "https://bedroomproducersblog.com/2026/12/10/dorchestra-crumar-string-machine/",
+  "summary": "D’Orchestra brings the sound of a vintage Crumar Performer into your DAW as a free virtual instrument. It uses sampled recordings of the hardware’s 49 keys, wi…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-10",
+  "title": "HIEKKA intros a FREE sand-covered plate reverb for Ableton Live",
+  "link": "https://bedroomproducersblog.com/2026/12/10/hiekka-ableton-reverb/",
+  "summary": "Ableton Live users with Max for Live can download HIEKKA, a free plate reverb from tonfall. This one is quite unusual. Your audio excites a virtual steel plate…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-10",
+  "title": "FeelYourSound updates free SongEngine to v1.10.0, adds new sogwriting features",
+  "link": "https://rekkerd.org/feelyoursound-updates-free-songengine-to-v1-10-0-adds-new-sogwriting-features/",
+  "summary": "FeelYourSound has released an update to its free MIDI generator plugin for Windows and macOS (VST/VST3, AU). Version 1.10.0 of SongEngine comes with various im…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-10",
+  "title": "Buy 2 Waves Audio plugins and get 2 FREE for a limited time",
+  "link": "https://rekkerd.org/buy-any-2-waves-plugins-and-get-2-free-for-a-limited-time/",
+  "summary": "Waves Audio has launched a limited time Buy 2 Get 2 Free promotion, offering two free plugins with a purchase of any two plugins for the next few days. The dea…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-10",
+  "title": "Google lance les minis, des « employés IA » avec leur propre adresse mail pour contrer dots et Muse",
+  "link": "https://www.numerama.com/tech/2397201-google-lance-les-minis-des-employes-ia-avec-leur-propre-adresse-mail-pour-contrer-dots-et-muse.html",
+  "summary": "Après dots chez OpenAI et Muse chez Meta, Google présente les minis, des agents IA spécialisés intégrés à Google Workspace. Contrairement à Gemini Spark, son a…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-10",
+  "title": "Le vieillissant Mirage 2000D devient le laboratoire volant de l’IA militaire française",
+  "link": "https://www.numerama.com/tech/2397187-le-vieillissant-mirage-2000d-devient-le-laboratoire-volant-de-lia-militaire-francaise.html",
+  "summary": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-10",
+  "title": "Non, ChatGPT ne vide pas une bouteille d’eau à chaque question : OpenAI dévoile sa vraie consommation",
+  "link": "https://www.numerama.com/tech/2397065-non-chatgpt-ne-vide-pas-une-bouteille-deau-a-chaque-question-openai-devoile-sa-vraie-consommation.html",
+  "summary": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-10",
+  "title": "La France veut partager ses moyens de faire face aux risques d’« IApocalypse »",
+  "link": "https://next.ink/273100/la-france-veut-partager-ses-moyens-de-faire-face-aux-risques-d-iapocalypse/",
+  "summary": "L’Institut national pour l’évaluation et la sécurité de l’intelligence artificielle vient de rendre publics ses efforts de mutualisation en matière d’analyse d…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-10",
+  "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+  "link": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://zhoujingyu.com/nedo/ Try it out: htt…",
+  "at": "2026-12-10T10:44:51.733218+00:00"
  }
 ]
