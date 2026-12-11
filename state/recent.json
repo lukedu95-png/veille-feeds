@@ -4,96 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-10",
-  "title": "Godot documentation code not working",
-  "link": "https://forum.godotengine.org/t/godot-documentation-code-not-working/148373",
-  "summary": "Godot Version Godot 4.7.2 Question so ive been trying to make a character that can spin to the direction of the mouse. and ive come to an issue while trying to…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-10",
-  "title": "Brainstorming a HTML/XML view for the node tree",
-  "link": "https://forum.godotengine.org/t/brainstorming-a-html-xml-view-for-the-node-tree/148372",
-  "summary": "I would honestly really like to be able to write my nodes in a XML format, I find it easier to build clean UI in HTML than Godot. And so I’m thinking about wri…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-10",
-  "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-  "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-  "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, bu…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-10",
-  "title": "Quoting Claude Model 4",
-  "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-  "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only w…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-10",
-  "title": "FREE: Pressure compressor effect plugin by Klangkern",
-  "link": "https://rekkerd.org/free-pressure-compressor-effect-plugin-by-klangkern/",
-  "summary": "Klangkern has announced the release of a public beta version of its compressor for focused dynamics, tone and flexible routing. Available for Windows, macOS an…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-10",
-  "title": "Plus besoin de tout refaire : Claude vous laisse chiper les créations de vos collègues avec Explore",
-  "link": "https://www.numerama.com/tech/2397045-plus-besoin-de-tout-refaire-claude-vous-laisse-chiper-les-creations-de-vos-collegues-avec-explore.html",
-  "summary": "Anthropic a lancé le 9 décembre 2026 Explore, une page qui rassemble les artefacts partagés au sein d'une entreprise, ainsi qu'une vitrine publique. Les utilis…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-10",
-  "title": "Meta veut chasser l’assistant français Twin de WhatsApp",
-  "link": "https://next.ink/273303/meta-veut-chasser-lassistant-francais-twin-de-whatsapp/",
-  "summary": "Meta donne jusqu’au 4 janvier à l’assistant IA français Twin pour cesser de répondre à ses utilisateurs sur WhatsApp dans la majeure partie du monde. Il rester…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
-  "date": "2026-12-10",
-  "title": "Fixing AI's Knowledge Gap",
-  "link": "https://www.youtube.com/shorts/_Vnu6k-NPRQ",
-  "summary": "AI coding assistants learn from public web data, so when Azure ships a big change, they can fall behind and give you inaccurate code or answers. Watch the full…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
-  "date": "2026-12-10",
-  "title": "Ep 01 Defining The Decision Boundary v06",
-  "link": "https://www.youtube.com/watch?v=1MwdP7SNazg",
-  "summary": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer tougher question…",
-  "at": "2026-12-10T08:21:45.366794+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-10",
   "title": "How do you structure large Godot projects so scenes and signals stay easy to maintain?",
   "link": "https://forum.godotengine.org/t/how-do-you-structure-large-godot-projects-so-scenes-and-signals-stay-easy-to-maintain/148377",
   "summary": "Hi everyone, As a Godot project grows from a small prototype into something with dozens of scenes, UI menus, and gameplay systems, keeping dependencies clean c…",
@@ -978,5 +888,85 @@
   "link": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
   "summary": "Il n’y aura aucun jouet Mattel propulsé à l’IA sous les sapins à Noël. Le géant du secteur a indiqué qu’aucun produit de ce type n’était en développement, malg…",
   "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender - developers blog",
+  "date": "2026-12-11",
+  "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
+  "link": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
+  "summary": "EEVEE introduces a new feature for total artistic control over shading in NPR workflows.",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-11",
+  "title": "Blender Jobs for December 11, 2026",
+  "link": "https://www.blendernation.com/2026/12/11/blender-jobs-for-december-11-2026/",
+  "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: [LONG-TERM] Technical Blender Artist for Mobile Game Advertis…",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-11",
+  "title": "3D Fantasy Sky City With Airships Docked Above the Clouds",
+  "link": "https://80.lv/articles/3d-fantasy-sky-city-with-airships-docked-above-the-clouds/",
+  "summary": "Weltris brought Mediterranean architecture and industrial details together in Aetheria, a project made with Blender and Photoshop.",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-11",
+  "title": "Ubisoft's Skull and Bones Deluxe Edition Is Free on Epic Games Store",
+  "link": "https://80.lv/articles/ubisoft-s-skull-and-bones-deluxe-edition-is-free-on-epic-games-store/",
+  "summary": "The game is available for free for a limited time in December.",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-11",
+  "title": "Unreal Engine 5.9 Is Here With AI Tools, Browser Builds & New License",
+  "link": "https://80.lv/articles/unreal-engine-5-9-is-here-with-ai-tools-browser-builds-new-license/",
+  "summary": "Discover everything new in the last major release before Unreal Engine 6.",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-11",
+  "title": "Triple Spiral Audio releases The Spirit of Winter for Soundbox",
+  "link": "https://rekkerd.org/triple-spiral-audio-releases-the-spirit-of-winter-for-soundbox/",
+  "summary": "Triple Spiral Audio has announced the release of a new sound library for Audiomodern’s free Soundbox customizable, MPE-compatible virtual instrument and sample…",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "L’Allemagne réforme sa loi sur la conduite autonome, mais l’Europe reste le vrai obstacle",
+  "link": "https://www.numerama.com/vroom/2398979-lallemagne-reforme-sa-loi-sur-la-conduite-autonome-mais-leurope-reste-le-vrai-obstacle.html",
+  "summary": "Le ministère allemand des Transports veut autoriser l'exploitation commerciale de véhicules autonomes avec un agent de sécurité à bord ou à proximité, grâce à…",
+  "at": "2026-12-11T11:46:09.709396+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "Muse s’installe en tête des App Store de l’UE : Meta tient-il son grand succès dans l’IA ?",
+  "link": "https://www.numerama.com/tech/2399029-muse-sinstalle-en-tete-des-app-store-de-lue-meta-tient-il-son-grand-succes-dans-lia.html",
+  "summary": "Trois jours après son arrivée dans l'Union européenne, Muse est devenu numéro un des applications gratuites sur iPhone dans les 27 pays membres. Après des anné…",
+  "at": "2026-12-11T11:46:09.709396+00:00"
  }
 ]

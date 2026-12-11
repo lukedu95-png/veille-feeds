@@ -1,34 +1,34 @@
 # État des flux
-Run : 2026-12-11 09:47 UTC
+Run : 2026-12-11 11:46 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
 | Godot - blog | OK | 15 | 0 |
 | Godot - releases | OK | 10 | 0 |
 | Blender - news | OK | 9 | 0 |
-| Blender - developers blog | OK | 10 | 0 |
+| Blender - developers blog | OK | 10 | 1 |
 | LMMS - releases | OK | 10 | 0 |
 | ComfyUI - releases | OK | 10 | 0 |
 | OpenAI - news | OK | 1457 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 22 | 0 |
-| BlenderNation | OK | 10 | 0 |
-| 80 Level | OK | 10 | 0 |
+| Hacker News - front page | OK | 11 | 0 |
+| Forum Godot (top jour) | OK | 14 | 0 |
+| BlenderNation | OK | 10 | 1 |
+| 80 Level | OK | 10 | 3 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
 | KVR - instruments | OK | 30 | 0 |
 | KVR - effets | OK | 30 | 0 |
-| Hugging Face - blog | OK | 935 | 0 |
+| Hugging Face - blog | OK | 936 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
 | GitHub - blog | OK | 10 | 0 |
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -41,9 +41,9 @@ Run : 2026-12-11 09:47 UTC
 | Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 1 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 1 |
-| Numerama | OK | 15 | 3 |
-| Next.ink | OK | 50 | 1 |
+| The Verge - IA | OK | 10 | 0 |
+| Numerama | OK | 15 | 2 |
+| Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |
