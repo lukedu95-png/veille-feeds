@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-11 18:27 UTC
+Run : 2026-12-11 20:04 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -9,10 +9,10 @@ Run : 2026-12-11 18:27 UTC
 | Blender - developers blog | OK | 10 | 0 |
 | LMMS - releases | OK | 10 | 0 |
 | ComfyUI - releases | OK | 10 | 0 |
-| OpenAI - news | OK | 1458 | 0 |
+| OpenAI - news | OK | 1459 | 1 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 11 | 0 |
+| Hacker News - front page | OK | 8 | 0 |
 | Forum Godot (top jour) | OK | 16 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
@@ -31,28 +31,28 @@ Run : 2026-12-11 18:27 UTC
 | Simon Willison (tests d'outils IA) | OK | 30 | 0 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
-| GameDiscoverCo | OK | 20 | 0 |
+| GameDiscoverCo | OK | 20 | 1 |
 | itch.io - blog | OK | 530 | 0 |
 | OBS - releases | OK | 10 | 0 |
 | Audacity - releases | OK | 10 | 0 |
 | WhisperX - releases | OK | 10 | 0 |
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
-| Bedroom Producers Blog | OK | 16 | 0 |
-| Rekkerd.org | OK | 100 | 1 |
-| Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 1 |
-| Next.ink | OK | 50 | 1 |
+| Bedroom Producers Blog | OK | 16 | 2 |
+| Rekkerd.org | OK | 100 | 0 |
+| Ars Technica | OK | 20 | 1 |
+| The Verge - IA | OK | 10 | 1 |
+| Numerama | OK | 15 | 0 |
+| Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
-| Cal Newport | OK | 8 | 0 |
+| Cal Newport | ERREUR : 403 Client Error: Forbidden for url: https://calnewport.com/feed/ | 0 | 0 |
 | Steamworks Development (annonces Valve) | OK | 10 | 0 |
 | Steam Labs | OK | 10 | 0 |
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
-| OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
+| OpenAI (YouTube : OpenAI) | OK | 15 | 3 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
-| Google for Developers (YouTube : Google for Developers) | OK | 15 | 1 |
+| Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
 | Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
 | Blender (YouTube : Blender) | OK | 15 | 0 |
 | Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
@@ -61,7 +61,7 @@ Run : 2026-12-11 18:27 UTC
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
 | NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
-| GitHub (YouTube : GitHub) | OK | 15 | 0 |
+| GitHub (YouTube : GitHub) | OK | 15 | 1 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
 | Claude (YouTube : Claude) | OK | 15 | 0 |
@@ -71,7 +71,7 @@ Run : 2026-12-11 18:27 UTC
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
 | GDC (YouTube : GDC) | OK | 15 | 0 |
-| YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 2 |
-| Updates From YouTube (YouTube : Updates From YouTube) | OK | 15 | 0 |
+| YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
+| Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 2 |
+| itch.io - jams à venir | OK | 51 | 1 |
