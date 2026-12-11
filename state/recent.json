@@ -1,316 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-12-10",
-  "title": "v0.48.1",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1",
-  "summary": "ComfyUI v0.48.1",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-12-09",
-  "title": "v0.48.0",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
-  "summary": "Highlights Ideogram 4.6 Spark attention on both Nvidia and AMD: use the \"Model Sparse Attention\" node. Fast PAN2 38 layers yue 2 finetune Direct3D-V3 Many fron…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI - news",
-  "date": "2026-12-09",
-  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-  "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-  "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google - AI blog",
-  "date": "2026-12-09",
-  "title": "Try your Google AI Ultra plan in eligible coding agents",
-  "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-  "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp C…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-12-09",
-  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-  "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-  "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.c…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "Struggle with data saving",
-  "link": "https://forum.godotengine.org/t/struggle-with-data-saving/148354",
-  "summary": "im using godot version 4.7.2 i have a game where i wanna store a bunch of data, such as player stats and upgrades bought, but i dont know how to, i watched a f…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "Why you probably shouldn't use ResourceSaver and ResourceLoader to handle saving games",
-  "link": "https://forum.godotengine.org/t/why-you-probably-shouldnt-use-resourcesaver-and-resourceloader-to-handle-saving-games/148357",
-  "summary": "Since I didn’t really see a post about this, I thought I’d create a very simple example of why it’s a BAD idea to use ResourceSaver and ResourceLoader to save…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "3D grenade gameplay",
-  "link": "https://forum.godotengine.org/t/3d-grenade-gameplay/148351",
-  "summary": "Godot Version 4.7 Question Hello, For the context, i’m working on a 3D game similar to Rainbow six 3 : Raven shield. I struggle to find an appropriate way to i…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-09",
-  "title": "Create Data Visualizations with Geometry Nodes",
-  "link": "https://www.blendernation.com/2026/12/09/create-data-visualizations-with-geometry-nodes/",
-  "summary": "In this Blender tutorial, Ryan King Art shows how to create a data visualization with geometry nodes by building a 3D animation of a California population map.…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-10",
-  "title": "Taipei Game Show 2027 Opens B2B Pre-Registration",
-  "link": "https://80.lv/articles/taipei-game-show-2027-opens-b2b-pre-registration/",
-  "summary": "The B2B Zone returns on a larger scale on January 21-22 with two new dedicated pavilions, and business visitors can pre-register for free until January 19.",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-12-09",
-  "title": "Dead Signal Audio releases Cenotaph and Sigil Synthesizer Plugins (AAX, AU & VST3)",
-  "link": "https://www.kvraudio.com/news/dead-signal-audio-releases-cenotaph-and-sigil-synthesizer-plugins-aax-au-and-vst3-70465?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70465",
-  "summary": "Dead Signal Audio has released Cenotaph and Sigil , two synthesizer plugins that approach sound design from opposite ends: Cenotaph is a wavetable synth for da…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-09",
-  "title": "Severity filters for GitHub Copilot code review",
-  "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-  "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters f…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-09",
-  "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-  "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-  "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette t…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-09",
-  "title": "datasette-llama-server-mac 1.1.1a0",
-  "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-  "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-09",
-  "title": "datasette-llama-server 0.1a0",
-  "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-  "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenA…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-09",
-  "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
-  "link": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
-  "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-09",
-  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-  "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-09",
-  "title": "The transition to post-quantum cryptography is urgent but confusing",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-  "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-09",
-  "title": "Près d’un million d’études mises en ligne sans relecture en un an : la science croule sous les prépublications",
-  "link": "https://www.numerama.com/tech/2396625-pres-dun-million-detudes-mises-en-ligne-sans-relecture-en-un-an-la-science-croule-sous-les-prepublications.html",
-  "summary": "Plus de 900 000 études devraient avoir été mises en ligne sans relecture par les pairs en 2026, selon une analyse de la revue Nature. C'est deux fois plus qu'e…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Méthodes prouvées",
-  "kind": "avis",
-  "src": "Scott H. Young",
-  "date": "2026-12-09",
-  "title": "How to Study for Any Exam",
-  "link": "https://www.scotthyoung.com/blog/2026/12/09/how-to-study-for-any-exam/",
-  "summary": "My 3-step strategy for studying for any exam. Research-based and proven in practice. The post How to Study for Any Exam appeared first on Scott H Young .",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-09",
-  "title": "Build decision workflows with Decisions API",
-  "link": "https://www.youtube.com/watch?v=8Goad9DKtM0",
-  "summary": "OpenAI’s Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding. See how to set a confidence th…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-09",
-  "title": "Who can build for the web? Netlify’s Matt Biilmann on Codex",
-  "link": "https://www.youtube.com/shorts/Inf8K0wTALQ",
-  "summary": "Netlify co-founder and CEO Matt Biilmann sees anyone comfortable with a spreadsheet as a potential web app builder. He explains how people use coding agents li…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-09",
-  "title": "How coding agents like Codex are expanding Netlify’s audience",
-  "link": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
-  "summary": "Thanks to Codex and other coding agents, Netlify is onboarding an average of 95,000 new users a day. Netlify helps people publish apps on the web and keep impr…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "Creator Insider (YouTube : Creator Insider)",
-  "date": "2026-12-09",
-  "title": "Creator Insider is now... YouTube Insider!",
-  "link": "https://www.youtube.com/shorts/mli_DCVhCfo",
-  "summary": "Creator Insider is now YouTube insider, with a new look and a - slightly! - expanded mission! This is super inside baseball but for a while now the YouTube Edi…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-10",
-  "title": "Driving Mission Impact in Government With Accelerated Computing",
-  "link": "https://www.youtube.com/watch?v=zWJG0_u9ClU",
-  "summary": "Hear how government leaders are moving AI from pilots to measurable results. This GTC Washington, D.C. panel explores how mission needs shape choices about dat…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-09",
-  "title": "Architecting Networks at Gigascale: Networking for the Million-GPU AI Factory",
-  "link": "https://www.youtube.com/watch?v=7af1WflDD2U",
-  "summary": "See what it takes to make a million GPUs work as one AI factory. This GTC Washington, D.C. Spotlight Session covers how to design compute and networking togeth…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-09",
-  "title": "Super Intelligence (SI) for a Healthier America: Expanding Access, Accelerating Breakthroughs",
-  "link": "https://www.youtube.com/watch?v=-bVgfKB3t-g",
-  "summary": "See how AI can give clinicians more time with patients, help extend specialist care to rural and underserved communities, and speed up the search for new medic…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-10",
-  "title": "Smaller Weights, Bigger Cache: NVFP4 and SGLang’s RadixAttention",
-  "link": "https://www.youtube.com/watch?v=iFnWNQbQLCQ",
-  "summary": "Learn how NVFP4’s smaller weights can leave more room for KV cache, and how SGLang’s RadixAttention reuses shared context instead of processing it again. We ex…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-10",
-  "title": "Celebrate a Year of Open Source AI | Nemotron Labs",
-  "link": "https://www.youtube.com/watch?v=qMktwtU6QeQ",
-  "summary": "Join us for a celebration of the open-source AI community, a developer-focused celebration of the progress made this year. We’ll kick off with a banger (as in…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-09",
-  "title": "Introducing Explore",
-  "link": "https://www.youtube.com/watch?v=fUFePz0A2bs",
-  "summary": "Introducing Explore, a new page in Claude for finding artifacts people have made and making your own version. Now in beta. Browse what others are building with…",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "The Pixel Art Challenge #4",
-  "link": "https://itch.io/jam/the-pixel-art-challenge-4",
-  "summary": "Hosted by Erin DJV Starts in 2026-12-18T23:00:00Z · Lasts 2 days 51 joined Ranked",
-  "at": "2026-12-10T06:14:43.656221+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-10",
@@ -1218,5 +908,75 @@
   "link": "https://itch.io/jam/seasonal-vn-game-jam-winter-2026",
   "summary": "Hosted by artistotel Starts in 2026-12-20T23:01:00Z · Lasts 90 days 34 joined Next Page 1 of 6",
   "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-11",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get t…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-11",
+  "title": "FREE: Vaults Bell Drifts instrument by The Crow Hill Company",
+  "link": "https://rekkerd.org/free-vaults-bell-drifts-instrument-by-the-crow-hill-company/",
+  "summary": "The Crow Hill Company has introduced its latest Vaults series instrument. Right in time for the holiday season, Bell Drifts delivers a flurry of magical bells.…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-11",
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "Fallout saison 3 : le robot géant Liberty Prime débarque enfin dans un premier trailer sur Prime Video",
+  "link": "https://www.numerama.com/pop-culture/2399043-fallout-saison-3-le-robot-geant-liberty-prime-debarque-enfin-dans-un-premier-trailer-sur-prime-video.html",
+  "summary": "Amazon a profité de la cérémonie des Game Awards pour montrer les premières images de la saison 3 de Fallout. Attendue pour l’été 2027 sur Prime Video, cette n…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "It Takes Another Two : la suite du meilleur jeu coopératif de ces dernières années annoncée aux Game Awards",
+  "link": "https://www.numerama.com/pop-culture/2398989-it-takes-another-two-la-suite-du-meilleur-jeu-cooperatif-de-ces-dernieres-annees-annoncee-aux-game-awards.html",
+  "summary": "C'est officiel : Hazelight Studios prépare la suite de It Takes Two. Baptisé It Takes Another Two, ce nouvel épisode a été dévoilé pendant les Game Awards 2026…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "Anthropic freine sa future IA : son Model 7 devient trop puissant pour ses propres tests",
+  "link": "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html",
+  "summary": "Anthropic a confirmé avoir repoussé à janvier 2027 l'entraînement de son prochain grand modèle d'IA, au moins six semaines plus tard que prévu. L'entreprise re…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-11",
+  "title": "Mattel : il n’y aura pas de Barbie IA sous le sapin",
+  "link": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
+  "summary": "Il n’y aura aucun jouet Mattel propulsé à l’IA sous les sapins à Noël. Le géant du secteur a indiqué qu’aucun produit de ce type n’était en développement, malg…",
+  "at": "2026-12-11T09:47:15.996349+00:00"
  }
 ]
