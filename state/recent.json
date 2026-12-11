@@ -1,225 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI - news",
-  "date": "2026-12-10",
-  "title": "Honoring human rights defenders",
-  "link": "https://openai.com/index/honoring-human-rights-defenders",
-  "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-10",
-  "title": "Fluid Works – a free browser game for learning fluid mechanics",
-  "link": "https://forum.godotengine.org/t/fluid-works-a-free-browser-game-for-learning-fluid-mechanics/148387",
-  "summary": "I made a free browser game to help with fluid mechanics. Build pipe systems with tanks, pumps and valves, and watch the flow and pressure solve as you go. Try…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-10",
-  "title": "Im making a car in Godot and this keeps happening.",
-  "link": "https://forum.godotengine.org/t/im-making-a-car-in-godot-and-this-keeps-happening/148383",
-  "summary": "Godot 4.7.2 I keep having an issue with godots wheels. in editor they work fine, but when i test run the scene they turn into rollers and rotate how they shoul…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-10",
-  "title": "[Playtest] In Search of Lucy — 6 Windows testers, ~2 hours (narrative; content warning)",
-  "link": "https://forum.godotengine.org/t/playtest-in-search-of-lucy-6-windows-testers-2-hours-narrative-content-warning/148391",
-  "summary": "Content warning: this game deals with the loss of a child and with grief. Please don’t sign up if that’s something you’d rather not sit with right now. I’m wit…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-10",
-  "title": "FaceKeys Check: free add-on that checks an avatar for VRChat’s face tracking keys",
-  "link": "https://www.blendernation.com/2026/12/10/facekeys-check-free-add-on-that-checks-an-avatar-for-vrchats-face-tracking-keys/",
-  "summary": "Meshwright released FaceKeys Check, a free Blender add-on that checks an avatar's shape keys against the face tracking keys VRChat expects. Source",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-10",
-  "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-  "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-  "summary": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Read more",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-10",
-  "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-  "link": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-  "summary": "More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 during Grand Theft Auto 6's 12-day launch period , according to Ampere Analysis data. Read more",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google DeepMind - blog",
-  "date": "2026-12-10",
-  "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-  "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-  "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-10",
-  "title": "FREE: LUME responsive music visualizer from Imaginando",
-  "link": "https://rekkerd.org/free-lume-responsive-music-visualizer-from-imaginando/",
-  "summary": "Imaginando has announced the release of a free music visualizer for macOS and Windows. LUME draws visuals for whatever the computer is playing, from Spotify, a…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-10",
-  "title": "Rubigo Audio announces RB3, Rotary and FREE Electric Piano (VST3/CLAP)",
-  "link": "https://rekkerd.org/rubigo-audio-announces-rb3-rotary-and-free-electric-piano-vst3-clap/",
-  "summary": "Rubigo Audio has recently released a software emulation of the Hammond B3 tonewheel organ. Rubigo RB3 models three manuals’ worth of drawbars (Upper, Lower, Pe…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-10",
-  "title": "Overloud releases Studio Sessions III for REmatrix, brings back Studio Sessions Free",
-  "link": "https://rekkerd.org/overloud-releases-studio-sessions-iii-for-rematrix-brings-back-studio-sessions-free/",
-  "summary": "Overloud has introduced a new REmatrix convolution reverb library with 200 impulse responses and 128 presets drawn from classic studio hardware. To mark the re…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-10",
-  "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-  "link": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-  "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-10",
-  "title": "Meet the man who designed Anthropic’s wild corporate structure",
-  "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-  "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-10",
-  "title": "I wore Google’s trendy new AI glasses for a week",
-  "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-  "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-10",
-  "title": "Un avion de 1990 pour préparer la guerre de 2040 : l’IA militaire française décolle à Mont-de-Marsan",
-  "link": "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
-  "summary": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-10",
-  "title": "L’hémorragie continue : la faille NemesIIS de Microsoft a déjà touché plus de 2 000 serveurs, et l’ombre des agents IA plane",
-  "link": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html",
-  "summary": "Une faille critique corrigée le 8 décembre 2026 par Microsoft dans son serveur web IIS est massivement exploitée depuis plus de 24 heures. Plus de 2 000 serveu…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-10",
-  "title": "Cinq ans de plus à Radio France pour Luc Julia, le cofondateur de Siri qui n’a pas cofondé Siri",
-  "link": "https://www.numerama.com/tech/2397823-cinq-ans-de-plus-a-radio-france-pour-luc-julia-le-cofondateur-de-siri-qui-na-pas-cofonde-siri.html",
-  "summary": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sér…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-10",
-  "title": "Apache corrige une nouvelle faille critique dans son module HTTP/2",
-  "link": "https://next.ink/273523/apache-corrige-une-nouvelle-faille-critique-dans-son-module-http-2/",
-  "summary": "La fondation Apache a publié le 9 décembre 2026 la version 2.4.72 de son serveur HTTP. Elle corrige quatorze vulnérabilités, dont une critique et quatre import…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-10",
-  "title": "[Édito] Quand la NSA aboie, Anthropic muselle la cryptographie",
-  "link": "https://next.ink/273207/edito-quand-la-nsa-aboie-anthropic-muselle-la-cryptographie/",
-  "summary": "La NSA alerte, Anthropic met à jour sa politique d’utilisation. Les attaques contre la cryptographie et les problèmes mathématiques sous-jacents à l’aide de se…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-10",
-  "title": "PANAME : l’outil pour évaluer la mémorisation des données personnelles dans les modèles",
-  "link": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles/",
-  "summary": "Fruit d’une collaboration entre des chercheurs de l’ANSSI, de l’Inria, de la CNIL et de PEReN, PANAME est une bibliothèque qui veut standardiser les audits de…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-10",
-  "title": "Claude Code Review, explained",
-  "link": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
-  "summary": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-12-10",
-  "title": "Build With Us: Live Game Jam #5",
-  "link": "https://www.youtube.com/watch?v=iSI2ooZ57LQ",
-  "summary": "The best creative tools shouldn't live behind a closed door. Join Comfy's Matt Miller and Deep Mehta as they build a game live, from a blank canvas to somethin…",
-  "at": "2026-12-10T15:20:12.694907+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -1088,5 +868,85 @@
   "link": "https://www.youtube.com/shorts/FGnR--LaNJM",
   "summary": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what…",
   "at": "2026-12-11T16:19:54.674353+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-11",
+  "title": "Ooze Factory releases Notes from the Dew Gland, Plasmatic Jazz Jelly & Ecstatic Voltage Cysts",
+  "link": "https://rekkerd.org/ooze-factory-releases-notes-from-the-dew-gland-plasmatic-jazz-jelly-ecstatic-voltage-cysts/",
+  "summary": "Ooze Factory has released three new royalty-free sample packs by Angel Marcloid aka Fire-Toolz, a Warp Records recording artist, music producer, multi-instrume…",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "« J’ai cru à une attaque » : un développeur déniche par hasard des consignes cachées que GitLab adressait aux agents IA du monde entier",
+  "link": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
+  "summary": "Depuis juillet 2026, chaque page de ticket GitLab contient un texte invisible destiné aux agents d'intelligence artificielle. Un développeur l'a découvert par…",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-11",
+  "title": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
+  "link": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
+  "summary": "Les Game Awards, la grande cérémonie annuelle de l’industrie du jeu vidéo, a pris un tour politique au moment de récompenser le jeu Big Walk. Le cofondateur du…",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-11",
+  "title": "Introducing Nano Banana 3: What’s new in image generation",
+  "link": "https://www.youtube.com/watch?v=U-h2B8L5haQ",
+  "summary": "Nano Banana 3 gives people far more control over how AI images are edited. Logan Kilpatrick talks with Nicole Brichtova and Oliver Wang from Google DeepMind ab…",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "YouTube Creators (YouTube : @youtubecreators)",
+  "date": "2026-12-11",
+  "title": "GIFs in Comments, Ask Studio & Insights Updates, and more! #shortsroundup",
+  "link": "https://www.youtube.com/shorts/KH0TNOI772s",
+  "summary": "Here’s this month’s YouTube Shorts Roundup! Check out our longer RoundUp linked in this Short for more news and updates.",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "YouTube Creators (YouTube : @youtubecreators)",
+  "date": "2026-12-11",
+  "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more | Creator Roundup",
+  "link": "https://www.youtube.com/watch?v=x8SiNtOEunc",
+  "summary": "Catch up on all the top Creator news from the past month, including trending topics and product updates. Tune in for new episodes each month and use the timest…",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Official 2027 Unity Game Jam",
+  "link": "https://itch.io/jam/official-2027-unity-game-jam",
+  "summary": "Hosted by Unity Starts in 2027-10-21T17:30:30Z · Lasts 8 days 36 joined Ranked",
+  "at": "2026-12-11T18:27:01.794416+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Nexa Mini Jams",
+  "link": "https://itch.io/jam/nexa-mini-jams",
+  "summary": "Hosted by Nexa Play Starts in 2026-12-15T03:00:00Z · Lasts 3 days 35 joined 4 submissions Ranked",
+  "at": "2026-12-11T18:27:01.794416+00:00"
  }
 ]
