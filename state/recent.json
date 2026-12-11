@@ -1,125 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI - news",
-  "date": "2026-12-09",
-  "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-  "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-  "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google - AI blog",
-  "date": "2026-12-09",
-  "title": "We’re co-designing an AI research assistant for policymakers.",
-  "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-  "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-09",
-  "title": "Movement multiplied by direction suddenly goes to 0",
-  "link": "https://forum.godotengine.org/t/movement-multiplied-by-direction-suddenly-goes-to-0/148342",
-  "summary": "Godot Version 4.4 Question hello i hv a problem with my movement code whenever the horizontal speed is not the horizontal speed and is over the max walk speed…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-09",
-  "title": "CC0 Materials: free PBR textures with 3D previews",
-  "link": "https://www.blendernation.com/2026/12/09/cc0-materials-free-pbr-textures-with-3d-previews/",
-  "summary": "CC0 Materials is a new library of free PBR materials, all released under CC0, so you can use them in any project, including commercial work, without attributio…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-09",
-  "title": "Transfer Hair From ZBrush To Blender In One Click",
-  "link": "https://80.lv/articles/transfer-hair-from-zbrush-to-blender-in-one-click/",
-  "summary": "Get a hair system that is attached, masked, shaded, and ready to render.",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-09",
-  "title": "This Cascadeur-Style Tool Makes Character Posing Easier In Blender",
-  "link": "https://80.lv/articles/this-cascadeur-style-tool-makes-character-posing-easier-in-blender/",
-  "summary": "You can then keyframe the results or record an entire posing session to create animations.",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-12-09",
-  "title": "quietformat Cyber Week Sale: 70% off all plugins and bundles + Buy 2, Get 1 Free",
-  "link": "https://www.kvraudio.com/news/quietformat-cyber-week-sale-70-off-all-plugins-and-bundles-and-buy-2-get-1-free-70302?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70302",
-  "summary": "quietformat has launched its Cyber Week sale, offering 70% off all plugins and bundles , along with an additional Buy 2, Get 1 Free offer. Customers can choose…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-12-09",
-  "title": "Ueberschall Holiday Sale - 50% off all sample libraries and loop packs",
-  "link": "https://www.kvraudio.com/news/ueberschall-holiday-sale---50-off-all-sample-libraries-and-loop-packs-70466?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70466",
-  "summary": "Ueberschall has launched their Holiday Sale with all regular products at half price. This includes more than 200 products from over 40 different genres, coveri…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-12-09",
-  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-  "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-  "summary": "",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-09",
-  "title": "6 idées de cadeaux de Noël que ChatGPT ne vous proposera pas",
-  "link": "https://www.numerama.com/tech/2394927-6-idees-de-cadeaux-de-noel-que-chatgpt-ne-vous-proposera-pas.html",
-  "summary": "Si vous comptez sur un LLM pour trouver le cadeau de votre cousin, préparez-vous à lui offrir des AirPods. Chez Numerama, on vous donne nos meilleures idées po…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-09",
-  "title": "How is AI changing molecular discovery?",
-  "link": "https://www.youtube.com/shorts/1gU7bYJtAag",
-  "summary": "Boltz’s Gabriele Corso joins the NVIDIA AI Podcast for a conversation on AI-driven molecular design and open science. Explore a perspective on bringing molecul…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA (YouTube : NVIDIA)",
-  "date": "2026-12-09",
-  "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
-  "link": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
-  "summary": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He cover…",
-  "at": "2026-12-09T17:18:45.672899+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "fait",
   "src": "ComfyUI - releases",
@@ -1068,5 +948,275 @@
   "link": "https://www.youtube.com/watch?v=EGV79NQS7O0",
   "summary": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without waiting to be asked, and kee…",
   "at": "2026-12-10T18:53:02.259983+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Godot - releases",
+  "date": "2026-12-10",
+  "title": "4.8-stable",
+  "link": "https://github.com/godotengine/godot/releases/tag/4.8-stable",
+  "summary": "Godot 4.8 is a feature release improving upon the previous version in many aspects, such as usability and performance. Feature releases also contain new featur…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI - releases",
+  "date": "2026-12-10",
+  "title": "v0.48.2",
+  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2",
+  "summary": "ComfyUI v0.48.2",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-11",
+  "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+  "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+  "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 487 # Comments:…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Godot 4.8 – Putting all the pieces together!",
+  "link": "https://forum.godotengine.org/t/godot-4-8-putting-all-the-pieces-together/148406",
+  "summary": "Godot 4.8 is here! Like any good jigsaw, the excitement of sharing Godot 4.8 is both in relishing the finished product as well as the joy of assembling the puz…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-10",
+  "title": "Angles are different for some reason",
+  "link": "https://forum.godotengine.org/t/angles-are-different-for-some-reason/148404",
+  "summary": "Godot Version Replace this line with your Godot version Question why when i see the 270 angle on the editor its like this (last imge below) but at the code tha…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-11",
+  "title": "Rpg player side attack doesnt work",
+  "link": "https://forum.godotengine.org/t/rpg-player-side-attack-doesnt-work/148411",
+  "summary": "Godot Version Godot 4.7 Question Attacking forwards and backwards works, but not the side! why is this the case? If you share code, please wrap it inside three…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-10",
+  "title": "Polygraph: check your scene against real budgets and see exactly what to cut",
+  "link": "https://www.blendernation.com/2026/12/10/polygraph-check-your-scene-against-real-budgets-and-see-exactly-what-to-cut/",
+  "summary": "Polygraph, a Blender add-on from Duck Initiative, shows the vertex count a game engine will really import, live in the sidebar, and checks the scene against re…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-11",
+  "title": "BioShock Creator Ken Levine’s Judas Returns at The Game Awards with 2027 Release Date",
+  "link": "https://80.lv/articles/bioshock-creator-ken-levine-s-judas-returns-at-the-game-awards-with-2027-release-date/",
+  "summary": "Ghost Story Games’ sci-fi shooter takes players aboard a failing colony ship where the alliances and choices they make have major consequences.",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-10",
+  "title": "Universal Audio launches UA Universe public beta for LUNA",
+  "link": "https://www.kvraudio.com/news/universal-audio-launches-ua-universe-public-beta-for-luna-70497?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70497",
+  "summary": "Universal Audio has launched the public beta of UA Universe , a platform for discovering, building and sharing custom tools for LUNA, UA's free digital audio w…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-10",
+  "title": "Programmatic tool calling in GitHub Copilot",
+  "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+  "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public pre…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-10",
+  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+  "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+  "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 i…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-10",
+  "title": "sqlite-utils 4.3",
+  "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+  "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-10",
+  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+  "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+  "summary": "Panos Panay hints at smart glasses and various form factors.",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-10",
+  "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-10",
+  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-10",
+  "title": "Google’s new Gemini transcription models are built right into the app",
+  "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Tran…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "Le meilleur jeu Simpson a droit à un remake dévoilé aux Game Awards",
+  "link": "https://www.numerama.com/pop-culture/2398883-le-meilleur-jeu-simpson-a-droit-a-un-remake-devoile-aux-game-awards.html",
+  "summary": "Plus de vingt ans après sa sortie, The Simpsons: Hit & Run va faire son grand retour. Activision a profité des Game Awards 2026 pour annoncer une version remas…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "Star Wars Knights of the Old Republic : le remake du RPG culte refait surface aux Game Awards",
+  "link": "https://www.numerama.com/pop-culture/2398869-star-wars-knights-of-the-old-republic-le-remake-du-rpg-culte-refait-surface-aux-game-awards.html",
+  "summary": "On commençait presque à ne plus y croire. Annoncé en 2021, le remake de Star Wars: Knights of the Old Republic a enfin donné de ses nouvelles aux Game Awards 2…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-11",
+  "title": "BioShock : deux nouveaux jeux annoncés aux Game Awards, dont un remake du premier épisode",
+  "link": "https://www.numerama.com/pop-culture/2398849-bioshock-deux-nouveaux-jeux-annonces-aux-game-awards-dont-un-remake-du-premier-episode.html",
+  "summary": "2K a réservé une belle surprise aux fans de BioShock pendant les Game Awards 2026. La franchise fera bientôt son retour avec un remake complet du jeu original,…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-10",
+  "title": "You & Dot",
+  "link": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+  "summary": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ChatGPT.",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-11",
+  "title": "5 Cool Things You Can Build with Nano Banana 3",
+  "link": "https://www.youtube.com/watch?v=FGd_XePbvM8",
+  "summary": "We’re bringing you 5 real builds made with Nano Banana 3, our best image model yet. Each project shows different Nano Banana 3 capabilities at work. *Results f…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "Creator Insider (YouTube : Creator Insider)",
+  "date": "2026-12-10",
+  "title": "New! Back catalog thumbnail optimization in YouTube Studio",
+  "link": "https://www.youtube.com/shorts/s8lLBiWb3gk",
+  "summary": "Imagine you could update the thumbnails on back catalog videos - like from 3 or 4 years ago - that you just know could still pull views, but you just don’t hav…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-10",
+  "title": "Claude Duet: Work has a new rhythm",
+  "link": "https://www.youtube.com/shorts/Gydc63v6a5I",
+  "summary": "Claude Duet is a proactive agent for work. It checks connected tools like your email and calendar, picks up important work without waiting to be asked, and kee…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-11",
+  "title": "Painting walls by day. GPU heists by night.",
+  "link": "https://www.youtube.com/watch?v=UQ5so7QytBE",
+  "summary": "Try this workflow today: https://links.comfy.org/4zDpdE5",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-11",
+  "title": "High Quality Action Shots Made in ComfyUI",
+  "link": "https://www.youtube.com/shorts/ZlD7VLB8KzY",
+  "summary": "",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-10",
+  "title": "How to Use Custom Nodes on Comfy Cloud | ComfyUI Extension Manager",
+  "link": "https://www.youtube.com/watch?v=KUA9qgBMpG8",
+  "summary": "Most generative media platforms give you a fixed set of their tools. Comfy runs yours: the private node packs your team built, the models and LoRAs your pipeli…",
+  "at": "2026-12-11T08:02:31.181534+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Seasonal VN Game Jam - Winter 2026",
+  "link": "https://itch.io/jam/seasonal-vn-game-jam-winter-2026",
+  "summary": "Hosted by artistotel Starts in 2026-12-20T23:01:00Z · Lasts 90 days 34 joined Next Page 1 of 6",
+  "at": "2026-12-11T08:02:31.181534+00:00"
  }
 ]
