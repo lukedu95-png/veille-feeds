@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-12 17:04 UTC
+Run : 2026-12-12 18:53 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-12 17:04 UTC
 | OpenAI - news | OK | 1459 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 16 | 2 |
+| Hacker News - front page | OK | 12 | 0 |
+| Forum Godot (top jour) | OK | 18 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -41,7 +41,7 @@ Run : 2026-12-12 17:04 UTC
 | Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 0 |
+| The Verge - IA | OK | 10 | 1 |
 | Numerama | OK | 15 | 1 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-12 17:04 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 0 |
+| itch.io - jams à venir | ERREUR : 429 Client Error: Too Many Requests for url: https://itch.io/jams/upcoming | 0 | 0 |

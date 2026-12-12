@@ -1,265 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-11",
-  "title": "Cyber Resilience Act (CRA)",
-  "link": "https://forum.godotengine.org/t/cyber-resilience-act-cra/148434",
-  "summary": "I wanted to make my first game available for free on the company website. No registration is required, no installation (just click the file to start), the game…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-11",
-  "title": "Godot won't render to the bottom third of my screen",
-  "link": "https://forum.godotengine.org/t/godot-wont-render-to-the-bottom-third-of-my-screen/148430",
-  "summary": "Godot Version Godot 4.8 on Ubuntu 26.04 using Nvidia proprietary drivers (nvidia-driver-595). Question This isn’t specific to 4.8 because I’ve had this problem…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-11",
-  "title": "Main menu charge twice",
-  "link": "https://forum.godotengine.org/t/main-menu-charge-twice/148429",
-  "summary": "Godot Version 4.8 Question Hello, i'm making a runner game, when the player loses a pop up shows saying game over an clicking any button charge the main menu.…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-11",
-  "title": "InfraCity Generator Demo",
-  "link": "https://www.blendernation.com/2026/12/11/infracity-generator-demo/",
-  "summary": "InfraCity Generator is a procedural city generator for Blender, built entirely with Geometry Nodes. Source",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-11",
-  "title": "Tutorial: Animation In Blender For Complete Beginners",
-  "link": "https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/",
-  "summary": "Learn about keyframes, timeline, Graph Editor, and more with Ryan King Art.",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-11",
-  "title": "Ultimate Stylized Shader & LookDev Toolkit For Blender",
-  "link": "https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/",
-  "summary": "Create unique anime, toon, comic, manga, and painterly styles with MANI NPR.",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-11",
-  "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
-  "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
-  "summary": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including t…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Méthodes prouvées",
-  "kind": "fait",
-  "src": "The Learning Scientists",
-  "date": "2026-12-11",
-  "title": "Digest #187 Self-Regulated Learning",
-  "link": "https://www.learningscientists.org/blog/12-11",
-  "summary": "I recently had two separate conversations with medical educators about self-regulated learning - one with a researcher looking at self-regulation in residents…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - instruments",
-  "date": "2026-12-11",
-  "title": "Amilo releases Collide - Gliding chord instrument",
-  "link": "https://www.kvraudio.com/news/amilo-releases-collide---gliding-chord-instrument-70517?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70517",
-  "summary": "Amilo has released Collide , a chord instrument in VST3, AU and standalone formats for Windows and macOS. Pick a key and press one of seven pads to get a chord…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-11",
-  "title": "The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults",
-  "link": "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/",
-  "summary": "The Crow Hill Company has released Bell Drifts, a free Christmas-inspired addition to Vaults. The Vaults series has been around for a while now, and we have a…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-11",
-  "title": "2026-50 Round-Up: Euclidean arp, handheld game instrument, lofi FX & much more",
-  "link": "https://rekkerd.org/2026-50-round-up-euclidean-arp-handheld-game-instrument-lofi-fx-much-more/",
-  "summary": "This week’s round-up includes a fresh selection of free and paid instruments, DAWs, studio effects, and more. Hosebass Sound Labs has recently released HSL Euc…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-11",
-  "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-  "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-  "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executive…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "The Witcher 4 : 15 ans plus tard, l’elfe Iorveth est de retour après avoir été absent dans le 3",
-  "link": "https://www.numerama.com/pop-culture/2399417-the-witcher-4-15-ans-plus-tard-lelfe-iorveth-est-de-retour-apres-avoir-ete-absent-dans-le-3.html",
-  "summary": "Grande surprise du nouveau trailer de The Witcher 4 dévoilé aux Game Awards : Iorveth est de retour. Un personnage culte pour les fans de The Witcher 2, mais t…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "Game Awards 2026 : quels sont les grands absents de la cérémonie ?",
-  "link": "https://www.numerama.com/pop-culture/2399221-game-awards-2026-quels-sont-les-grands-absents-de-la-ceremonie.html",
-  "summary": "La cérémonie des Game Awards s'est tenue dans la nuit du jeudi 10 au vendredi 11 décembre 2026 chez nous, et a été riche en annonces et en récompenses. Mais, à…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "Secret Level saison 2 : date, jeux, épisodes… tout ce qu’on sait",
-  "link": "https://www.numerama.com/pop-culture/2399077-secret-level-saison-2-date-jeux-episodes-tout-ce-quon-sait.html",
-  "summary": "Deux ans après une première saison remarquée, Secret Level revient sur Prime Video à l'été 2027. Au programme : dix nouveaux épisodes, dix nouveaux jeux, de Ha…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-11",
-  "title": "L’IA générative en entreprise : une utilisation pour des tâches superficielles",
-  "link": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/",
-  "summary": "L’OCDE, en partenariat avec Google et Ipsos, a mené une vaste étude mondiale qui montre que, malgré son usage grand public massif, l’IA générative n’est pas si…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-11",
-  "title": "OpenAI s’installe à Shanghai pour préparer ses appareils IA",
-  "link": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/",
-  "summary": "Même si ChatGPT y est toujours indisponible, OpenAI a ouvert une première filiale en Chine. Installée à Shanghai, elle aidera l’entreprise à organiser l’approv…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-11",
-  "title": "Deux systèmes du Cyber Command américain ont été infiltrés par des pirates étrangers",
-  "link": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/",
-  "summary": "Deux réseaux du Cyber Command des États-Unis ont été piratés récemment par « un adversaire étranger », sans qu’on sache les conséquences réelles. Dans la nouve…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Anthropic (YouTube : Anthropic)",
-  "date": "2026-12-11",
-  "title": "What could AI help us discover?",
-  "link": "https://www.youtube.com/watch?v=eog15BLdmh4",
-  "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Anthropic (YouTube : Anthropic)",
-  "date": "2026-12-11",
-  "title": "Welcome to Anthropic",
-  "link": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
-  "summary": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Anthropic (YouTube : Anthropic)",
-  "date": "2026-12-11",
-  "title": "Inside Anthropic: Our new podcast",
-  "link": "https://www.youtube.com/shorts/qLA1x2ytak8",
-  "summary": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On I…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-11",
-  "title": "Breaking world records with ChatGPT",
-  "link": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
-  "summary": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt did…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "Creator Insider (YouTube : Creator Insider)",
-  "date": "2026-12-11",
-  "title": "YouTube’s top trends of 2026 are not what you’d expect",
-  "link": "https://www.youtube.com/shorts/-0IF5Aun-SA",
-  "summary": "YouTube’s 2026 End-of-Year lists are full of surprises—from newcomer LouisAyy topping U.S. subscriber growth ahead of longtime leaders like MrBeast, to online…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub (YouTube : GitHub)",
-  "date": "2026-12-11",
-  "title": "Replay: Open Source Friday: Securing JavaScript Projects with CVE Lite CLI",
-  "link": "https://www.youtube.com/watch?v=-YDzuOhI9BA",
-  "summary": "CVE Lite CLI is a fast, local dependency vulnerability scanner for JavaScript and TypeScript projects. It supports npm, pnpm, Yarn, and Bun, classifies vulnera…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub (YouTube : GitHub)",
-  "date": "2026-12-11",
-  "title": "Open Source Friday: Humans are the moat with Ahmad Awais (Command Code)",
-  "link": "https://www.youtube.com/watch?v=ojtZmg5ewRI",
-  "summary": "This week's Open Source Friday brings you a special conversation recorded live at GitHub Universe 2026. Andrea Griffiths sits down with Ahmad Awais, founder an…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-11",
-  "title": "Claude Code Review, explained",
-  "link": "https://www.youtube.com/shorts/FGnR--LaNJM",
-  "summary": "Agents now write more code than any of us can read line by line. We asked Morgan and Qing, who lead Anthropic's Code Review team, how they taught an agent what…",
-  "at": "2026-12-11T16:19:54.674353+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "Rekkerd.org",
@@ -848,5 +588,25 @@
   "link": "https://www.numerama.com/pop-culture/2396025-test-de-dawn-of-war-iv-lempereur-protege-linterface-un-peu-moins.html",
   "summary": "Presque dix ans après le troisième épisode, Dawn of War IV sort sur PC, confié cette fois au studio allemand King Art Games. Les combats sont superbes et le sy…",
   "at": "2026-12-12T17:04:55.533334+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-12",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new techni…",
+  "at": "2026-12-12T18:53:03.344407+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-12",
+  "title": "Et si GTA 6 était finalement un excellent jeu d’horreur ?",
+  "link": "https://www.numerama.com/pop-culture/2399545-et-si-gta-6-etait-finalement-un-excellent-jeu-dhorreur.html",
+  "summary": "Avec ses mystères paranormaux, ses disparitions inquiétantes, ses messages cryptiques et ses phénomènes inexpliqués, GTA 6 semble avoir bien plus à offrir que…",
+  "at": "2026-12-12T18:53:03.344407+00:00"
  }
 ]
