@@ -1,75 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-11",
-  "title": "Unpatched critical vulnerabilities in orjson",
-  "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-  "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get t…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-11",
-  "title": "FREE: Vaults Bell Drifts instrument by The Crow Hill Company",
-  "link": "https://rekkerd.org/free-vaults-bell-drifts-instrument-by-the-crow-hill-company/",
-  "summary": "The Crow Hill Company has introduced its latest Vaults series instrument. Right in time for the holiday season, Bell Drifts delivers a flurry of magical bells.…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-11",
-  "title": "After outcry, Chamberlain decides it doesn’t own your data",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-  "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "Fallout saison 3 : le robot géant Liberty Prime débarque enfin dans un premier trailer sur Prime Video",
-  "link": "https://www.numerama.com/pop-culture/2399043-fallout-saison-3-le-robot-geant-liberty-prime-debarque-enfin-dans-un-premier-trailer-sur-prime-video.html",
-  "summary": "Amazon a profité de la cérémonie des Game Awards pour montrer les premières images de la saison 3 de Fallout. Attendue pour l’été 2027 sur Prime Video, cette n…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "It Takes Another Two : la suite du meilleur jeu coopératif de ces dernières années annoncée aux Game Awards",
-  "link": "https://www.numerama.com/pop-culture/2398989-it-takes-another-two-la-suite-du-meilleur-jeu-cooperatif-de-ces-dernieres-annees-annoncee-aux-game-awards.html",
-  "summary": "C'est officiel : Hazelight Studios prépare la suite de It Takes Two. Baptisé It Takes Another Two, ce nouvel épisode a été dévoilé pendant les Game Awards 2026…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "Anthropic freine sa future IA : son Model 7 devient trop puissant pour ses propres tests",
-  "link": "https://www.numerama.com/tech/2398911-anthropic-freine-sa-future-ia-son-model-7-devient-trop-puissant-pour-ses-propres-tests.html",
-  "summary": "Anthropic a confirmé avoir repoussé à janvier 2027 l'entraînement de son prochain grand modèle d'IA, au moins six semaines plus tard que prévu. L'entreprise re…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-11",
-  "title": "Mattel : il n’y aura pas de Barbie IA sous le sapin",
-  "link": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/",
-  "summary": "Il n’y aura aucun jouet Mattel propulsé à l’IA sous les sapins à Noël. Le géant du secteur a indiqué qu’aucun produit de ce type n’était en développement, malg…",
-  "at": "2026-12-11T09:47:15.996349+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "fait",
   "src": "Blender - developers blog",
@@ -838,5 +768,15 @@
   "link": "https://itch.io/jam/atx-gamejam",
   "summary": "Hosted by ATX Game Makers , Virginia Leo , DelaneyB Starts in 2026-12-19T01:00:00Z · Lasts 2 days 29 joined Next Page 1 of 6",
   "at": "2026-12-12T08:11:36.313964+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-12",
+  "title": "Disney+ va diffuser un documentaire sur le back-to-back du PSG : voici la date de sortie",
+  "link": "https://www.numerama.com/pop-culture/2399917-disney-va-diffuser-un-documentaire-sur-le-back-to-back-du-psg-voici-la-date-de-sortie.html",
+  "summary": "« PSG : Changing the Game », la série documentaire sur les deux Ligues des champions consécutives du Paris Saint-Germain, sortira le 29 janvier 2027 sur Disney…",
+  "at": "2026-12-12T11:57:44.942499+00:00"
  }
 ]
