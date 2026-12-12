@@ -818,5 +818,35 @@
   "link": "https://itch.io/jam/music-for-your-game-jam-1",
   "summary": "Hosted by musicmentordan Submission closes in 2026-12-17T04:59:00Z 29 joined Ranked Next",
   "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Scoped focus navigation",
+  "link": "https://forum.godotengine.org/t/scoped-focus-navigation/148466",
+  "summary": "Godot Version 4.8.stable Issue I have a scene containing nested Control nodes. The root node is also a Control, which allows its children to be positioned usin…",
+  "at": "2026-12-12T17:04:55.533334+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Why blocks float on Jolt when you delete the thing under them, and the small script that fixes the removal case",
+  "link": "https://forum.godotengine.org/t/why-blocks-float-on-jolt-when-you-delete-the-thing-under-them-and-the-small-script-that-fixes-the-removal-case/148467",
+  "summary": "Weird physics gotcha from building Siege Blocks: on Godot 4.7.2 with Jolt, if you delete a block that a sleeping stack is resting on, the stack can just stay a…",
+  "at": "2026-12-12T17:04:55.533334+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-12",
+  "title": "Test de Warhammer 40,000 Dawn of War IV : l’Empereur protège, mais c’est quand même à vous de faire la micro-gestion",
+  "link": "https://www.numerama.com/pop-culture/2396025-test-de-dawn-of-war-iv-lempereur-protege-linterface-un-peu-moins.html",
+  "summary": "Presque dix ans après le troisième épisode, Dawn of War IV sort sur PC, confié cette fois au studio allemand King Art Games. Les combats sont superbes et le sy…",
+  "at": "2026-12-12T17:04:55.533334+00:00"
  }
 ]
