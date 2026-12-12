@@ -1,86 +1,6 @@
 [
  {
   "cat": "Risques outils",
-  "kind": "fait",
-  "src": "Blender - developers blog",
-  "date": "2026-12-11",
-  "title": "Material Lighting Nodes: Taking Control of Light in EEVEE",
-  "link": "https://code.blender.org/2026/12/material-lighting-nodes-eevee/",
-  "summary": "EEVEE introduces a new feature for total artistic control over shading in NPR workflows.",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-11",
-  "title": "Blender Jobs for December 11, 2026",
-  "link": "https://www.blendernation.com/2026/12/11/blender-jobs-for-december-11-2026/",
-  "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: [LONG-TERM] Technical Blender Artist for Mobile Game Advertis…",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-11",
-  "title": "3D Fantasy Sky City With Airships Docked Above the Clouds",
-  "link": "https://80.lv/articles/3d-fantasy-sky-city-with-airships-docked-above-the-clouds/",
-  "summary": "Weltris brought Mediterranean architecture and industrial details together in Aetheria, a project made with Blender and Photoshop.",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-11",
-  "title": "Ubisoft's Skull and Bones Deluxe Edition Is Free on Epic Games Store",
-  "link": "https://80.lv/articles/ubisoft-s-skull-and-bones-deluxe-edition-is-free-on-epic-games-store/",
-  "summary": "The game is available for free for a limited time in December.",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-11",
-  "title": "Unreal Engine 5.9 Is Here With AI Tools, Browser Builds & New License",
-  "link": "https://80.lv/articles/unreal-engine-5-9-is-here-with-ai-tools-browser-builds-new-license/",
-  "summary": "Discover everything new in the last major release before Unreal Engine 6.",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-11",
-  "title": "Triple Spiral Audio releases The Spirit of Winter for Soundbox",
-  "link": "https://rekkerd.org/triple-spiral-audio-releases-the-spirit-of-winter-for-soundbox/",
-  "summary": "Triple Spiral Audio has announced the release of a new sound library for Audiomodern’s free Soundbox customizable, MPE-compatible virtual instrument and sample…",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "L’Allemagne réforme sa loi sur la conduite autonome, mais l’Europe reste le vrai obstacle",
-  "link": "https://www.numerama.com/vroom/2398979-lallemagne-reforme-sa-loi-sur-la-conduite-autonome-mais-leurope-reste-le-vrai-obstacle.html",
-  "summary": "Le ministère allemand des Transports veut autoriser l'exploitation commerciale de véhicules autonomes avec un agent de sécurité à bord ou à proximité, grâce à…",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "Muse s’installe en tête des App Store de l’UE : Meta tient-il son grand succès dans l’IA ?",
-  "link": "https://www.numerama.com/tech/2399029-muse-sinstalle-en-tete-des-app-store-de-lue-meta-tient-il-son-grand-succes-dans-lia.html",
-  "summary": "Trois jours après son arrivée dans l'Union européenne, Muse est devenu numéro un des applications gratuites sur iPhone dans les 27 pays membres. Après des anné…",
-  "at": "2026-12-11T11:46:09.709396+00:00"
- },
- {
-  "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-11",
@@ -778,5 +698,125 @@
   "link": "https://www.numerama.com/pop-culture/2399917-disney-va-diffuser-un-documentaire-sur-le-back-to-back-du-psg-voici-la-date-de-sortie.html",
   "summary": "« PSG : Changing the Game », la série documentaire sur les deux Ligues des champions consécutives du Paris Saint-Germain, sortira le 29 janvier 2027 sur Disney…",
   "at": "2026-12-12T11:57:44.942499+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Unsaved project,gone",
+  "link": "https://forum.godotengine.org/t/unsaved-project-gone/148459",
+  "summary": "I worked hours in my game and I kept go dot in running app and I went to Google for some doubt and I went I came back to god my fart is missing my all progress…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Godot and C++ scripting",
+  "link": "https://forum.godotengine.org/t/godot-and-c-scripting/148458",
+  "summary": "Godot Version Godot 4.8 Question Good day, i come from Unreal, and it is really confortable to use C++ for my gameplay, i-'m looking for writing c++ in Godot t…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Is there a way to detect if the user has a mouse connected?",
+  "link": "https://forum.godotengine.org/t/is-there-a-way-to-detect-if-the-user-has-a-mouse-connected/148460",
+  "summary": "Godot Version 4.8 Question For controllers you can use Input.get_connected_joypads to detect if there are connected controllers. But is there a similar way to…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-12",
+  "title": "Best of Blender Artists: 2026-50",
+  "link": "https://www.blendernation.com/2026/12/12/best-of-blender-artists-2026-50/",
+  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-12",
+  "title": "For sale: Custom space program, ready to launch",
+  "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+  "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-12",
+  "title": "AI fan films have none of their low-budget predecessors’ human charm",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+  "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-12",
+  "title": "Game Awards 2026, Avengers : Endgame Extended gratuit, le recap Pop Culture de la semaine",
+  "link": "https://www.numerama.com/pop-culture/2399683-game-awards-2026-avengers-endgame-extended-gratuit-le-recap-pop-culture-de-la-semaine.html",
+  "summary": "Cette semaine, la planète pop culture a tourné à plein régime entre les Game Awards 2026, un duel de légendes sur Metacritic et la fièvre Marvel qui monte à qu…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-12",
+  "title": "Flock : en attendant l’iapocalypse",
+  "link": "https://next.ink/273832/flock-en-attendant-liapocalypse/",
+  "summary": "Ah on l’attend avec fébrilité de partout cette iapocalypse, depuis le temps qu’on en parle, même James Cameron commence à trépigner de la patte. En tout cas, o…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "Creator Insider (YouTube : Creator Insider)",
+  "date": "2026-12-12",
+  "title": "New! Likeness Detection on mobile, multi-language audio expansion, updating back catalog",
+  "link": "https://www.youtube.com/watch?v=TLqvQ-dc6I8",
+  "summary": "This week on YouTube: Creator Insider is now YouTube Insider, bringing news, event coverage, and deep-dive podcasts into one place. Plus, likeness detection ex…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-12",
+  "title": "Work with Word, Excel, and PowerPoint files in the GitHub Copilot app",
+  "link": "https://www.youtube.com/watch?v=_sif5l3ucNo",
+  "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, bu…",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Mini Jam 226: Christmas",
+  "link": "https://itch.io/jam/mini-jam-226-christmas",
+  "summary": "Hosted by ZahranW Starts in 2026-12-18T04:00:00Z · Lasts 3 days 30 joined Ranked",
+  "at": "2026-12-12T15:33:06.305740+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Music For Your Game Jam #1 (No AI!)",
+  "link": "https://itch.io/jam/music-for-your-game-jam-1",
+  "summary": "Hosted by musicmentordan Submission closes in 2026-12-17T04:59:00Z 29 joined Ranked Next",
+  "at": "2026-12-12T15:33:06.305740+00:00"
  }
 ]
