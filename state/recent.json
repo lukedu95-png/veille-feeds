@@ -1,195 +1,5 @@
 [
  {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-11",
-  "title": "Ooze Factory releases Notes from the Dew Gland, Plasmatic Jazz Jelly & Ecstatic Voltage Cysts",
-  "link": "https://rekkerd.org/ooze-factory-releases-notes-from-the-dew-gland-plasmatic-jazz-jelly-ecstatic-voltage-cysts/",
-  "summary": "Ooze Factory has released three new royalty-free sample packs by Angel Marcloid aka Fire-Toolz, a Warp Records recording artist, music producer, multi-instrume…",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-11",
-  "title": "« J’ai cru à une attaque » : un développeur déniche par hasard des consignes cachées que GitLab adressait aux agents IA du monde entier",
-  "link": "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
-  "summary": "Depuis juillet 2026, chaque page de ticket GitLab contient un texte invisible destiné aux agents d'intelligence artificielle. Un développeur l'a découvert par…",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-11",
-  "title": "« Palestine libre » : le studio de Big Walk appelle au boycott de Xbox aux Game Awards",
-  "link": "https://next.ink/273820/palestine-libre-le-studio-de-big-walk-appelle-au-boycott-de-xbox-aux-game-awards/",
-  "summary": "Les Game Awards, la grande cérémonie annuelle de l’industrie du jeu vidéo, a pris un tour politique au moment de récompenser le jeu Big Walk. Le cofondateur du…",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google for Developers (YouTube : Google for Developers)",
-  "date": "2026-12-11",
-  "title": "Introducing Nano Banana 3: What’s new in image generation",
-  "link": "https://www.youtube.com/watch?v=U-h2B8L5haQ",
-  "summary": "Nano Banana 3 gives people far more control over how AI images are edited. Logan Kilpatrick talks with Nicole Brichtova and Oliver Wang from Google DeepMind ab…",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "YouTube Creators (YouTube : @youtubecreators)",
-  "date": "2026-12-11",
-  "title": "GIFs in Comments, Ask Studio & Insights Updates, and more! #shortsroundup",
-  "link": "https://www.youtube.com/shorts/KH0TNOI772s",
-  "summary": "Here’s this month’s YouTube Shorts Roundup! Check out our longer RoundUp linked in this Short for more news and updates.",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "YouTube",
-  "kind": "fait",
-  "src": "YouTube Creators (YouTube : @youtubecreators)",
-  "date": "2026-12-11",
-  "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more | Creator Roundup",
-  "link": "https://www.youtube.com/watch?v=x8SiNtOEunc",
-  "summary": "Catch up on all the top Creator news from the past month, including trending topics and product updates. Tune in for new episodes each month and use the timest…",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Official 2027 Unity Game Jam",
-  "link": "https://itch.io/jam/official-2027-unity-game-jam",
-  "summary": "Hosted by Unity Starts in 2027-10-21T17:30:30Z · Lasts 8 days 36 joined Ranked",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Nexa Mini Jams",
-  "link": "https://itch.io/jam/nexa-mini-jams",
-  "summary": "Hosted by Nexa Play Starts in 2026-12-15T03:00:00Z · Lasts 3 days 35 joined 4 submissions Ranked",
-  "at": "2026-12-11T18:27:01.794416+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI - news",
-  "date": "2026-12-11",
-  "title": "Introducing GPT‑6.3 Astra",
-  "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-  "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GameDiscoverCo",
-  "date": "2026-12-11",
-  "title": "Surveying which Steam games players gift, and why!",
-  "link": "https://newsletter.gamediscover.co/p/surveying-which-steam-games-players",
-  "summary": "Nobody did this before, right? Also: lots of news & this week in Steam debuts",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-11",
-  "title": "Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2",
-  "link": "https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/",
-  "summary": "With December here, it’s time to look back at the best free plugins of 2026. I’ve gathered my picks below, and it’s time for you to decide which ones were your…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-11",
-  "title": "LUME is a FREE visualizer for whatever your computer is playing",
-  "link": "https://bedroomproducersblog.com/2026/12/11/imaginando-lume/",
-  "summary": "Looking at LUME, I can’t help but remember my teenage years, back when Windows Media Player was still a thing. Imaginando’s new free visualizer brings that ide…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-11",
-  "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-  "link": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-  "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-11",
-  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-  "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-11",
-  "title": "This video was made by GPT-6.3 Astra",
-  "link": "https://www.youtube.com/watch?v=i-dwTuumiPA",
-  "summary": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding,…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-11",
-  "title": "GPT-6.3 Astra can perceive motion and sound directly.",
-  "link": "https://www.youtube.com/watch?v=0WppbTW8nb4",
-  "summary": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on detail…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-11",
-  "title": "Introducing GPT-6.3 Astra",
-  "link": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-  "summary": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and pr…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub (YouTube : GitHub)",
-  "date": "2026-12-11",
-  "title": "GitHub November changelog: agentic workflows, Copilot dreaming, and 8 new connectors",
-  "link": "https://www.youtube.com/watch?v=n_lIZzlizuo",
-  "summary": "Welcome to the November GitHub changelog, where we unpack how teams are moving from manual toil to configurable automation. GitHub agentic workflows are now ge…",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "The Yaoi Game Jam",
-  "link": "https://itch.io/jam/yaoi-jam",
-  "summary": "Hosted by ArtifexArts , Troubadeer Starts in 2026-12-13T17:00:00Z · Lasts 6 days 32 joined Ranked",
-  "at": "2026-12-11T20:04:09.736158+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "fait",
   "src": "Godot - blog",
@@ -608,5 +418,115 @@
   "link": "https://www.numerama.com/pop-culture/2399545-et-si-gta-6-etait-finalement-un-excellent-jeu-dhorreur.html",
   "summary": "Avec ses mystères paranormaux, ses disparitions inquiétantes, ses messages cryptiques et ses phénomènes inexpliqués, GTA 6 semble avoir bien plus à offrir que…",
   "at": "2026-12-12T18:53:03.344407+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Trouble with mouse signals",
+  "link": "https://forum.godotengine.org/t/trouble-with-mouse-signals/148482",
+  "summary": "Godot Version 4.7 Question I’m trying to make it so that when the mouse is inside a collision object it spins. Process works and the signals is connecting, how…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Is it possible to procedurally generate a difficulty chart platformer (spiral or not) game entirely with code",
+  "link": "https://forum.godotengine.org/t/is-it-possible-to-procedurally-generate-a-difficulty-chart-platformer-spiral-or-not-game-entirely-with-code/148476",
+  "summary": "Godot Version 4.8 Question I am making a difficulty chart platformer (3D third-person) as a passion project, using Kenney (kenney.nl)'s Platformer Kit. Is it p…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-12",
+  "title": "Card ability not working",
+  "link": "https://forum.godotengine.org/t/card-ability-not-working/148479",
+  "summary": "Godot Version 4.7 Question So how it works is if the player picks it up(player enters card body) and you then press discard it will let you dash but it wont le…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-12",
+  "title": "LITHI: Procedural rocks, formations and cliffs for Blender",
+  "link": "https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender/",
+  "summary": "LITHI is a procedural geology add-on for Blender 5.0 and up that generates rocks, formations and cliffs, with tools to turn them into finished game assets. Sou…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-12",
+  "title": "Decision models in GitHub Copilot",
+  "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+  "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-12",
+  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+  "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+  "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto pl…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-12",
+  "title": "datasette-auth-atproto 0.1",
+  "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+  "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette i…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-12",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, r…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-12",
+  "title": "How to get the most out of Claude Duet",
+  "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+  "summary": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message. Now available on IOS, Android, Mac, and we…",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Crafted, Not Generated",
+  "link": "https://itch.io/jam/crafted-not-generated",
+  "summary": "Hosted by nksagwete Starts in 2026-12-13T07:00:00Z · Lasts 6 days 32 joined Ranked",
+  "at": "2026-12-13T06:23:17.413885+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "RPG Maker Themed Game Jam #18: Adventurer's Guild",
+  "link": "https://itch.io/jam/rpg-maker-themed-game-jam-18",
+  "summary": "Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 30 joined Ranked",
+  "at": "2026-12-13T06:23:17.413885+00:00"
  }
 ]
