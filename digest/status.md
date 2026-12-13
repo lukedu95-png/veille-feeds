@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-13 16:19 UTC
+Run : 2026-12-13 18:23 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,15 +12,15 @@ Run : 2026-12-13 16:19 UTC
 | OpenAI - news | OK | 1459 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 15 | 1 |
+| Hacker News - front page | OK | 8 | 0 |
+| Forum Godot (top jour) | OK | 12 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
-| KVR - instruments | OK | 30 | 0 |
+| KVR - instruments | OK | 30 | 1 |
 | KVR - effets | OK | 30 | 0 |
 | Hugging Face - blog | OK | 937 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
@@ -32,7 +32,7 @@ Run : 2026-12-13 16:19 UTC
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
-| itch.io - blog | ERREUR : 522 Server Error: for url: https://itch.io/blog.rss | 0 | 0 |
+| itch.io - blog | OK | 530 | 0 |
 | OBS - releases | OK | 10 | 0 |
 | Audacity - releases | OK | 10 | 0 |
 | WhisperX - releases | OK | 10 | 0 |
@@ -42,7 +42,7 @@ Run : 2026-12-13 16:19 UTC
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 3 |
+| Numerama | OK | 15 | 1 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-13 16:19 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | ERREUR : 522 Server Error: for url: https://itch.io/jams/upcoming | 0 | 0 |
+| itch.io - jams à venir | ERREUR : 429 Client Error: Too Many Requests for url: https://itch.io/jams/upcoming | 0 | 0 |
