@@ -378,5 +378,45 @@
   "link": "https://www.numerama.com/tech/2399639-muse-en-france-kit-5g-pour-freebox-et-mozart-des-maths-le-recap-tech-de-la-semaine.html",
   "summary": "Cette semaine, les agents IA ont pris toute la place. Meta a lancé Muse en France, OpenAI a donné une adresse e-mail à ses dots avec Dotmail, Google a dégainé…",
   "at": "2026-12-13T14:22:50.694872+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-13",
+  "title": "DREAD — Survival Horror Retro | Godot 4 UI Kit by obssidian-art",
+  "link": "https://forum.godotengine.org/t/dread-survival-horror-retro-godot-4-ui-kit-by-obssidian-art/148497",
+  "summary": "itch.io DREAD — Survival Horror Retro | Godot 4 UI Kit by obssidian-art 14 interactive screens, 70 pixel-art items and a 4:3 inventory with optional CRT effect…",
+  "at": "2026-12-13T16:19:04.915180+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-13",
+  "title": "Harry Potter : poche, ebook, audio ou illustré, comment choisir l’édition idéale pour vous",
+  "link": "https://www.numerama.com/pop-culture/2397249-harry-potter-poche-ebook-audio-ou-illustre-comment-choisir-ledition-ideale-pour-vous.html",
+  "summary": "Le mois de décembre est souvent le moment où l'on a envie de se replonger dans des romans cosy qui sentent bon les fêtes de fin d'année, que ce soit par habitu…",
+  "at": "2026-12-13T16:19:04.915180+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-13",
+  "title": "Il y a 20 ans, Nintendo surprenait l’industrie du jeu vidéo avec la Wii",
+  "link": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html",
+  "summary": "Dans la longue histoire du jeu vidéo, peu de tours de force ont été opérés avec autant de maestria que l'arrivée de la Wii au sein de sa propre époque. Lancée…",
+  "at": "2026-12-13T16:19:04.915180+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-13",
+  "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
+  "link": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
+  "summary": "Plus de 800 faux dépôts GitHub se font passer pour des outils d'agents IA, pour que ces assistants, qui cherchent à la place des développeurs, leur recommanden…",
+  "at": "2026-12-13T16:19:04.915180+00:00"
  }
 ]
