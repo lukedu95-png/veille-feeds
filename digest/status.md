@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-13 09:45 UTC
+Run : 2026-12-13 14:22 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-13 09:45 UTC
 | OpenAI - news | OK | 1459 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 7 | 0 |
-| Forum Godot (top jour) | OK | 13 | 0 |
+| Hacker News - front page | OK | 8 | 0 |
+| Forum Godot (top jour) | OK | 14 | 3 |
 | BlenderNation | OK | 10 | 1 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -38,7 +38,7 @@ Run : 2026-12-13 09:45 UTC
 | WhisperX - releases | OK | 10 | 0 |
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
-| Bedroom Producers Blog | OK | 16 | 0 |
+| Bedroom Producers Blog | OK | 16 | 1 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
