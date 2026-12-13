@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-13 06:23 UTC (collecté sur les dernières 26 h)
-53 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-13 07:59 UTC (collecté sur les dernières 26 h)
+55 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Growth Jam #1 [$70 worth of prize]** — Hosted by MMM Entertainment Software Delivery , jackssoon , bobby popcorn , Kryc Starts in 2026-12-12T23:00:00Z · Lasts 8 days 35 joined <https://itch.io/jam/growth-jam-1-70-worth-of-prize>
@@ -9,6 +9,8 @@
 - [fait] itch.io - jams à venir · ? · **Music For Your Game Jam #1 (No AI!)** — Hosted by musicmentordan Submission closes in 2026-12-17T04:59:00Z 29 joined Ranked Next <https://itch.io/jam/music-for-your-game-jam-1>
 - [fait] itch.io - jams à venir · ? · **Crafted, Not Generated** — Hosted by nksagwete Starts in 2026-12-13T07:00:00Z · Lasts 6 days 32 joined Ranked <https://itch.io/jam/crafted-not-generated>
 - [fait] itch.io - jams à venir · ? · **RPG Maker Themed Game Jam #18: Adventurer's Guild** — Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 30 joined Ranked <https://itch.io/jam/rpg-maker-themed-game-jam-18>
+- [fait] itch.io - jams à venir · ? · **ShuffleComp 2026** — Hosted by manonamora , Autumn Chen , Lapin Lunaire Games Starts in 2026-12-22T08:00:00Z · Lasts 41 days 29 joined Ranked <https://itch.io/jam/shufflecomp-2026>
+- [fait] itch.io - jams à venir · ? · **✨Alchemy Jam #11❄️** — Hosted by ecaroh.games Starts in 2026-12-23T15:00:00Z · Lasts 31 days 29 joined Ranked Next <https://itch.io/jam/alchemy-jam-11>
 
 ## Musique
 - [fait] KVR - top stories · 2026-12-12 · **Kazrog releases KComp - classic British VCA bus compressor** — Kazrog has released KComp , a stereo bus compressor built in the style of the classic British VCA bus "glue" compressors, from the developers of KClip. During… <https://www.kvraudio.com/news/kazrog-releases-kcomp---classic-british-vca-bus-compressor-70532?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70532>
