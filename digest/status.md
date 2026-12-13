@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-13 07:59 UTC
+Run : 2026-12-13 09:45 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,8 +13,8 @@ Run : 2026-12-13 07:59 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 7 | 0 |
-| Forum Godot (top jour) | OK | 14 | 0 |
-| BlenderNation | OK | 10 | 0 |
+| Forum Godot (top jour) | OK | 13 | 0 |
+| BlenderNation | OK | 10 | 1 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
@@ -42,7 +42,7 @@ Run : 2026-12-13 07:59 UTC
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 0 |
+| Numerama | OK | 15 | 1 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-13 07:59 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 2 |
+| itch.io - jams à venir | OK | 51 | 0 |

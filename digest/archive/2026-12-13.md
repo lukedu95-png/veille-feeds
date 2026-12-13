@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-13 07:59 UTC (collecté sur les dernières 26 h)
-55 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-13 09:45 UTC (collecté sur les dernières 26 h)
+57 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Growth Jam #1 [$70 worth of prize]** — Hosted by MMM Entertainment Software Delivery , jackssoon , bobby popcorn , Kryc Starts in 2026-12-12T23:00:00Z · Lasts 8 days 35 joined <https://itch.io/jam/growth-jam-1-70-worth-of-prize>
@@ -35,11 +35,13 @@
 - [fait] Claude (YouTube : Claude) · 2026-12-11 · **Keep exploring. Keep discovering. Keep thinking.** — A food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking pothole… <https://www.youtube.com/watch?v=oYTDHC3gqug>
 
 ## Outils gratuits
+- [fait] BlenderNation · 2026-12-13 · **Blender 5.3.1 released with 67 bug fixes** — Blender 5.3.1 is out. This corrective release fixes 67 bugs in Blender 5.3, so it’s a recommended update for everyone on 5.3. The fixes include crashes on star… <https://www.blendernation.com/2026/12/13/blender-5-3-1-released-with-67-bug-fixes/>
 - [fait] BlenderNation · 2026-12-12 · **Best of Blender Artists: 2026-50** — Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen… <https://www.blendernation.com/2026/12/12/best-of-blender-artists-2026-50/>
 - [fait] BlenderNation · 2026-12-12 · **LITHI: Procedural rocks, formations and cliffs for Blender** — LITHI is a procedural geology add-on for Blender 5.0 and up that generates rocks, formations and cliffs, with tools to turn them into finished game assets. Sou… <https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender/>
 - [avis] Hacker News - front page · 2026-12-11 · **GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task** — Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Point… <https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-13 · **Pourquoi je vais recommencer GTA 6 depuis le début** — Oui, j'ai déjà passé plus de 70h à arpenter Leonida en compagnie de Lucia et Jason jusqu'au dénouement de leur folle histoire. Mais depuis que le générique de… <https://www.numerama.com/pop-culture/2399283-pourquoi-je-vais-recommencer-gta-6-depuis-le-debut.html>
 - [fait] Numerama · 2026-12-12 · **Disney+ va diffuser un documentaire sur le back-to-back du PSG : voici la date de sortie** — « PSG : Changing the Game », la série documentaire sur les deux Ligues des champions consécutives du Paris Saint-Germain, sortira le 29 janvier 2027 sur Disney… <https://www.numerama.com/pop-culture/2399917-disney-va-diffuser-un-documentaire-sur-le-back-to-back-du-psg-voici-la-date-de-sortie.html>
 - [fait] Ars Technica · 2026-12-12 · **For sale: Custom space program, ready to launch** — Countries no longer need a national space program. What does that mean for geopolitics? <https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/>
 - [fait] The Verge - IA · 2026-12-12 · **AI fan films have none of their low-budget predecessors’ human charm** — Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how… <https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman>
