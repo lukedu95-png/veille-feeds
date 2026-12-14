@@ -4,66 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-13",
-  "title": "Are there any pros of procedurally generating every asset at runtime?",
-  "link": "https://forum.godotengine.org/t/are-there-any-pros-of-procedurally-generating-every-asset-at-runtime/148494",
-  "summary": "Recently i saw a game on yt that weighted just 98KB and most of this was thanks to lack of assets, just pure code and procedurally generating textures and soun…",
-  "at": "2026-12-13T14:22:50.694872+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-13",
-  "title": "Signal emit connected to body_entered not working",
-  "link": "https://forum.godotengine.org/t/signal-emit-connected-to-body-entered-not-working/148491",
-  "summary": "Godot Version 4.8 Question Heya, i’m trying to make a yellow flash appear on screen whenever you collect collectibles in my Doom clone (which i’m making for le…",
-  "at": "2026-12-13T14:22:50.694872+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-13",
-  "title": "Rotation_degrees isn't consistent",
-  "link": "https://forum.godotengine.org/t/rotation-degrees-isnt-consistent/148490",
-  "summary": "Godot Version 4.7.2 Question I’ve been trying to make an AI for my car racing game by making it stop at every turn it sees (it detects this by checking if an a…",
-  "at": "2026-12-13T14:22:50.694872+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-13",
-  "title": "Blender.org User Story: a customised Blender workflow for game assets at Arrowhead",
-  "link": "https://www.blendernation.com/2026/12/13/blender-org-user-story-a-customised-blender-workflow-for-game-assets-at-arrowhead/",
-  "summary": "In a new Blender.org User Story, Christian Forsgren, concept artist at Arrowhead Game Studios, describes his personal approach to customising Blender for creat…",
-  "at": "2026-12-13T14:22:50.694872+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-13",
-  "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
-  "link": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
-  "summary": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine a…",
-  "at": "2026-12-13T14:22:50.694872+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-13",
-  "title": "Muse en France, Kit 5G pour Freebox et Mozart des maths – le récap tech de la semaine",
-  "link": "https://www.numerama.com/tech/2399639-muse-en-france-kit-5g-pour-freebox-et-mozart-des-maths-le-recap-tech-de-la-semaine.html",
-  "summary": "Cette semaine, les agents IA ont pris toute la place. Meta a lancé Muse en France, OpenAI a donné une adresse e-mail à ses dots avec Dotmail, Google a dégainé…",
-  "at": "2026-12-13T14:22:50.694872+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-13",
   "title": "DREAD — Survival Horror Retro | Godot 4 UI Kit by obssidian-art",
   "link": "https://forum.godotengine.org/t/dread-survival-horror-retro-godot-4-ui-kit-by-obssidian-art/148497",
   "summary": "itch.io DREAD — Survival Horror Retro | Godot 4 UI Kit by obssidian-art 14 interactive screens, 70 pixel-art items and a 4:3 inventory with optional CRT effect…",
@@ -588,5 +528,205 @@
   "link": "https://itch.io/jam/1-bit-jam-17",
   "summary": "Hosted by MYline media 👤 Starts in 2027-01-18T17:00:00Z · Lasts 7 days 31 joined Ranked",
   "at": "2026-12-14T15:33:37.909819+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI - news",
+  "date": "2026-12-14",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "link": "https://openai.com/index/norad-tracks-santa-2026",
+  "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-14",
+  "title": "Handle is not initialized",
+  "link": "https://forum.godotengine.org/t/handle-is-not-initialized/148563",
+  "summary": "Godot Version v4.8.stable.mono.official [6b1d9928d] Question Full error message: ERROR: System.InvalidOperationException: Handle is not initialized. at Godot.B…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-14",
+  "title": "Behind the Scenes: The World Behind the GPU",
+  "link": "https://www.blendernation.com/2026/12/14/behind-the-scenes-the-world-behind-the-gpu/",
+  "summary": "Sysina built a miniature forest village around their own graphics card, with six small guardians watching over it. Here is how The World Behind the GPU came to…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-14",
+  "title": "Blender Studio Opens Up Its Experimental Grease Pencil Workflows",
+  "link": "https://80.lv/articles/blender-studio-opens-up-its-experimental-grease-pencil-workflows/",
+  "summary": "StickyGP lets you draw lines that stick to 3D meshes, while Clay Pencil brings 2D-style animation into 3D.",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-14",
+  "title": "New games showcase Discovery Games Week to take place in February 2027",
+  "link": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+  "summary": "A new event has been announced to fill the gap left by the cancellation of February 2027's Steam Next Fest . Discovery Days Games Week is a team-up between Loo…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA - developer blog",
+  "date": "2026-12-14",
+  "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+  "link": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+  "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA - developer blog",
+  "date": "2026-12-14",
+  "title": "Discover Reusable MIP Algorithms with Coding Agents and NVIDIA cuOpt",
+  "link": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+  "summary": "Finding a better way to solve a mixed-integer programming (MIP) problem can involve testing different formulations, tuning solver parameters, and developing...",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-14",
+  "title": "Filipe Leitão releases Unstable Cello instrument for Kontakt Player",
+  "link": "https://rekkerd.org/filipe-leitao-releases-unstable-cello-instrument-for-kontakt-player/",
+  "summary": "Filipe Leitão has recently released a new sample library for Kontakt and the free Kontakt Player from Native Instruments. Unstable Cello explores the unconvent…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-14",
+  "title": "The free Gemini Agent begins rolling out in Gemini app today",
+  "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+  "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-14",
+  "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+  "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+  "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI feat…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-14",
+  "title": "Gemini AI is getting a Muse-like agentic makeover",
+  "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here.…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-14",
+  "title": "Dario Amodei veut ralentir l’IA avant qu’elle ne nous échappe",
+  "link": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/",
+  "summary": "« Personnalité de l’année » pour le Time, « Empereur de l’IA » pour 60 Minutes, introduction en Bourse réussie : Dario Amodei, cofondateur et directeur général…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-14",
+  "title": "☕️ Meta accusée d’avoir scanné de nombreux livres pour entrainer ses IA",
+  "link": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/",
+  "summary": "Cet été, les librairies de seconde main avaient remarqué des séries d’achats « bizarres ». Elles relevaient des achats sans logique pour le marché du livre d’o…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-14",
+  "title": "How Mozilla uses GPT‑6 Cyber to strengthen Firefox’s defenses",
+  "link": "https://www.youtube.com/shorts/Z7DGtitGhp4",
+  "summary": "Decades of security engineering meet OpenAI’s GPT‑6 Cyber. Mozilla Distinguished Engineer Brian Grinstead shares how his team is building on its existing secur…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-14",
+  "title": "LVMH and OpenAI | Bringing AI to every Maison",
+  "link": "https://www.youtube.com/watch?v=dl9dNV0OlAs",
+  "summary": "How do you put AI in the hands of every employee while keeping human expertise at the heart of luxury? At Adopt AI in Paris, Franck Le Moal, Group IT & Technol…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-14",
+  "title": "🎹 Turning everyday sounds into music with Gemini 4",
+  "link": "https://www.youtube.com/shorts/-TdPrW_yVek",
+  "summary": "Turn rubber bands, wine glasses, and birdsong into music. Alex recorded everyday clips, and Gemini 4 in Google Antigravity wrote the code to slice hundreds of…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-14",
+  "title": "Am I paying for a giant model I don't need?",
+  "link": "https://www.youtube.com/shorts/1vYQMn2WH7U",
+  "summary": "Check out Foundry: https://aka.ms/foundry-portal Full video: https://www.youtube.com/watch?v=MOMk8rPUB4w Model Router routes to the best model for the task. Bu…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-14",
+  "title": "Running an Alaskan fishing business with AI",
+  "link": "https://www.youtube.com/watch?v=Z8ZEPCJ1wMk",
+  "summary": "Kyle Lee is a first-generation fisherman in Alaska. He runs Outerseas, his fishing company, from a boat in Alaska and brings Claude along.",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GDC (YouTube : GDC)",
+  "date": "2026-12-14",
+  "title": "Game Preservation: How Today's Choices Become Tomorrow's History",
+  "link": "https://www.youtube.com/watch?v=NREc7dNlUs0",
+  "summary": "How do games live on after launch? Document the underrecognized last stage of the development ecosystem. This fast-paced panel spotlights the most vital new wo…",
+  "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes",
+  "link": "https://itch.io/jam/club-club-jam-jam-2",
+  "summary": "Hosted by Game Dev Club Club Starts in 2027-01-03T18:00:00Z · Lasts 7 days 90 joined Ranked",
+  "at": "2026-12-14T17:45:11.302269+00:00"
  }
 ]
