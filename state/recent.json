@@ -1,115 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-12",
-  "title": "Trouble with mouse signals",
-  "link": "https://forum.godotengine.org/t/trouble-with-mouse-signals/148482",
-  "summary": "Godot Version 4.7 Question I’m trying to make it so that when the mouse is inside a collision object it spins. Process works and the signals is connecting, how…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-12",
-  "title": "Is it possible to procedurally generate a difficulty chart platformer (spiral or not) game entirely with code",
-  "link": "https://forum.godotengine.org/t/is-it-possible-to-procedurally-generate-a-difficulty-chart-platformer-spiral-or-not-game-entirely-with-code/148476",
-  "summary": "Godot Version 4.8 Question I am making a difficulty chart platformer (3D third-person) as a passion project, using Kenney (kenney.nl)'s Platformer Kit. Is it p…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-12",
-  "title": "Card ability not working",
-  "link": "https://forum.godotengine.org/t/card-ability-not-working/148479",
-  "summary": "Godot Version 4.7 Question So how it works is if the player picks it up(player enters card body) and you then press discard it will let you dash but it wont le…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-12",
-  "title": "LITHI: Procedural rocks, formations and cliffs for Blender",
-  "link": "https://www.blendernation.com/2026/12/12/lithi-procedural-rocks-formations-and-cliffs-for-blender/",
-  "summary": "LITHI is a procedural geology add-on for Blender 5.0 and up that generates rocks, formations and cliffs, with tools to turn them into finished game assets. Sou…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-12",
-  "title": "Decision models in GitHub Copilot",
-  "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-  "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-12",
-  "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-  "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-  "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto pl…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-12",
-  "title": "datasette-auth-atproto 0.1",
-  "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-  "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette i…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-12",
-  "title": "Researchers derailed AI cyberattacks with video games",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-  "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, r…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-12",
-  "title": "How to get the most out of Claude Duet",
-  "link": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
-  "summary": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message. Now available on IOS, Android, Mac, and we…",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Crafted, Not Generated",
-  "link": "https://itch.io/jam/crafted-not-generated",
-  "summary": "Hosted by nksagwete Starts in 2026-12-13T07:00:00Z · Lasts 6 days 32 joined Ranked",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "RPG Maker Themed Game Jam #18: Adventurer's Guild",
-  "link": "https://itch.io/jam/rpg-maker-themed-game-jam-18",
-  "summary": "Hosted by Beregon , BroodyGaming Starts in 2027-01-13T18:59:00Z · Lasts 60 days 30 joined Ranked",
-  "at": "2026-12-13T06:23:17.413885+00:00"
- },
- {
   "cat": "Game jams & concours",
   "kind": "fait",
   "src": "itch.io - jams à venir",
@@ -348,5 +238,65 @@
   "link": "https://itch.io/jam/xogot-jam-5",
   "summary": "Hosted by Xogot Starts in 2026-12-18T14:00:00Z · Lasts 16 days 30 joined Ranked",
   "at": "2026-12-14T06:22:51.182835+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-14",
+  "title": "Vibe Coding with 4.8?",
+  "link": "https://forum.godotengine.org/t/vibe-coding-with-4-8/148533",
+  "summary": "Godot Version 4.8 Question Can a relatively simple video game be vibe coded with Godot 4.8 and either Claude or ChatGpt, assuming I supply all the graphic asse…",
+  "at": "2026-12-14T08:38:50.651881+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-14",
+  "title": "Add your own startup setups to Blender’s splash screen",
+  "link": "https://www.blendernation.com/2026/12/14/add-your-own-startup-setups-to-blenders-splash-screen/",
+  "summary": "Got a lighting rig or scene setup you keep reopening? Blender Made Easy shows how to add it to the splash screen as your own startup option, right next to Gene…",
+  "at": "2026-12-14T08:38:50.651881+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-14",
+  "title": "Clair Obscur Expedition 33 : une mystérieuse image cachée pourrait être un indice sur l’avenir de la saga",
+  "link": "https://www.numerama.com/pop-culture/2400775-clair-obscur-expedition-33-une-mysterieuse-image-cachee-pourrait-etre-un-indice-sur-lavenir-de-la-saga.html",
+  "summary": "Le dernier teaser de Clair Obscur: Expedition 33, dévoilé pendant les Game Awards 2026, n'aurait peut-être pas seulement servi à annoncer un concert au Stade d…",
+  "at": "2026-12-14T08:38:50.651881+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-14",
+  "title": "INESIA : des agents IA permettent des attaques pour des prix modiques",
+  "link": "https://next.ink/273814/inesia-des-agents-ia-permettent-des-attaques-pour-des-prix-modiques/",
+  "summary": "Le nouvel Institut national pour l’évaluation et la sécurité de l’intelligence artificielle (INESIA) a publié pour la première fois des rapports sur ses recher…",
+  "at": "2026-12-14T08:38:50.651881+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-14",
+  "title": "Your Agent Is Only as Smart as Its Context",
+  "link": "https://www.youtube.com/shorts/X6HzyE1chh8",
+  "summary": "Check out Foundry: https://aka.ms/foundry-portal Full episode: https://youtu.be/c9Xh7BMkBQE A smart model without the right context still gives the wrong answe…",
+  "at": "2026-12-14T08:38:50.651881+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-14",
+  "title": "DeepMind's New AI Just Changed Medicine Forever",
+  "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtub…",
+  "at": "2026-12-14T08:38:50.651881+00:00"
  }
 ]
