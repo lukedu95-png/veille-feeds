@@ -1,45 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-13",
-  "title": "DREAD — Survival Horror Retro | Godot 4 UI Kit by obssidian-art",
-  "link": "https://forum.godotengine.org/t/dread-survival-horror-retro-godot-4-ui-kit-by-obssidian-art/148497",
-  "summary": "itch.io DREAD — Survival Horror Retro | Godot 4 UI Kit by obssidian-art 14 interactive screens, 70 pixel-art items and a 4:3 inventory with optional CRT effect…",
-  "at": "2026-12-13T16:19:04.915180+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-13",
-  "title": "Harry Potter : poche, ebook, audio ou illustré, comment choisir l’édition idéale pour vous",
-  "link": "https://www.numerama.com/pop-culture/2397249-harry-potter-poche-ebook-audio-ou-illustre-comment-choisir-ledition-ideale-pour-vous.html",
-  "summary": "Le mois de décembre est souvent le moment où l'on a envie de se replonger dans des romans cosy qui sentent bon les fêtes de fin d'année, que ce soit par habitu…",
-  "at": "2026-12-13T16:19:04.915180+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-13",
-  "title": "Il y a 20 ans, Nintendo surprenait l’industrie du jeu vidéo avec la Wii",
-  "link": "https://www.numerama.com/tech/2397989-il-y-a-20-ans-nintendo-surprenait-lindustrie-du-jeu-video-avec-la-wii.html",
-  "summary": "Dans la longue histoire du jeu vidéo, peu de tours de force ont été opérés avec autant de maestria que l'arrivée de la Wii au sein de sa propre époque. Lancée…",
-  "at": "2026-12-13T16:19:04.915180+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-13",
-  "title": "Ils piègent les agents IA en quête de nouvelles compétences : c’est quoi l’AgentBaiting ?",
-  "link": "https://www.numerama.com/cyberguerre/2399049-ils-piegent-les-agents-ia-en-quete-de-nouvelles-competences-cest-quoi-lagentbaiting.html",
-  "summary": "Plus de 800 faux dépôts GitHub se font passer pour des outils d'agents IA, pour que ces assistants, qui cherchent à la place des développeurs, leur recommanden…",
-  "at": "2026-12-13T16:19:04.915180+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "KVR - instruments",
@@ -728,5 +688,75 @@
   "link": "https://itch.io/jam/club-club-jam-jam-2",
   "summary": "Hosted by Game Dev Club Club Starts in 2027-01-03T18:00:00Z · Lasts 7 days 90 joined Ranked",
   "at": "2026-12-14T17:45:11.302269+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI - news",
+  "date": "2026-12-14",
+  "title": "Meet Skydive",
+  "link": "https://openai.com/index/meet-skydive",
+  "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+  "at": "2026-12-14T19:58:28.859034+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-14",
+  "title": "ZibraGDS 1.0 Tackles the Handoff Between Houdini and Unreal Engine",
+  "link": "https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine/",
+  "summary": "Zibra AI’s first long-term support release brings geometry compression into Houdini, adds a more efficient way to store rigid-body destruction, and gives studi…",
+  "at": "2026-12-14T19:58:28.859034+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-14",
+  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+  "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it wo…",
+  "at": "2026-12-14T19:58:28.859034+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-14",
+  "title": "Apple’s iOS 27.3 update expands Siri AI",
+  "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+  "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhone…",
+  "at": "2026-12-14T19:58:28.859034+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-14",
+  "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+  "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
+  "summary": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
+  "at": "2026-12-14T19:58:28.859034+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-14",
+  "title": "Introducing widgets on Android",
+  "link": "https://www.youtube.com/watch?v=_T-8fcJO9K8",
+  "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it…",
+  "at": "2026-12-14T19:58:28.859034+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-14",
+  "title": "Introducing widgets on iOS",
+  "link": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+  "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it…",
+  "at": "2026-12-14T19:58:28.859034+00:00"
  }
 ]
