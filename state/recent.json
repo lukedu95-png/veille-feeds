@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "ShuffleComp 2026",
-  "link": "https://itch.io/jam/shufflecomp-2026",
-  "summary": "Hosted by manonamora , Autumn Chen , Lapin Lunaire Games Starts in 2026-12-22T08:00:00Z · Lasts 41 days 29 joined Ranked",
-  "at": "2026-12-13T07:59:52.289983+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "✨Alchemy Jam #11❄️",
-  "link": "https://itch.io/jam/alchemy-jam-11",
-  "summary": "Hosted by ecaroh.games Starts in 2026-12-23T15:00:00Z · Lasts 31 days 29 joined Ranked Next",
-  "at": "2026-12-13T07:59:52.289983+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -298,5 +278,55 @@
   "link": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtub…",
   "at": "2026-12-14T08:38:50.651881+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-14",
+  "title": "Creating an 80s-Inspired Lost Boys Vampire Character in Unreal Engine 5",
+  "link": "https://80.lv/articles/creating-an-80s-inspired-lost-boys-vampire-character-in-unreal-engine-5/",
+  "summary": "Corinne Boman shared a breakdown of her Lost Boys-inspired vampire character, discussing clothing simulation in Marvelous Designer, the MetaHuman workflow, Sub…",
+  "at": "2026-12-14T10:11:44.760484+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-14",
+  "title": "Kazrog releases KComp VCA bus compressor effect plugin",
+  "link": "https://rekkerd.org/kazrog-releases-kcomp-vca-bus-compressor-effect-plugin/",
+  "summary": "Kazrog has announced the release of a new stereo bus compressor effect plugin for Windows, macOS and Linux. Built in the style of the classic British VCA bus “…",
+  "at": "2026-12-14T10:11:44.760484+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-14",
+  "title": "Un GTA à Marseille, un simulateur du métro parisien… Les jeux vidéo créés avec ChatGPT sont bluffants",
+  "link": "https://www.numerama.com/tech/2400801-un-gta-a-marseille-un-simulateur-du-metro-parisien-les-jeux-video-crees-avec-chatgpt-sont-bluffants.html",
+  "summary": "Un GTA à Marseille, le métro parisien à l'échelle 1, un jeu de destruction mis à jour 442 fois en trois jours… Depuis la sortie de GPT-6.3 Astra, le 11 décembr…",
+  "at": "2026-12-14T10:11:44.760484+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-14",
+  "title": "Bon plan pour Noël : Marvel’s Wolverine est à moitié prix sur PS5, moins de trois mois après sa sortie",
+  "link": "https://www.numerama.com/pop-culture/2376217-marvels-wolverine-sur-ps5-est-deja-a-moitie-prix-moins-de-trois-mois-apres-sa-sortie.html",
+  "summary": "[Deal du jour] Déjà moitié prix sur Amazon, Marvel's Wolverine devient beaucoup plus facile à pardonner, d'autant qu'Insomniac Games le rafistole depuis sa sor…",
+  "at": "2026-12-14T10:11:44.760484+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-14",
+  "title": "Numerama lance Mode Expert : écoutez notre nouveau podcast, avec un premier épisode dans les coulisses d’Apple",
+  "link": "https://www.numerama.com/tech/2400809-numerama-lance-mode-expert-ecoutez-notre-nouveau-podcast-avec-un-premier-episode-dans-les-coulisses-dapple.html",
+  "summary": "Numerama lance Mode Expert, un nouveau podcast disponible sur YouTube, Spotify, Deezer et Apple Podcasts. Notre promesse : vous arrivez en mode normal, vous re…",
+  "at": "2026-12-14T10:11:44.760484+00:00"
  }
 ]
