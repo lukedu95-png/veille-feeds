@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-15 21:55 UTC
+Run : 2026-12-15 23:45 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Run : 2026-12-15 21:55 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 4 | 0 |
-| Forum Godot (top jour) | OK | 16 | 0 |
+| Forum Godot (top jour) | OK | 16 | 2 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -29,7 +29,7 @@ Run : 2026-12-15 21:55 UTC
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
 | Simon Willison (tests d'outils IA) | OK | 30 | 0 |
-| Steam - news | OK | 10 | 0 |
+| Steam - news | OK | 10 | 1 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
 | itch.io - blog | OK | 530 | 0 |
@@ -39,9 +39,9 @@ Run : 2026-12-15 21:55 UTC
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
 | Bedroom Producers Blog | OK | 16 | 0 |
-| Rekkerd.org | OK | 100 | 0 |
+| Rekkerd.org | OK | 100 | 1 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 2 |
+| The Verge - IA | OK | 10 | 0 |
 | Numerama | OK | 15 | 0 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
@@ -52,7 +52,7 @@ Run : 2026-12-15 21:55 UTC
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
 | OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
-| Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
+| Google for Developers (YouTube : Google for Developers) | OK | 15 | 1 |
 | Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
 | Blender (YouTube : Blender) | OK | 15 | 0 |
 | Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
@@ -64,8 +64,8 @@ Run : 2026-12-15 21:55 UTC
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
-| Claude (YouTube : Claude) | OK | 15 | 1 |
-| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
+| Claude (YouTube : Claude) | OK | 15 | 0 |
+| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 1 |
 | Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-15 21:55 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | ERREUR : 429 Client Error: Too Many Requests for url: https://itch.io/jams/upcoming | 0 | 0 |
+| itch.io - jams à venir | OK | 51 | 0 |

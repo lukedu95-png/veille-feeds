@@ -1,75 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI - news",
-  "date": "2026-12-14",
-  "title": "Meet Skydive",
-  "link": "https://openai.com/index/meet-skydive",
-  "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-14",
-  "title": "ZibraGDS 1.0 Tackles the Handoff Between Houdini and Unreal Engine",
-  "link": "https://80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine/",
-  "summary": "Zibra AI’s first long-term support release brings geometry compression into Houdini, adds a more efficient way to store rigid-body destruction, and gives studi…",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-14",
-  "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-  "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it wo…",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-14",
-  "title": "Apple’s iOS 27.3 update expands Siri AI",
-  "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-  "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhone…",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-14",
-  "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
-  "link": "https://www.youtube.com/watch?v=suIHOhNhgao",
-  "summary": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-14",
-  "title": "Introducing widgets on Android",
-  "link": "https://www.youtube.com/watch?v=_T-8fcJO9K8",
-  "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it…",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-14",
-  "title": "Introducing widgets on iOS",
-  "link": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
-  "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it…",
-  "at": "2026-12-14T19:58:28.859034+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "fait",
   "src": "ComfyUI - releases",
@@ -988,5 +918,75 @@
   "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
   "summary": "An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and…",
   "at": "2026-12-15T21:55:01.781170+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-15",
+  "title": "Dungeon Crawler FPS - Open Source Template / Learning Resource",
+  "link": "https://forum.godotengine.org/t/dungeon-crawler-fps-open-source-template-learning-resource/148621",
+  "summary": "Hi Godot Devs! I spent the last few Octobers+ working on this spooky dungeon crawler FPS in Godot. I’ve decided to open source the project as a learning resour…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-15",
+  "title": "Townlife Market: town economy with supply and demand prices (4.7)",
+  "link": "https://forum.godotengine.org/t/townlife-market-town-economy-with-supply-and-demand-prices-4-7/148622",
+  "summary": "Townlife Market is a town economy for Godot 4.7. Shops make goods, sell to the locals, send carts to restock from each other, and set prices from their stock.…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-15",
+  "title": "GitHub Copilot models deprecated on December 14, 2026",
+  "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+  "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent mo…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "Steam - news",
+  "date": "2026-12-15",
+  "title": "December fun on Steam: Your Steam Replay, and more!",
+  "link": "https://store.steampowered.com/news/app/593110/view/685272339021037992",
+  "summary": "We have some fun planned on Steam as we close out the year, starting with the launch of your Steam Replay for 2026! Steam Replay Stroll down Steam Memory Lane…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-15",
+  "title": "BOOM Library Basket Sale: Save up to 30% + FREE $25 USD e-voucher",
+  "link": "https://rekkerd.org/merry-x-mas-from-boom-library-free-25-usd-e-voucher/",
+  "summary": "BOOM Library has announced the launch of its annual Christmas Sale, alongside a free $25 USD gift voucher valid for a purchase of its sound fx libraries and au…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-15",
+  "title": "⚡Multimodal snap decisions with Gemini Decision 2",
+  "link": "https://www.youtube.com/shorts/UEAH--23bSs",
+  "summary": "Watch to learn more about how the Gemini Decisions API evaluates inputs across text, images, audio, video, or PDFs, and scores up to 1000 decisions in a single…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-15",
+  "title": "ACE Music V1 Flash in ComfyUI: Free Open-Source AI Music Generator",
+  "link": "https://www.youtube.com/watch?v=tvGRQ56VTEU",
+  "summary": "Describe the sound you want, add your lyrics, and get back a complete song, generated locally in your own workflow. Model highlights: → Text to music: prompt b…",
+  "at": "2026-12-15T23:45:42.379349+00:00"
  }
 ]
