@@ -948,5 +948,45 @@
   "link": "https://www.youtube.com/shorts/k1drfIqwupI",
   "summary": "Check out Foundry: https://aka.ms/foundry-portal Full video: https://www.youtube.com/watch?v=l37ZnSjKRxo What if you could go from idea to a live AI agent fro…",
   "at": "2026-12-15T20:16:53.133387+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-15",
+  "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+  "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+  "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now availab…",
+  "at": "2026-12-15T21:55:01.781170+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-15",
+  "title": "Gemini’s computer use is now free on Mac",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It work…",
+  "at": "2026-12-15T21:55:01.781170+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-15",
+  "title": "The New York Times reaches AI licensing deal with Google",
+  "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+  "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its…",
+  "at": "2026-12-15T21:55:01.781170+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-15",
+  "title": "Hill climbing with Claude Code",
+  "link": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+  "summary": "An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and…",
+  "at": "2026-12-15T21:55:01.781170+00:00"
  }
 ]
