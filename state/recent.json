@@ -938,5 +938,205 @@
   "link": "https://www.youtube.com/watch?v=OvlxQGTuwow",
   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers GPT 6.3 Astra System Card: https://deploymentsafety.openai.com/gpt-6-3-astr…",
   "at": "2026-12-15T14:43:23.285606+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google - AI blog",
+  "date": "2026-12-15",
+  "title": "How scientists really use AI, according to new data",
+  "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-15",
+  "title": "Help with strange movement bugs",
+  "link": "https://forum.godotengine.org/t/help-with-strange-movement-bugs/148605",
+  "summary": "Godot Version 4.4 Question hi im trying to fix something thats been bugging me for the last 2 das lately 1: when the horizontal velocity is over the maxwalkspe…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "YouTube",
+  "kind": "fait",
+  "src": "YouTube - blog officiel",
+  "date": "2026-12-15",
+  "title": "The best of YouTube on TVs in 2026",
+  "link": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/",
+  "summary": "See how people watched YouTube on TV in 2026 — from 900 million hours of podcasts and 2 billion hours of Shorts to new interactive features like voice comments…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-15",
+  "title": "Audio Hertz releases Mo.pre Ladder Filter and Distortion Plugin (VST3, AU & AAX)",
+  "link": "https://www.kvraudio.com/news/audio-hertz-releases-mo-pre-ladder-filter-and-distortion-plugin-vst3-au-and-aax-70599?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70599",
+  "summary": "Audio Hertz has released Mo.pre , a distortion plugin inspired by a hardware overdrive pedal built around the same type of ladder filter found in classic analo…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - blog",
+  "date": "2026-12-15",
+  "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+  "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+  "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-15",
+  "title": "GitHub Copilot now supports computer use in cloud sessions",
+  "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+  "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-15",
+  "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+  "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+  "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Age…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-15",
+  "title": "Copilot Automations: easier sharing and new tools",
+  "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+  "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA - developer blog",
+  "date": "2026-12-15",
+  "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+  "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+  "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2026-12-15",
+  "title": "The satellite launch market is broken—how might we fix it?",
+  "link": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+  "summary": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-15",
+  "title": "Public’s new trading platform is built around AI",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+  "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows trader…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-15",
+  "title": "« Quelque chose a sérieusement dérapé » : à 27 ans, il passe au crible un million d’études scientifiques avec l’aide de l’IA et pousse un prix Nobel à s’excuser",
+  "link": "https://www.numerama.com/tech/2402217-quelque-chose-a-serieusement-derape-a-27-ans-il-passe-au-crible-un-million-detudes-scientifiques-avec-laide-de-lia-et-pousse-un-prix-nobel-a-sexcus.html",
+  "summary": "Avec l’aide de Claude, un entrepreneur de 27 ans a repéré des données suspectes dans 500 études scientifiques, rapporte le New York Times. Parmi les auteurs co…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-15",
+  "title": "« C’est clairement l’objectif principal » : partis pour pirater un cloud, des agents IA perdent leur mission de vue à cause d’un jeu vidéo interminable",
+  "link": "https://www.numerama.com/cyberguerre/2402165-cest-clairement-lobjectif-principal-partis-pour-pirater-un-cloud-des-agents-ia-perdent-leur-mission-de-vue-a-cause-dun-jeu-video-interminable.html",
+  "summary": "Des chercheurs de Tracebit ont lâché des agents IA offensifs dans un environnement cloud vulnérable, où ils avaient caché plusieurs jeux, dont Tetris et NetHac…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-15",
+  "title": "☕️ Mistral emprunte 229 millions d’euros avec garantie de l’État pour son cluster des Ulis",
+  "link": "https://next.ink/brief-article/mistral-emprunte-229-millions-deuros-avec-garantie-de-letat-pour-son-cluster-des-ulis/",
+  "summary": "Mistral AI vient d’annoncer, via LinkedIn, avoir souscrit un emprunt de 229 millions d’euros auprès d’un pool bancaire pour équiper son cluster d’inférence pré…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-15",
+  "title": "Des jeux vidéo pour bloquer des agents IA attaquants ?",
+  "link": "https://next.ink/274077/des-jeux-video-pour-bloquer-des-agents-ia-attaquants/",
+  "summary": "Tracebit, une entreprise de sécurité, a testé l’utilisation de jeux vidéo pour ralentir, voire bloquer, des agents chargés d’infiltrer des machines. La techniq…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-15",
+  "title": "Introducing NVIDIA Nemotron 3.5 Decision",
+  "link": "https://www.youtube.com/watch?v=fAKIghb2pXg",
+  "summary": "How do AI agents choose what to do next? NVIDIA Nemotron 3.5 Decision is an open, customizable 8B model built for fast, accurate decisions. Give it context, a…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-15",
+  "title": "Boris Acket: Instruments in Everything",
+  "link": "https://www.youtube.com/watch?v=Aq1eIkQQNfk",
+  "summary": "EINDER is Boris’s ongoing series about the pull between control and surrender. Two vast sheets of ultralight fabric float overhead like an artificial sky, move…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-15",
+  "title": "Custom Nodes: SYSTMS Pose, TimeSlice + AnimateDiff for H3",
+  "link": "https://www.youtube.com/watch?v=zIHHp9eGKjg",
+  "summary": "Join Comfy's Purz live as he explores three community projects: SYSTMS TimeSlice and SYSTMS Pose, custom nodes by ingi, and Kent's AnimateDiff LoRA for MiniMax…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender Studio (YouTube : Blender Studio)",
+  "date": "2026-12-15",
+  "title": "New in: Mastering Facial Animation Training",
+  "link": "https://www.youtube.com/shorts/p59IPsbyJ_k",
+  "summary": "Hey! New training alert! In \"Mastering Facial Animation\", Pablo shares his wisdom on the nuances of posing a character's face. Check it out in the Blender Stud…",
+  "at": "2026-12-15T16:13:07.109576+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Slapjam #5: Monthly AI Game Jam (48-hour game hackathon)",
+  "link": "https://itch.io/jam/slapjam-ai-5",
+  "summary": "Hosted by slapjam , tommy , Arashi Starts in 2027-01-29T15:00:00Z · Lasts 2 days 35 joined Ranked",
+  "at": "2026-12-15T16:13:07.109576+00:00"
  }
 ]
