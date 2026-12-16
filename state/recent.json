@@ -1068,5 +1068,45 @@
   "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
   "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of the…",
   "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-16",
+  "title": "TypedArray of RefCounted objects in C++ GDExtension",
+  "link": "https://forum.godotengine.org/t/typedarray-of-refcounted-objects-in-c-gdextension/148634",
+  "summary": "Godot Version v4.6 Question I have a class in my C++ GDExtension called ShapeData which extends RefCounted . I have another class that needs to have a property…",
+  "at": "2026-12-16T08:57:02.923852+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-16",
+  "title": "Testing New Boolean Tools Coming to Blender 5.4 Grease Pencil (Developers Need Our Feedback)",
+  "link": "https://www.blendernation.com/2026/12/16/testing-new-boolean-tools-coming-to-blender-5-4-grease-pencil-developers-need-our-feedback/",
+  "summary": "Four experimental Boolean features are in development for Grease Pencil in Blender 5.4 Alpha. Mumu Mundo walks through all of them, and the developers are aski…",
+  "at": "2026-12-16T08:57:02.923852+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-16",
+  "title": "Garry's Mod Successor s&box Is Now Free to Play",
+  "link": "https://80.lv/articles/garry-s-mod-successor-s-box-is-now-free-to-play/",
+  "summary": "Facepunch Studios also removed the sausage man.",
+  "at": "2026-12-16T08:57:02.923852+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-16",
+  "title": "Hogwarts Legacy 2 : Warner Bros. vient-il de montrer les premières images du jeu ?",
+  "link": "https://www.numerama.com/pop-culture/2402575-hogwarts-legacy-2-warner-bros-vient-il-de-montrer-les-premieres-images-du-jeu.html",
+  "summary": "Le compte français de Warner Bros. Games vient de publier plusieurs images de Hogwarts Legacy, accompagnées d'un mystérieux « IT'S TIMEEEE ». De quoi faire naî…",
+  "at": "2026-12-16T08:57:02.923852+00:00"
  }
 ]
