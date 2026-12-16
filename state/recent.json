@@ -1168,5 +1168,145 @@
   "link": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
   "summary": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time tra…",
   "at": "2026-12-16T09:57:17.152658+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-16",
+  "title": "How do u force code to work on a buggy mobile version",
+  "link": "https://forum.godotengine.org/t/how-do-u-force-code-to-work-on-a-buggy-mobile-version/148639",
+  "summary": "Godot Version stable 4.7, Andriod How do u force code to work? ok so this code did not work untill i put print() on every line, (im using andriod version of go…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-16",
+  "title": "I need help with x and y axis again",
+  "link": "https://forum.godotengine.org/t/i-need-help-with-x-and-y-axis-again/148638",
+  "summary": "Godot Version godot 3.6 Question I need help with X and Y axis in my 2d Godot game for the godot wild jam. The food keeps flying out of the window everytime i…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-16",
+  "title": "Light Bleeding Under Wall",
+  "link": "https://forum.godotengine.org/t/light-bleeding-under-wall/148645",
+  "summary": "Hey, do y’all know what the issue is here? The lights are each just meshes w/emission and an AreaLight3D, but apparently the light goes under/above my wall, ev…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-16",
+  "title": "Making an Intricately Lit Painterly Scene of a Knight Returning to Her Castle",
+  "link": "https://80.lv/articles/making-an-intricately-lit-painterly-scene-of-a-knight-returning-to-her-castle/",
+  "summary": "yuncanny discusses the subtleties of conveying polarizing emotions through the character's eyes, explains their choice of lighting setup to highlight the scene…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-16",
+  "title": "The 9 best FREE guitar plugins of 2026",
+  "link": "https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/",
+  "summary": "My guitar playing (if you can call it that) is pretty much limited to the occasional riff and a very basic solo. However, I absolutely love using virtual guita…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-16",
+  "title": "u-he’s Tyrell Pro synth is now FREE to try in public beta",
+  "link": "https://bedroomproducersblog.com/2026/12/16/tyrell-pro-beta-release/",
+  "summary": "If you have a bunch of old TyrellN6 patches, they will still load in Tyrell Pro, u-he’s new virtual analog synth, which is now free to try during the beta test…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-16",
+  "title": "Baby Audio announces BA-Connect open-world music lab FREE public beta",
+  "link": "https://bedroomproducersblog.com/2026/12/16/baby-audio-ba-connect/",
+  "summary": "Baby Audio launched in 2019 with the now-classic I Heart NY parallel compression plugin. Since then, the developer has reached several milestones, including la…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-16",
+  "title": "AI shopping is glitchy, messy, and maybe great for business",
+  "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+  "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-16",
+  "title": "Le problème des « dictionnaires déterministes » : l’IA de Google a aidé à résoudre une énigme informatique vieille de 35 ans",
+  "link": "https://www.numerama.com/tech/2402747-le-probleme-des-dictionnaires-deterministes-lia-de-google-a-aide-a-resoudre-une-enigme-informatique-vieille-de-35-ans.html",
+  "summary": "Les ordinateurs peuvent-ils se passer du hasard pour retrouver aussi rapidement des informations ? Avec l’aide de Gemini 4 Neon, deux chercheurs ont apporté un…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-16",
+  "title": "« Ne mentionnez pas la Russie » : piégés par un logiciel espion conçu avec Claude, des étrangers venus refaire leur vie à Moscou étaient poussés vers le front",
+  "link": "https://www.numerama.com/cyberguerre/2402631-ne-mentionnez-pas-la-russie-pieges-par-un-logiciel-espion-concu-avec-claude-des-etrangers-venus-refaire-leur-vie-a-moscou-etaient-envoyes-au-front.html",
+  "summary": "Anthropic, OpenAI et Meta ont révélé le 15 décembre 2026 avoir démantelé un réseau qui utilisait leurs services pour attirer des demandeurs d'emploi étrangers…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-16",
+  "title": "Classe de seconde : l’IA prend une place importante dans le nouveau projet de programme",
+  "link": "https://next.ink/274137/classe-de-seconde-lia-prend-une-place-importante-dans-le-nouveau-projet-de-programme/",
+  "summary": "Le Conseil supérieur des programmes vient de réviser le programme de « Sciences numériques et technologie » (SNT) de la classe de seconde et a publié un projet…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind (YouTube : Google DeepMind)",
+  "date": "2026-12-16",
+  "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+  "link": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+  "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind (YouTube : Google DeepMind)",
+  "date": "2026-12-16",
+  "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+  "link": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+  "summary": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-16",
+  "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+  "link": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 DeepSeek V4.1 Flash 1214: https://api-docs.deepseek.com/news/news261214/…",
+  "at": "2026-12-16T12:19:07.701232+00:00"
  }
 ]
