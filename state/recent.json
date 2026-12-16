@@ -1108,5 +1108,65 @@
   "link": "https://www.numerama.com/pop-culture/2402575-hogwarts-legacy-2-warner-bros-vient-il-de-montrer-les-premieres-images-du-jeu.html",
   "summary": "Le compte français de Warner Bros. Games vient de publier plusieurs images de Hogwarts Legacy, accompagnées d'un mystérieux « IT'S TIMEEEE ». De quoi faire naî…",
   "at": "2026-12-16T08:57:02.923852+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-16",
+  "title": "FREE: Collective Drum Loops sample pack by Lofi Sounds",
+  "link": "https://rekkerd.org/free-collective-drum-loops-sample-pack-by-lofi-sounds/",
+  "summary": "Lofi Sounds has announced a free sample pack featuring a selection of drum loops created by NNIK, Pepper and the Lofi Sounds community, using samples exclusive…",
+  "at": "2026-12-16T09:57:17.152658+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-16",
+  "title": "Votre pouce vous trahit : GPT-6.3 Astra, la nouvelle IA d’OpenAI, a deviné le code de déverrouillage d’un iPhone sans voir son écran",
+  "link": "https://www.numerama.com/tech/2402629-votre-pouce-vous-trahit-gpt-6-3-astra-la-nouvelle-ia-dopenai-a-devine-le-code-de-deverrouillage-dun-iphone-sans-voir-son-ecran.html",
+  "summary": "Une webcam de MacBook et quelques mouvements de pouce ont suffi à GPT-6.3 Astra pour deviner le code de déverrouillage d’un iPhone, sans jamais voir son écran.",
+  "at": "2026-12-16T09:57:17.152658+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-16",
+  "title": "Frustré, un chercheur publie les détails d’une faille iOS qu’Apple n’a pas corrigée",
+  "link": "https://next.ink/274201/frustre-un-chercheur-publie-les-details-dune-faille-ios-quapple-na-pas-corrigee/",
+  "summary": "Un chercheur, agacé d’une trop longue attente suite à un signalement, a fini par publier les détails d’une faille de sécurité, ainsi que son code d’exploitatio…",
+  "at": "2026-12-16T09:57:17.152658+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-16",
+  "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+  "link": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+  "summary": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsc…",
+  "at": "2026-12-16T09:57:17.152658+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-16",
+  "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+  "link": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+  "summary": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deu…",
+  "at": "2026-12-16T09:57:17.152658+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-16",
+  "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+  "link": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+  "summary": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time tra…",
+  "at": "2026-12-16T09:57:17.152658+00:00"
  }
 ]
