@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-16 13:37 UTC
+Run : 2026-12-16 14:49 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,14 +13,14 @@ Run : 2026-12-16 13:37 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 11 | 0 |
-| Forum Godot (top jour) | OK | 17 | 0 |
+| Forum Godot (top jour) | OK | 18 | 0 |
 | BlenderNation | OK | 10 | 0 |
-| 80 Level | OK | 10 | 1 |
+| 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
-| KVR - instruments | OK | 30 | 0 |
+| KVR - instruments | OK | 30 | 1 |
 | KVR - effets | OK | 30 | 0 |
 | Hugging Face - blog | OK | 939 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
@@ -38,15 +38,15 @@ Run : 2026-12-16 13:37 UTC
 | WhisperX - releases | OK | 10 | 0 |
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
-| Bedroom Producers Blog | OK | 16 | 1 |
+| Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 2 |
-| Numerama | OK | 15 | 1 |
-| Next.ink | OK | 50 | 0 |
+| The Verge - IA | OK | 10 | 0 |
+| Numerama | OK | 15 | 0 |
+| Next.ink | OK | 50 | 1 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
-| Cal Newport | OK | 8 | 0 |
+| Cal Newport | ERREUR : 403 Client Error: Forbidden for url: https://calnewport.com/feed/ | 0 | 0 |
 | Steamworks Development (annonces Valve) | OK | 10 | 0 |
 | Steam Labs | OK | 10 | 0 |
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-16 13:37 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 2 |
+| itch.io - jams à venir | OK | 51 | 0 |
