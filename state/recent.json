@@ -988,5 +988,85 @@
   "link": "https://www.youtube.com/watch?v=tvGRQ56VTEU",
   "summary": "Describe the sound you want, add your lyrics, and get back a complete song, generated locally in your own workflow. Model highlights: → Text to music: prompt b…",
   "at": "2026-12-15T23:45:42.379349+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-16",
+  "title": "We call upon Congress to protect open source and open-weight A.I.",
+  "link": "https://openintelligence.foundation/protect-open-models/",
+  "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 689 # Comments: 246",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-16",
+  "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+  "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+  "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 545 # Comments: 112",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-16",
+  "title": "Earshot: proximity voice chat for multiplayer in plain GDScript (4.7)",
+  "link": "https://forum.godotengine.org/t/earshot-proximity-voice-chat-for-multiplayer-in-plain-gdscript-4-7/148626",
+  "summary": "Earshot adds voice chat to a Godot 4.7 multiplayer game. Put one EarshotVoice node on each player’s avatar and it sends voice over the multiplayer connection y…",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-16",
+  "title": "UNDERGROUND - 1986 bunker survival RPG (Godot 4, free demo)",
+  "link": "https://forum.godotengine.org/t/underground-1986-bunker-survival-rpg-godot-4-free-demo/148631",
+  "summary": "Hey everyone, I’m Jakub, a solo dev from Poland. Been working on this one for a while and just finished a proper reveal trailer, so I figured I’d finally share…",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-16",
+  "title": "IK Multimedia Releases TONEX Tube Screamer Collection - Five Ibanez Pedals with Parametric Controls",
+  "link": "https://www.kvraudio.com/news/ik-multimedia-releases-tonex-tube-screamer-collection---five-ibanez-pedals-with-parametric-controls-70614?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70614",
+  "summary": "IK Multimedia has released TONEX Tube Screamer Collection , an officially licensed collection developed with Ibanez. It includes five Parametric Tone Models wi…",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-16",
+  "title": "On-demand secret scanning expands to VS Code Chat",
+  "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+  "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Cop…",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-16",
+  "title": "datasette 1.0a49",
+  "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+  "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select on…",
+  "at": "2026-12-16T07:41:29.178691+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-15",
+  "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+  "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+  "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of the…",
+  "at": "2026-12-16T07:41:29.178691+00:00"
  }
 ]
