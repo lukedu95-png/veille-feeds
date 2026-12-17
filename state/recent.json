@@ -958,5 +958,35 @@
   "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
   "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings C…",
   "at": "2026-12-17T02:45:16.633291+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-17",
+  "title": "Issue with using .visible",
+  "link": "https://forum.godotengine.org/t/issue-with-using-visible/148683",
+  "summary": "Godot Ve4.6 Question How to hide and show a menu using code func _ready() -> void: panel_container.visible = false func _on_body_entered(body: Node2D) -> void:…",
+  "at": "2026-12-17T07:10:35.012235+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-17",
+  "title": "La recherche sans IA pour les élèves, c’est finalement possible chez Google",
+  "link": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
+  "summary": "Chez Google, la recherche et l’IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en a…",
+  "at": "2026-12-17T07:10:35.012235+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-17",
+  "title": "How MIXI uses Codex to test games and help employees build software",
+  "link": "https://www.youtube.com/watch?v=UOM938uBhm0",
+  "summary": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no progr…",
+  "at": "2026-12-17T07:10:35.012235+00:00"
  }
 ]
