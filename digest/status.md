@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-17 08:40 UTC
+Run : 2026-12-17 10:29 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -9,13 +9,13 @@ Run : 2026-12-17 08:40 UTC
 | Blender - developers blog | OK | 10 | 0 |
 | LMMS - releases | OK | 10 | 0 |
 | ComfyUI - releases | OK | 10 | 0 |
-| OpenAI - news | OK | 1472 | 0 |
+| OpenAI - news | OK | 1473 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 12 | 0 |
+| Hacker News - front page | OK | 14 | 0 |
 | Forum Godot (top jour) | OK | 20 | 0 |
 | BlenderNation | OK | 10 | 0 |
-| 80 Level | OK | 10 | 0 |
+| 80 Level | OK | 10 | 2 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
@@ -50,7 +50,7 @@ Run : 2026-12-17 08:40 UTC
 | Steamworks Development (annonces Valve) | OK | 10 | 0 |
 | Steam Labs | OK | 10 | 0 |
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
-| OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
+| OpenAI (YouTube : OpenAI) | OK | 15 | 1 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
 | Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
 | Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
@@ -65,7 +65,7 @@ Run : 2026-12-17 08:40 UTC
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
 | Claude (YouTube : Claude) | OK | 15 | 0 |
-| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 1 |
+| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
 | Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
