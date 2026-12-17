@@ -1338,5 +1338,65 @@
   "link": "https://itch.io/jam/60wordrpgjam",
   "summary": "Hosted by W.H. Arthur , Steffie de Vaan Starts in 2027-01-01T00:00:00Z · Lasts 30 days 59 joined",
   "at": "2026-12-17T20:31:48.165075+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Hugging Face - blog",
+  "date": "2026-12-17",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "summary": "",
+  "at": "2026-12-17T22:53:41.198573+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-17",
+  "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+  "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+  "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presente…",
+  "at": "2026-12-17T22:53:41.198573+00:00"
+ },
+ {
+  "cat": "Méthodes prouvées",
+  "kind": "fait",
+  "src": "Retrieval Practice",
+  "date": "2026-12-17",
+  "title": "Three recommended resources to empower your teaching",
+  "link": "https://www.retrievalpractice.org/strategies/who-do-you-learn-from",
+  "summary": "Here’s a question I received from a teacher during one of my recent webinars: Who do you learn from? I’d like to share three recommended resources that I have…",
+  "at": "2026-12-17T22:53:41.198573+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-17",
+  "title": "Keep the day moving | with ChatGPT",
+  "link": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+  "summary": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
+  "at": "2026-12-17T22:53:41.198573+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-17",
+  "title": "Make a thought a thing | with ChatGPT",
+  "link": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+  "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+  "at": "2026-12-17T22:53:41.198573+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-17",
+  "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+  "link": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+  "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on…",
+  "at": "2026-12-17T22:53:41.198573+00:00"
  }
 ]

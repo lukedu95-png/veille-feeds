@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-17 20:31 UTC (collecté sur les dernières 26 h)
-134 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-17 22:53 UTC (collecté sur les dernières 26 h)
+140 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **The horribly, terrible, game JAM 4** — Hosted by Bush studios Starts in 2026-12-17T18:00:00Z · Lasts 5 days 42 joined Ranked <https://itch.io/jam/a-1-bit-game-jam>
@@ -38,6 +38,7 @@
 ## Méthodes prouvées
 - [fait] The Learning Scientists · 2026-12-17 · **See you in 2027!** — Happy Holidays! We’re taking a break to spend time with our families. We’ll return on Jan 16, 2025 with a podcast episode. <https://www.learningscientists.org/blog/2026/12/15>
 - [avis] Scott H. Young · 2026-12-17 · **Learning Paradox: Faster Learning Feels Slower** — There’s a paradox deep within the science of learning: Often, the strategies that make us feel like we’re learning the most actually leave us learning less. In… <https://www.scotthyoung.com/blog/2026/12/17/why-faster-learning-feels-slower/>
+- [fait] Retrieval Practice · 2026-12-17 · **Three recommended resources to empower your teaching** — Here’s a question I received from a teacher during one of my recent webinars: Who do you learn from? I’d like to share three recommended resources that I have… <https://www.retrievalpractice.org/strategies/who-do-you-learn-from>
 
 ## Opportunités IA
 - [fait] GitHub - changelog · 2026-12-17 · **GitHub Copilot is now generally available in Xcode** — With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings C… <https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/>
@@ -63,6 +64,11 @@
 - [fait] Hugging Face (YouTube : Hugging Face) · 2026-12-17 · **Diffusers.js: diffusion models in JavaScript, on WebGPU** — We just released a preview of Diffusers.js: diffusion models in JavaScript, running on WebGPU. The image in this video was generated in a browser tab, on my ow… <https://www.youtube.com/shorts/eLFdS1IlZws>
 - [fait] GitHub (YouTube : GitHub) · 2026-12-17 · **GitHub Copilot in the cloud: sandboxes, computer use, session continuity** — Love the control of local development, but want the freedom to run sessions anywhere? James Montemagno walks through GitHub Copilot cloud sandboxes, now equipp… <https://www.youtube.com/watch?v=4CIaCuhVhyc>
 - [fait] Microsoft Developer (YouTube : Microsoft Developer) · 2026-12-17 · **The First Audited SQL Server TPC-H Result in the Cloud | Data Exposed** — Join Anna Hoffman and Pam Lahoud for the story behind SQL Server's first audited TPC-H result in the cloud. Learn what it took to get there, what the price-per… <https://www.youtube.com/watch?v=sUd7EsTzsMQ>
+- [fait] Hugging Face - blog · 2026-12-17 · **Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents** —  <https://huggingface.co/blog/nvidia/nemotron-decide-handoff>
+- [avis] Simon Willison (tests d'outils IA) · 2026-12-17 · **Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)** — Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presente… <https://simonwillison.net/2026/Dec/17/datasette-paper/>
+- [fait] OpenAI (YouTube : OpenAI) · 2026-12-17 · **Keep the day moving | with ChatGPT** — ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat. <https://www.youtube.com/watch?v=G0-g_luTZMc>
+- [fait] OpenAI (YouTube : OpenAI) · 2026-12-17 · **Make a thought a thing | with ChatGPT** — Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real. <https://www.youtube.com/watch?v=ag_WUtb08j8>
+- [fait] OpenAI (YouTube : OpenAI) · 2026-12-17 · **Closing Day | Make a Day Do Anything with ChatGPT** — When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on… <https://www.youtube.com/watch?v=vLfgtS5Kr7U>
 - [fait] Google - AI blog · 2026-12-16 · **Advancing frontier cyber defense with Gemini Titanium** — Gemini Titanium logo on a metallic blue background <https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/>
 - [fait] Google DeepMind - blog · 2026-12-16 · **Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1** —  <https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/>
 - [fait] Google DeepMind - blog · 2026-12-16 · **Advancing frontier cyber defense with Gemini Titanium** —  <https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/>
