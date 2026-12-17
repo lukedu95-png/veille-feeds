@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-17 00:57 UTC
+Run : 2026-12-17 02:45 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-17 00:57 UTC
 | OpenAI - news | OK | 1472 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 1 |
-| Forum Godot (top jour) | OK | 20 | 1 |
+| Hacker News - front page | OK | 10 | 0 |
+| Forum Godot (top jour) | OK | 22 | 2 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -21,14 +21,14 @@ Run : 2026-12-17 00:57 UTC
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
 | KVR - instruments | OK | 30 | 0 |
-| KVR - effets | OK | 30 | 1 |
+| KVR - effets | OK | 30 | 0 |
 | Hugging Face - blog | OK | 941 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
 | GitHub - blog | OK | 10 | 0 |
-| GitHub - changelog | OK | 10 | 0 |
+| GitHub - changelog | OK | 10 | 1 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -50,7 +50,7 @@ Run : 2026-12-17 00:57 UTC
 | Steamworks Development (annonces Valve) | OK | 10 | 0 |
 | Steam Labs | OK | 10 | 0 |
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
-| OpenAI (YouTube : OpenAI) | OK | 15 | 1 |
+| OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
 | Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
 | Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-17 00:57 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 1 |
+| itch.io - jams à venir | OK | 51 | 0 |

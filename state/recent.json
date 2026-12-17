@@ -1,75 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-15",
-  "title": "Dungeon Crawler FPS - Open Source Template / Learning Resource",
-  "link": "https://forum.godotengine.org/t/dungeon-crawler-fps-open-source-template-learning-resource/148621",
-  "summary": "Hi Godot Devs! I spent the last few Octobers+ working on this spooky dungeon crawler FPS in Godot. I’ve decided to open source the project as a learning resour…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-15",
-  "title": "Townlife Market: town economy with supply and demand prices (4.7)",
-  "link": "https://forum.godotengine.org/t/townlife-market-town-economy-with-supply-and-demand-prices-4-7/148622",
-  "summary": "Townlife Market is a town economy for Godot 4.7. Shops make goods, sell to the locals, send carts to restock from each other, and set prices from their stock.…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-15",
-  "title": "GitHub Copilot models deprecated on December 14, 2026",
-  "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-  "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent mo…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "Steam - news",
-  "date": "2026-12-15",
-  "title": "December fun on Steam: Your Steam Replay, and more!",
-  "link": "https://store.steampowered.com/news/app/593110/view/685272339021037992",
-  "summary": "We have some fun planned on Steam as we close out the year, starting with the launch of your Steam Replay for 2026! Steam Replay Stroll down Steam Memory Lane…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-15",
-  "title": "BOOM Library Basket Sale: Save up to 30% + FREE $25 USD e-voucher",
-  "link": "https://rekkerd.org/merry-x-mas-from-boom-library-free-25-usd-e-voucher/",
-  "summary": "BOOM Library has announced the launch of its annual Christmas Sale, alongside a free $25 USD gift voucher valid for a purchase of its sound fx libraries and au…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Google for Developers (YouTube : Google for Developers)",
-  "date": "2026-12-15",
-  "title": "⚡Multimodal snap decisions with Gemini Decision 2",
-  "link": "https://www.youtube.com/shorts/UEAH--23bSs",
-  "summary": "Watch to learn more about how the Gemini Decisions API evaluates inputs across text, images, audio, video, or PDFs, and scores up to 1000 decisions in a single…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-12-15",
-  "title": "ACE Music V1 Flash in ComfyUI: Free Open-Source AI Music Generator",
-  "link": "https://www.youtube.com/watch?v=tvGRQ56VTEU",
-  "summary": "Describe the sound you want, add your lyrics, and get back a complete song, generated locally in your own workflow. Model highlights: → Text to music: prompt b…",
-  "at": "2026-12-15T23:45:42.379349+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -998,5 +928,35 @@
   "link": "https://itch.io/jam/a-1-bit-game-jam",
   "summary": "Hosted by Bush studios Starts in 2026-12-17T18:00:00Z · Lasts 5 days 42 joined Ranked",
   "at": "2026-12-17T00:57:58.683613+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-17",
+  "title": "Need help with a animation player bug on mobile",
+  "link": "https://forum.godotengine.org/t/need-help-with-a-animation-player-bug-on-mobile/148681",
+  "summary": "Godot Version “Godot 4.8 Stable Oficial, android” Question Well I was working in a proyect and i was going to use animationplayer but for a reason the options…",
+  "at": "2026-12-17T02:45:16.633291+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-17",
+  "title": "NinePatchRect doesn't scale children",
+  "link": "https://forum.godotengine.org/t/ninepatchrect-doesnt-scale-children/148682",
+  "summary": "Godot Version 4.7.2 Question I’ve been trying to make a draggable window using a NinePatchRect, however the Area2Ds are not being scaled up like the NinePatchR…",
+  "at": "2026-12-17T02:45:16.633291+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub - changelog",
+  "date": "2026-12-17",
+  "title": "GitHub Copilot is now generally available in Xcode",
+  "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+  "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings C…",
+  "at": "2026-12-17T02:45:16.633291+00:00"
  }
 ]
