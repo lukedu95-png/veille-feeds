@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-17",
-  "title": "Issue with using .visible",
-  "link": "https://forum.godotengine.org/t/issue-with-using-visible/148683",
-  "summary": "Godot Ve4.6 Question How to hide and show a menu using code func _ready() -> void: panel_container.visible = false func _on_body_entered(body: Node2D) -> void:…",
-  "at": "2026-12-17T07:10:35.012235+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-17",
-  "title": "La recherche sans IA pour les élèves, c’est finalement possible chez Google",
-  "link": "https://next.ink/274300/la-recherche-sans-ia-pour-les-eleves-cest-finalement-possible-chez-google/",
-  "summary": "Chez Google, la recherche et l’IA sont profondément intégrées… sauf quand elles ne le sont pas. Le géant du web a procédé à un rétropédalage spectaculaire en a…",
-  "at": "2026-12-17T07:10:35.012235+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-17",
-  "title": "How MIXI uses Codex to test games and help employees build software",
-  "link": "https://www.youtube.com/watch?v=UOM938uBhm0",
-  "summary": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no progr…",
-  "at": "2026-12-17T07:10:35.012235+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "Rekkerd.org",
@@ -1008,5 +978,55 @@
   "link": "https://itch.io/jam/k-i-s-s",
   "summary": "Hosted by IndigoDoyle Starts in 2026-12-21T14:00:00Z · Lasts 13 days 38 joined Next Page 1 of 6",
   "at": "2026-12-18T08:33:54.747597+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-18",
+  "title": "u-he releases Tyrell Pro public beta",
+  "link": "https://www.kvraudio.com/news/u-he-releases-tyrell-pro-public-beta-70629?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70629",
+  "summary": "u-he has released the public beta of Tyrell Pro , a synthesizer based on the freeware Tyrell N6. It has a completely rewritten synth engine that uses u-he's la…",
+  "at": "2026-12-18T10:00:28.167556+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-18",
+  "title": "KeySolutions Sounds adds MPE support to Traveler Synthesizer, introduces KeyView audio metering plugin",
+  "link": "https://rekkerd.org/keysolutions-sounds-adds-mpe-support-to-traveler-synthesizer-introduces-keyview-audio-metering-plugin/",
+  "summary": "KeySolutions Sounds has announced an update to its software synthesizer for Windows and macOS (VST3, AU, AAX and standalone). Version 1.3 of Traveler adds MIDI…",
+  "at": "2026-12-18T10:00:28.167556+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-18",
+  "title": "Chronique d’une cyberattaque presque parfaite : 1Password raconte comment un faux recruteur LinkedIn a permis à des hackers d’infiltrer ses serveurs",
+  "link": "https://www.numerama.com/cyberguerre/2403989-chronique-dune-cyberattaque-presque-parfaite-1password-raconte-comment-un-faux-recruteur-linkedin-a-permis-a-des-hackers-dinfiltrer-ses-serveurs.html",
+  "summary": "Le gestionnaire de mots de passe 1Password a publié le 17 décembre 2026 l’analyse technique de l’intrusion révélée le 25 novembre. Une approche sur LinkedIn au…",
+  "at": "2026-12-18T10:00:28.167556+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-18",
+  "title": "Claude peut désormais remplacer la dictée de votre ordinateur",
+  "link": "https://www.numerama.com/tech/2404021-claude-peut-desormais-remplacer-la-dictee-de-votre-ordinateur.html",
+  "summary": "Anthropic lance en bêta une nouvelle fonction de Claude qui déclenche, d'un simple raccourci clavier, une dictée vocale capable de corriger automatiquement ce…",
+  "at": "2026-12-18T10:00:28.167556+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-18",
+  "title": "La plus petite manette de Microsoft, la Xbox Nano, n’a jamais été aussi peu chère",
+  "link": "https://www.numerama.com/tech/2403759-la-plus-petite-manette-de-microsoft-la-xbox-nano-na-jamais-ete-aussi-peu-chere.html",
+  "summary": "[Deal du jour] Sortie début novembre, la Xbox Nano est la plus petite manette jamais conçue par Microsoft. À une semaine de Noël, Cdiscount la propose à 44,99…",
+  "at": "2026-12-18T10:00:28.167556+00:00"
  }
 ]
