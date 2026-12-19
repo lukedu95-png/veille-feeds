@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-19 01:38 UTC
+Run : 2026-12-19 06:07 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-19 01:38 UTC
 | OpenAI - news | OK | 1481 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 8 | 0 |
-| Forum Godot (top jour) | OK | 13 | 1 |
+| Hacker News - front page | OK | 9 | 1 |
+| Forum Godot (top jour) | OK | 13 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -32,7 +32,7 @@ Run : 2026-12-19 01:38 UTC
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
-| itch.io - blog | OK | 531 | 1 |
+| itch.io - blog | ERREUR : 429 Client Error: Too Many Requests for url: https://itch.io/blog.rss | 0 | 0 |
 | OBS - releases | OK | 10 | 0 |
 | Audacity - releases | OK | 10 | 0 |
 | WhisperX - releases | OK | 10 | 0 |
@@ -41,7 +41,7 @@ Run : 2026-12-19 01:38 UTC
 | Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 1 |
+| The Verge - IA | OK | 10 | 0 |
 | Numerama | OK | 15 | 0 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
@@ -50,28 +50,28 @@ Run : 2026-12-19 01:38 UTC
 | Steamworks Development (annonces Valve) | OK | 10 | 0 |
 | Steam Labs | OK | 10 | 0 |
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
-| OpenAI (YouTube : OpenAI) | OK | 15 | 1 |
+| OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
-| Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
-| Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
-| Blender (YouTube : Blender) | OK | 15 | 0 |
-| Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
-| Google (YouTube : Google) | OK | 15 | 0 |
-| Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
-| NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
-| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
-| Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
+| Google for Developers (YouTube : Google for Developers) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM… | 0 | 0 |
+| Godot Engine (YouTube : Godot Engine) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKIDvfZD1ZhY4_hhbot… | 0 | 0 |
+| Blender (YouTube : Blender) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCSMOQeBJ2RAnuFungnQ… | 0 | 0 |
+| Creator Insider (YouTube : Creator Insider) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9… | 0 | 0 |
+| Google (YouTube : Google) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCK8sQmJBp8GCxrOtXWB… | 0 | 0 |
+| Meta AI (YouTube : AI at Meta) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC5qxlwEKM7-5YZudb24… | 0 | 0 |
+| NVIDIA (YouTube : NVIDIA) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd… | 0 | 0 |
+| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 2 |
+| Hugging Face (YouTube : Hugging Face) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFo… | 0 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
-| Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
+| Microsoft Developer (YouTube : Microsoft Developer) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsMica-v34Irf9KVTh6… | 0 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
-| Claude (YouTube : Claude) | OK | 15 | 0 |
-| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
-| Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
-| How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
-| Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
-| Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
-| GDC (YouTube : GDC) | OK | 15 | 0 |
-| YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
+| Claude (YouTube : Claude) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAog… | 0 | 0 |
+| ComfyUI (Comfy Org) (YouTube : ComfyUI) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsOXR1n2MR15vuK2htE… | 0 | 0 |
+| Two Minute Papers (YouTube : Two Minute Papers) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8n… | 0 | 0 |
+| How To Market A Game (YouTube : How To Market A Game) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCkPTbfinNHrbgAOfmfd… | 0 | 0 |
+| Blender Studio (YouTube : Blender Studio) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCz75RVbH8q2jdBJ4Snw… | 0 | 0 |
+| Blackmagic Design (YouTube : Blackmagic Design) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCufB8sMVyP9JEScMjLz… | 0 | 0 |
+| GDC (YouTube : GDC) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC0JB7TSe49lg56u6qH8… | 0 | 0 |
+| YouTube Creators (YouTube : @youtubecreators) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCkRfArvrzheW2E7b6SV… | 0 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 1 |
+| itch.io - jams à venir | ERREUR : 429 Client Error: Too Many Requests for url: https://itch.io/jams/upcoming | 0 | 0 |

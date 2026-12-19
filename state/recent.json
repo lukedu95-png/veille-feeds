@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - blog",
-  "date": "2026-12-17",
-  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-  "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-  "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping…",
-  "at": "2026-12-18T01:43:09.875637+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-18",
-  "title": "Corrected VS Code agent counts in Copilot usage metrics",
-  "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-  "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed.…",
-  "at": "2026-12-18T01:43:09.875637+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub - changelog",
-  "date": "2026-12-18",
-  "title": "GitHub Copilot app versions now available in the usage metrics API",
-  "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-  "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now avail…",
-  "at": "2026-12-18T01:43:09.875637+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-18",
-  "title": "Quoting Gilad Edelman",
-  "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-  "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and…",
-  "at": "2026-12-18T01:43:09.875637+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-18",
-  "title": "What’s new for ChatGPT plugin developers",
-  "link": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-  "summary": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishin…",
-  "at": "2026-12-18T01:43:09.875637+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -768,5 +718,35 @@
   "link": "https://itch.io/jam/seasonal-rpg-game-jam-2-winter-2026",
   "summary": "Hosted by artistotel Starts in 2026-12-20T23:00:28Z · Lasts 90 days 40 joined",
   "at": "2026-12-19T01:38:41.304946+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-19",
+  "title": "Expanding our safeguards on AI research",
+  "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 306 # Comments…",
+  "at": "2026-12-19T06:07:44.808122+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-19",
+  "title": "How to Turn a 6G Network Into a Radar",
+  "link": "https://www.youtube.com/watch?v=pSNkVMTdRcU",
+  "summary": "NVIDIA Aerial Sense brings integrated sensing and communication (ISAC) to cellular networks, enabling real-time target detection and tracking alongside connect…",
+  "at": "2026-12-19T06:07:44.808122+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
+  "date": "2026-12-19",
+  "title": "How to Build 6G Applications That Use RAN Data in Real Time",
+  "link": "https://www.youtube.com/watch?v=HL_wsCUk0Zg",
+  "summary": "NVIDIA Aerial enables dApps to access real-time RAN data for AI inference, sensing, and network control. Explore the architecture with NVIDIA, Nokia, and DeepS…",
+  "at": "2026-12-19T06:07:44.808122+00:00"
  }
 ]
