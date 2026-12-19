@@ -818,5 +818,95 @@
   "link": "https://www.youtube.com/shorts/EwzbLgHGjj8",
   "summary": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartm…",
   "at": "2026-12-19T19:46:56.154758+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-19",
+  "title": "Would you like chronological and other sorting options for DirAccess.get_files, and can this be implemented?",
+  "link": "https://forum.godotengine.org/t/would-you-like-chronological-and-other-sorting-options-for-diraccess-get-files-and-can-this-be-implemented/148863",
+  "summary": "I am working on a file sorter program, and had to implement the chronological sort manually. I would like this to be a function of get_files and get_files_at,…",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-19",
+  "title": "Blender 5.2.6 LTS and 4.5.18 LTS released",
+  "link": "https://www.blendernation.com/2026/12/19/blender-5-2-6-lts-and-4-5-18-lts-released/",
+  "summary": "The Blender Foundation released Blender 5.2.6 LTS and Blender 4.5.18 LTS. Both are maintenance updates with bug fixes only. Source",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-19",
+  "title": "rncbc.org updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux",
+  "link": "https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700",
+  "summary": "rncbc.org has announced the (northern) Early-Winter'26 releases of Qtractor version 1.7.1 , and the Vee One Suite version 1.5.3 of old-school software instrume…",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-19",
+  "title": "Quoting Maciej Cegłowski",
+  "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+  "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrot…",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-19",
+  "title": "Everything new in Claude this month",
+  "link": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+  "summary": "Make your own Home Screen widgets, turn an artifact into a desktop app, and give Claude Code a new look. Here's everything new in Claude since the last roundup…",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Gift Jam 2026",
+  "link": "https://itch.io/jam/gift-jam-2026",
+  "summary": "Hosted by Ludipe Starts in 2026-12-20T23:00:00Z · Lasts 16 days 39 joined Featured",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Defold + GameMaker Jam",
+  "link": "https://itch.io/jam/defold-gamemaker-jam",
+  "summary": "Hosted by paweljarosz , GameMaker Starts in 2027-01-18T12:00:00Z · Lasts 13 days 38 joined Ranked Featured",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Gamevision 2027.1",
+  "link": "https://itch.io/jam/gamevision-20271-",
+  "summary": "Hosted by Man Studio™ Starts in 2027-01-01T18:00:00Z · Lasts 8 days 36 joined Ranked View results",
+  "at": "2026-12-19T22:18:21.317002+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "View results",
+  "link": "https://itch.io/jam/gamevision-20271-/results",
+  "summary": "Next Page 1 of 6 itch.io on Twitter",
+  "at": "2026-12-19T22:18:21.317002+00:00"
  }
 ]
