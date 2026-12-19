@@ -4,46 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-18",
-  "title": "Multiplayer Not working",
-  "link": "https://forum.godotengine.org/t/multiplayer-not-working/148794",
-  "summary": "(topic deleted by author) 1 post - 1 participant Read full topic",
-  "at": "2026-12-18T06:29:42.476022+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-18",
-  "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-  "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how…",
-  "at": "2026-12-18T06:29:42.476022+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-18",
-  "title": "Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte",
-  "link": "https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/",
-  "summary": "Mistral se relance dans la course aux modèles d’IA à poids ouverts avec deux nouveautés : Mistral 5 Nano et surtout Mistral 5 Flash, présenté comme l’équivalen…",
-  "at": "2026-12-18T06:29:42.476022+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Winter Flowjam 2027: Win a Steam Gift Card",
-  "link": "https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card",
-  "summary": "Hosted by grazer , Samuel Tomé Starts in 2026-12-28T17:00:00Z · Lasts 14 days 38 joined Ranked",
-  "at": "2026-12-18T06:29:42.476022+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-18",
   "title": "40 Low-Poly Furniture Assets | Build Your Game World 🏠",
   "link": "https://forum.godotengine.org/t/40-low-poly-furniture-assets-build-your-game-world/148799",
   "summary": "Build your game world, one piece at a time! Bring your virtual environments to life with the FLIBIXIL Stylized Furniture Pack. 40 low-poly 3D furniture models…",
@@ -778,5 +738,25 @@
   "link": "https://itch.io/jam/gamedevs-against-cancer-2027-01-january",
   "summary": "Hosted by MackMakesGames Starts in 2027-01-01T16:00:00Z · Lasts 31 days 35 joined Next Page 1 of 6",
   "at": "2026-12-19T08:13:47.524295+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-19",
+  "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+  "link": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+  "summary": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démiss…",
+  "at": "2026-12-19T09:37:00.586546+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-19",
+  "title": "Rachat de SFR : engagements signés, y compris avec les syndicats",
+  "link": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
+  "summary": "Une nouvelle étape importante est franchie dans la vente de SFR (2e opérateur français) avec la signature de deux accords. Le premier engageant avec Bouygues T…",
+  "at": "2026-12-19T09:37:00.586546+00:00"
  }
 ]
