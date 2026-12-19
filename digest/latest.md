@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-19 06:07 UTC (collecté sur les dernières 26 h)
-75 nouveaux éléments · 53/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-19 08:13 UTC (collecté sur les dernières 26 h)
+78 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Winter Flowjam 2027: Win a Steam Gift Card** — Hosted by grazer , Samuel Tomé Starts in 2026-12-28T17:00:00Z · Lasts 14 days 38 joined Ranked <https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card>
@@ -7,6 +7,8 @@
 - [fait] itch.io - jams à venir · ? · **Christmas of Horrors Jam** — Hosted by Figerox Studios Starts in 2026-12-18T22:30:00Z · Lasts 2 days 46 joined Ranked <https://itch.io/jam/christmasofhorrorsjam>
 - [fait] itch.io - jams à venir · ? · **Weekly AI Game Jam #6** — Hosted by Milchinien , miwale Games Submission closes in 2026-12-23T17:00:00Z 46 joined 3 submissions <https://itch.io/jam/miwale-weekly-ai-game-jam-6>
 - [fait] itch.io - jams à venir · ? · **Seasonal RPG Game Jam #2 - Winter 2026** — Hosted by artistotel Starts in 2026-12-20T23:00:28Z · Lasts 90 days 40 joined <https://itch.io/jam/seasonal-rpg-game-jam-2-winter-2026>
+- [fait] itch.io - jams à venir · ? · **Frostbyte Jam #2** — Hosted by Bytecraft Games Starts in 2026-12-19T17:00:00Z · Lasts 21 days 38 joined Ranked <https://itch.io/jam/frostbyte-jam-2>
+- [fait] itch.io - jams à venir · ? · **Gamedevs Against Cancer — January 2027** — Hosted by MackMakesGames Starts in 2027-01-01T16:00:00Z · Lasts 31 days 35 joined Next Page 1 of 6 <https://itch.io/jam/gamedevs-against-cancer-2027-01-january>
 - [fait] itch.io - blog · 2026-12-18 · **The itch.io Winter Sale 2026 is live!** — The itch.io Winter Sale 2026 is live! It runs until Tuesday, January 5th at 10:00 AM PT , so you have the whole holiday season to look through it. There are ov… <https://itch.io/blog/1864933/the-itchio-winter-sale-2026-is-live>
 
 ## Jeu indé / marché
@@ -55,6 +57,7 @@
 - [fait] 80 Level · 2026-12-18 · **Princess Mononoke-Inspired Forest Spirit Made in Houdini & Karma** — Loïc Frimat talked to us about creating the Soul of the Forest project for the CG Lounge challenge, discussing how he built a stag-like creature out of branche… <https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-19 · **ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même** — OpenAI a dévoilé ce 18 décembre GPT-Live-1.2, un nouveau modèle d’intelligence artificielle capable de traiter simultanément le son et la vidéo. De quoi permet… <https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html>
 - [fait] The Verge - IA · 2026-12-18 · **Meta’s massive AI data center is putting Congress’ new permitting law to the test** — To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how… <https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law>
 - [fait] Next.ink · 2026-12-18 · **Avec NemoChonks, Mistral veut rivaliser avec les champions chinois de l’IA ouverte** — Mistral se relance dans la course aux modèles d’IA à poids ouverts avec deux nouveautés : Mistral 5 Nano et surtout Mistral 5 Flash, présenté comme l’équivalen… <https://next.ink/274692/avec-nemochonks-mistral-veut-rivaliser-avec-les-champions-chinois-de-lia-ouverte/>
 - [fait] Next.ink · 2026-12-18 · **Nintendo ne veut plus de n’importe quoi dans son eShop** — Quiconque s’étant déjà rendu sur l’eShop ces derniers temps a pu se rendre compte à quel point la boutique de Nintendo est infestée de jeux d’une qualité très… <https://next.ink/274688/nintendo-ne-veut-plus-de-nimporte-quoi-dans-son-eshop/>
