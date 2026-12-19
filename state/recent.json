@@ -2,66 +2,6 @@
  {
   "cat": "Opportunités IA",
   "kind": "fait",
-  "src": "Hugging Face - blog",
-  "date": "2026-12-17",
-  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-  "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-  "summary": "",
-  "at": "2026-12-17T22:53:41.198573+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-17",
-  "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-  "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-  "summary": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presente…",
-  "at": "2026-12-17T22:53:41.198573+00:00"
- },
- {
-  "cat": "Méthodes prouvées",
-  "kind": "fait",
-  "src": "Retrieval Practice",
-  "date": "2026-12-17",
-  "title": "Three recommended resources to empower your teaching",
-  "link": "https://www.retrievalpractice.org/strategies/who-do-you-learn-from",
-  "summary": "Here’s a question I received from a teacher during one of my recent webinars: Who do you learn from? I’d like to share three recommended resources that I have…",
-  "at": "2026-12-17T22:53:41.198573+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-17",
-  "title": "Keep the day moving | with ChatGPT",
-  "link": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-  "summary": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
-  "at": "2026-12-17T22:53:41.198573+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-17",
-  "title": "Make a thought a thing | with ChatGPT",
-  "link": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-  "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
-  "at": "2026-12-17T22:53:41.198573+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-17",
-  "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-  "link": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-  "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on…",
-  "at": "2026-12-17T22:53:41.198573+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
   "src": "GitHub - blog",
   "date": "2026-12-17",
   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -778,5 +718,55 @@
   "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of…",
   "at": "2026-12-18T22:53:12.216348+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-18",
+  "title": "How to detect which button was pressed",
+  "link": "https://forum.godotengine.org/t/how-to-detect-which-button-was-pressed/148830",
+  "summary": "Godot Version 4.6 Question So I am randomizing the buttons in my game. Each button’s text is in an array, and what I want to do is use a fore loop to detect wh…",
+  "at": "2026-12-19T01:38:41.304946+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - blog",
+  "date": "2026-12-18",
+  "title": "The itch.io Winter Sale 2026 is live!",
+  "link": "https://itch.io/blog/1864933/the-itchio-winter-sale-2026-is-live",
+  "summary": "The itch.io Winter Sale 2026 is live! It runs until Tuesday, January 5th at 10:00 AM PT , so you have the whole holiday season to look through it. There are ov…",
+  "at": "2026-12-19T01:38:41.304946+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-18",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Op…",
+  "at": "2026-12-19T01:38:41.304946+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-18",
+  "title": "What’s new with GPT-6.3 Astra?",
+  "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+  "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and…",
+  "at": "2026-12-19T01:38:41.304946+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Seasonal RPG Game Jam #2 - Winter 2026",
+  "link": "https://itch.io/jam/seasonal-rpg-game-jam-2-winter-2026",
+  "summary": "Hosted by artistotel Starts in 2026-12-20T23:00:28Z · Lasts 90 days 40 joined",
+  "at": "2026-12-19T01:38:41.304946+00:00"
  }
 ]

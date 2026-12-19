@@ -1,11 +1,13 @@
-# Digest veille — 2026-12-18 22:53 UTC (collecté sur les dernières 26 h)
-78 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-19 01:38 UTC (collecté sur les dernières 26 h)
+77 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Winter Flowjam 2027: Win a Steam Gift Card** — Hosted by grazer , Samuel Tomé Starts in 2026-12-28T17:00:00Z · Lasts 14 days 38 joined Ranked <https://itch.io/jam/winter-flowjam-2027-win-a-steam-gift-card>
 - [fait] itch.io - jams à venir · ? · **Keep It Super Simple Jam** — Hosted by IndigoDoyle Starts in 2026-12-21T14:00:00Z · Lasts 13 days 38 joined Next Page 1 of 6 <https://itch.io/jam/k-i-s-s>
 - [fait] itch.io - jams à venir · ? · **Christmas of Horrors Jam** — Hosted by Figerox Studios Starts in 2026-12-18T22:30:00Z · Lasts 2 days 46 joined Ranked <https://itch.io/jam/christmasofhorrorsjam>
 - [fait] itch.io - jams à venir · ? · **Weekly AI Game Jam #6** — Hosted by Milchinien , miwale Games Submission closes in 2026-12-23T17:00:00Z 46 joined 3 submissions <https://itch.io/jam/miwale-weekly-ai-game-jam-6>
+- [fait] itch.io - jams à venir · ? · **Seasonal RPG Game Jam #2 - Winter 2026** — Hosted by artistotel Starts in 2026-12-20T23:00:28Z · Lasts 90 days 40 joined <https://itch.io/jam/seasonal-rpg-game-jam-2-winter-2026>
+- [fait] itch.io - blog · 2026-12-18 · **The itch.io Winter Sale 2026 is live!** — The itch.io Winter Sale 2026 is live! It runs until Tuesday, January 5th at 10:00 AM PT , so you have the whole holiday season to look through it. There are ov… <https://itch.io/blog/1864933/the-itchio-winter-sale-2026-is-live>
 
 ## Jeu indé / marché
 - [fait] GamesIndustry.biz · 2026-12-18 · **GTA 6 still accounts for 55% of players' gaming time three weeks after launch, according to new data** — Grand Theft Auto 6 still accounted for 55% of its players' total gaming time three weeks post-launch, even as overall hours fell 39% and rival titles recovered… <https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data>
@@ -26,9 +28,6 @@
 - [fait] Rekkerd.org · 2026-12-18 · **FREE: MS Widener 2.0 mid/side stereo widener plugin by ModulTone** — ModulTone has recently updated its free mid/side stereo widener plugin for Windows and macOS (VST3/AU). Version 2.0 of MS Widener comes with a new user interfa… <https://rekkerd.org/free-ms-widener-2-0-mid-side-stereo-widener-plugin-by-modultone/>
 - [fait] Bedroom Producers Blog · 2026-12-18 · **Get Universal Audio’s $99 Topline Vocal Tune for FREE through December 31** — You can get Topline Vocal Tune, Universal Audio’s $99 real-time pitch-correction plugin, for free through December 31. It’s that time of year when we’ve come t… <https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/>
 
-## Méthodes prouvées
-- [fait] Retrieval Practice · 2026-12-17 · **Three recommended resources to empower your teaching** — Here’s a question I received from a teacher during one of my recent webinars: Who do you learn from? I’d like to share three recommended resources that I have… <https://www.retrievalpractice.org/strategies/who-do-you-learn-from>
-
 ## Opportunités IA
 - [fait] GitHub - changelog · 2026-12-18 · **Corrected VS Code agent counts in Copilot usage metrics** — We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed.… <https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/>
 - [fait] GitHub - changelog · 2026-12-18 · **GitHub Copilot app versions now available in the usage metrics API** — You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now avail… <https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/>
@@ -48,11 +47,7 @@
 - [fait] GitHub (YouTube : GitHub) · 2026-12-18 · **Inside GitHub Copilot Memory and Dreaming: how Copilot curates context** — Tired of repeating your coding preferences and repository conventions every time you start a new session? Andrea Griffiths sits down with Meera Haridasa, Senio… <https://www.youtube.com/watch?v=rPeyJ_l7L3k>
 - [fait] Microsoft Developer (YouTube : Microsoft Developer) · 2026-12-18 · **GPT-6.3 Astra Goes GA, .NET Introduces IDecisionClient & Azure Storage Updates** — This week on The Upload: GPT-6.3 Astra is generally available in Microsoft Foundry, .NET adds an experimental API for AI decisions, Azure updates Blob Storage… <https://www.youtube.com/shorts/GiLHRIUOAzk>
 - [fait] Claude (YouTube : Claude) · 2026-12-18 · **Running agents across Uber** — Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few sma… <https://www.youtube.com/watch?v=H7RaHot-U7s>
-- [fait] Hugging Face - blog · 2026-12-17 · **Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents** —  <https://huggingface.co/blog/nvidia/nemotron-decide-handoff>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-17 · **Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)** — Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presente… <https://simonwillison.net/2026/Dec/17/datasette-paper/>
-- [fait] OpenAI (YouTube : OpenAI) · 2026-12-17 · **Keep the day moving | with ChatGPT** — ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat. <https://www.youtube.com/watch?v=G0-g_luTZMc>
-- [fait] OpenAI (YouTube : OpenAI) · 2026-12-17 · **Make a thought a thing | with ChatGPT** — Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real. <https://www.youtube.com/watch?v=ag_WUtb08j8>
-- [fait] OpenAI (YouTube : OpenAI) · 2026-12-17 · **Closing Day | Make a Day Do Anything with ChatGPT** — When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on… <https://www.youtube.com/watch?v=vLfgtS5Kr7U>
+- [fait] OpenAI (YouTube : OpenAI) · 2026-12-18 · **What’s new with GPT-6.3 Astra?** — GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and… <https://www.youtube.com/watch?v=2Lx_Bgd7ILo>
 - [fait] GitHub - blog · 2026-12-17 · **How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day** — Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping… <https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/>
 
 ## Outils gratuits
@@ -81,6 +76,7 @@
 - [fait] Next.ink · 2026-12-18 · **☕️ Le magazine Newsweek attaque en justice OpenAI pour violation du copyright** — Encore une action en justice contre OpenAI concernant la violation du copyright. De nombreuses plaintes (ici, là ou encore ici) ont déjà été déposées contre di… <https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/>
 - [fait] Ars Technica · 2026-12-18 · **Mom sues Google, says Gemini urged teen daughter to run away** — Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.” <https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/>
 - [fait] The Verge - IA · 2026-12-18 · **FTC and DOJ say that reverse acquihires need to go through antitrust review** — Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of… <https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust>
+- [fait] The Verge - IA · 2026-12-18 · **ChatGPT’s Skydive voice control is now on Windows** — OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Op… <https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control>
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-12-18 · **Multiplayer Not working** — (topic deleted by author) 1 post - 1 participant Read full topic <https://forum.godotengine.org/t/multiplayer-not-working/148794>
@@ -90,6 +86,7 @@
 - [avis] Forum Godot (top jour) · 2026-12-18 · **`get_line_count` returns wrong value** — Godot Version v4.7.2.stable.official [ed1daf0bf] Question I have my own custom label class which automatically adjusts properties like offset, minimum size, et… <https://forum.godotengine.org/t/get-line-count-returns-wrong-value/148815>
 - [avis] Forum Godot (top jour) · 2026-12-18 · **Resource Enums being Overwritten** — Godot Version 4.6.2 Question So I’m creating a simple scene with three different types of dice. A D4, D6, D8. There is a resource script set up that looks a li… <https://forum.godotengine.org/t/resource-enums-being-overwritten/148804>
 - [fait] ComfyUI - blog · 2026-12-18 · **Turbocharge creation on Comfy Cloud with concurrent runs** — Run up to 25 jobs at the same time, depending on your plan limits <https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud>
+- [avis] Forum Godot (top jour) · 2026-12-18 · **How to detect which button was pressed** — Godot Version 4.6 Question So I am randomizing the buttons in my game. Each button’s text is in an array, and what I want to do is use a fore loop to detect wh… <https://forum.godotengine.org/t/how-to-detect-which-button-was-pressed/148830>
 
 ## YouTube
 - [fait] Creator Insider (YouTube : Creator Insider) · 2026-12-18 · **New! Video channel banners, collabs on channel pages, dynamic thumbnails, posts on TV, and more!** — This week on YouTube: Slient, looping video channel banners, collabs on channel page tabs, dynamic thumbnails rolling out globally, and image posts on TV. Plus… <https://www.youtube.com/watch?v=CPsqCjjG47o>
