@@ -1,185 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-12-19",
-  "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-  "link": "https://github.com/the-shop/mitnc",
-  "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 986 # Comments: 277",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-19",
-  "title": "Array of 2 or Vector2?",
-  "link": "https://forum.godotengine.org/t/array-of-2-or-vector2/148835",
-  "summary": "Godot Version Any Question Simple question, out of curiosity. What is better/cheaper/most efficient: an array of two numbers or a Vector2? var some_variable: A…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-19",
-  "title": "My first ever finished godot game",
-  "link": "https://forum.godotengine.org/t/my-first-ever-finished-godot-game/148834",
-  "summary": "Hello, you know me probably, i’m somewhat active on godot’s forum and like to discuss but today i wanted to show you my first truly finished game, it is small…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-19",
-  "title": "Blackfield Demo is out now!",
-  "link": "https://forum.godotengine.org/t/blackfield-demo-is-out-now/148841",
-  "summary": "Hyped to finally share the first game I’ve spent around 3 years building solo. The demo is out now! Huge thanks to the playtesters from the community! Enjoy —…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-19",
-  "title": "Jet Engine Test – Made in Blender",
-  "link": "https://www.blendernation.com/2026/12/19/jet-engine-test-made-in-blender/",
-  "summary": "DemNikoArt made a short animation of a jet engine test to see if his new jet engine rig holds up in a real animation scenario. A breakdown video shows how it c…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-19",
-  "title": "Fall and Break Objects: a beginner fracture tutorial for Blender",
-  "link": "https://www.blendernation.com/2026/12/19/fall-and-break-objects-a-beginner-fracture-tutorial-for-blender/",
-  "summary": "PIXXO 3D shows beginners how to smash an object in Blender, with a neat trick so it doesn’t look broken before it hits the ground. He fractures a watertight Su…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-19",
-  "title": "HoRNet Releases Natural Piano - Physically Modelled Piano Instrument",
-  "link": "https://www.kvraudio.com/news/hornet-releases-natural-piano---physically-modelled-piano-instrument-70699?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70699",
-  "summary": "HoRNet has released Natural Piano , a virtual piano instrument that generates its sound with a real-time physical model rather than playing back recorded piano…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-19",
-  "title": "The 8 best FREE reverb plugins of 2026",
-  "link": "https://bedroomproducersblog.com/2026/12/19/free-reverbs-2026/",
-  "summary": "2026 was an unusually busy year for plugins overall, but I think we’re especially spoiled when it comes to free reverb plugins. We got major updates to two fre…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-19",
-  "title": "Mad Filter 2 adds a step sequencer and goes FREE for Christmas",
-  "link": "https://bedroomproducersblog.com/2026/12/19/mad-filter-2-free/",
-  "summary": "The new step sequencer in Mad Filter 2 lets you turn a sustained chord into a rhythmic pattern with different types of filter modulation. Rast Sound is giving…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-19",
-  "title": "The year AI got better, and the backlash got worse",
-  "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-  "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-19",
-  "title": "Of course AI can’t make GTA VI",
-  "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-  "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the big…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-19",
-  "title": "Our favorite Installer things of 2026",
-  "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-  "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-19",
-  "title": "Appel au boycott du mathématicien d’Anthropic, 2,3 millions d’hypothèses en biologie à vérifier, course au « Soleil artificiel » – le récap’ sciences de la sem…",
-  "link": "https://www.numerama.com/sciences/2404365-appel-au-boycott-du-mathematicien-danthropic-23-millions-dhypotheses-en-biologie-a-verifier-course-au-soleil-artificiel-le-recap-sciences-de-la-semaine.html",
-  "summary": "Plus de 300 signataires appellent au boycott des travaux du mathématicien Levent Alpöge, membre d'Anthropic. Anthropic, justement, propose jusqu’à 100 millions…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-19",
-  "title": "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa…",
-  "link": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html",
-  "summary": "Trois actualités à retenir cette semaine dans le cyberespace, des agents IA offensifs détournés de leur attaque par un jeu de donjon piégé, un chercheur qui a…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-19",
-  "title": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
-  "link": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
-  "summary": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Dep…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-19",
-  "title": "Flock : au pied l’IA !",
-  "link": "https://next.ink/274925/flock-au-pied-lia/",
-  "summary": "Amodei ne manque pas de mordant pour vendre sa portée de modèles, même si tout le monde s’inquiète encore et toujours que la marmaille numérique un tantinet jo…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-19",
-  "title": "GPT-6.3 Astra for Developers",
-  "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-  "summary": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s f…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-19",
-  "title": "What would you build inside ChatGPT in one day?",
-  "link": "https://www.youtube.com/shorts/EwzbLgHGjj8",
-  "summary": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartm…",
-  "at": "2026-12-19T19:46:56.154758+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -458,5 +278,15 @@
   "link": "https://itch.io/jam/beginners-jam-winter-2026",
   "summary": "Hosted by Vatredox Starts in 2026-12-26T16:00:00Z · Lasts 8 days 43 joined Ranked",
   "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-20",
+  "title": "[Devlog #01] Rendering an 8K 2,787-Province Grand Strategy Map in Godot 4.8 Forward+ (16-bit ID Map + Dual 1D LUTs)",
+  "link": "https://forum.godotengine.org/t/devlog-01-rendering-an-8k-2-787-province-grand-strategy-map-in-godot-4-8-forward-16-bit-id-map-dual-1d-luts/148909",
+  "summary": "Hi everyone! I’m sharing an engineering breakdown of Shanhe Atlas, a global grand strategy map foundation built on Godot 4.8-stable (Vulkan Forward+). One of t…",
+  "at": "2026-12-20T22:33:22.824452+00:00"
  }
 ]
