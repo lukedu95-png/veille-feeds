@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-19",
-  "title": "ChatGPT peut désormais écouter, parler et voir en même temps : avec GPT-Live-1.2, il analyse ce que vous filmez en temps réel et intervient de lui-même",
-  "link": "https://www.numerama.com/tech/2404857-chatgpt-peut-desormais-ecouter-parler-et-voir-en-meme-temps-avec-gpt-live-1-2-il-analyse-ce-que-vous-filmez-en-temps-reel-et-intervient-de-lui-meme.html",
-  "summary": "OpenAI a dévoilé ce 18 décembre GPT-Live-1.2, un nouveau modèle d’intelligence artificielle capable de traiter simultanément le son et la vidéo. De quoi permet…",
-  "at": "2026-12-19T08:13:47.524295+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Frostbyte Jam #2",
-  "link": "https://itch.io/jam/frostbyte-jam-2",
-  "summary": "Hosted by Bytecraft Games Starts in 2026-12-19T17:00:00Z · Lasts 21 days 38 joined Ranked",
-  "at": "2026-12-19T08:13:47.524295+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Gamedevs Against Cancer — January 2027",
-  "link": "https://itch.io/jam/gamedevs-against-cancer-2027-01-january",
-  "summary": "Hosted by MackMakesGames Starts in 2027-01-01T16:00:00Z · Lasts 31 days 35 joined Next Page 1 of 6",
-  "at": "2026-12-19T08:13:47.524295+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-19",
-  "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
-  "link": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
-  "summary": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démiss…",
-  "at": "2026-12-19T09:37:00.586546+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-19",
-  "title": "Rachat de SFR : engagements signés, y compris avec les syndicats",
-  "link": "https://next.ink/274965/rachat-de-sfr-engagements-signes-y-compris-avec-les-syndicats/",
-  "summary": "Une nouvelle étape importante est franchie dans la vente de SFR (2e opérateur français) avec la signature de deux accords. Le premier engageant avec Bouygues T…",
-  "at": "2026-12-19T09:37:00.586546+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -358,5 +308,155 @@
   "link": "https://forum.godotengine.org/t/how-to-change-the-wait-time-timer-from-another-script/148876",
   "summary": "Godot Version 4.6 Question So I want to be able to increase the amount of bullets a player shoots in my game. When I put in this code, I get “Invalid access to…",
   "at": "2026-12-20T06:12:15.506731+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-20",
+  "title": "Show HN: A web browser for going down rabbit holes",
+  "link": "https://news.ycombinator.com/item?id=50975131",
+  "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to brows…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-20",
+  "title": "How to keep naming consistent in a project",
+  "link": "https://forum.godotengine.org/t/how-to-keep-naming-consistent-in-a-project/148903",
+  "summary": "Godot Version 4.x Question How do people keep the names of their methods coherent and simple? I often find myself going back and renaming assets and folders va…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-20",
+  "title": "Converting a polygon2D to an image",
+  "link": "https://forum.godotengine.org/t/converting-a-polygon2d-to-an-image/148884",
+  "summary": "Godot Version 4.7 Question Is it possible to convert a polygon2D or any PackedVector2Array to an image format, or anything closer to raster or pixel by pixel f…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-20",
+  "title": "Tale of Zero and Zora needs help",
+  "link": "https://forum.godotengine.org/t/tale-of-zero-and-zora-needs-help/148888",
+  "summary": "Heyy!! (I don’t know where my previous request went, sorry about that-) Like previously said, my little silly game called “Tale of Zero and Zora” needs a music…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-20",
+  "title": "Blenda 4D 1.0 Released: Free Motion Design Add-on Adds Particles, Dynamics and Volumes",
+  "link": "https://www.blendernation.com/2026/12/20/blenda-4d-1-0-released-free-motion-design-add-on-adds-particles-dynamics-and-volumes/",
+  "summary": "Blenda 4D 1.0 is out: a free, open-source add-on that gives Blender 5.2 and later a motion design layout and workflow. This is its biggest update since the fir…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-20",
+  "title": "Synauro releases GigaSynth for Windows, macOS and Linux (VST3, AU & CLAP)",
+  "link": "https://www.kvraudio.com/news/synauro-releases-gigasynth-for-windows-macos-and-linux-vst3-au-and-clap-70716?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70716",
+  "summary": "Synauro has released GigaSynth , a virtual analog synthesizer for Windows, macOS and Linux. Its core idea: from exact to alive. A single control, Alive on the…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-20",
+  "title": "Jaws Sound releases macOS versions of eight plug-ins",
+  "link": "https://www.kvraudio.com/news/jaws-sound-releases-macos-versions-of-eight-plug-ins-70718?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70718",
+  "summary": "Jaws Sound has released macOS versions of eight plug-ins for vocal processing, dynamics, stereo mixing and tempo calculations. The release adds AU, VST3 and AA…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-20",
+  "title": "Another chance to get Mastering The Mix’s £59 BASSROOM EQ for FREE",
+  "link": "https://bedroomproducersblog.com/2026/12/20/mastering-the-mix-bassroom-free-2/",
+  "summary": "Mastering The Mix’s £59 low-end EQ plugin, BASSROOM, is free again. To claim the plugin during the October giveaway, you had to trigger a pop-up on the REFEREN…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-20",
+  "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+  "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for d…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-20",
+  "title": "Scènes post-génerique d’Avengers Doomsday, premiers retours sur la série Harry Potter, le recap Pop Culture de la semaine",
+  "link": "https://www.numerama.com/pop-culture/2404641-scenes-post-generique-davengers-doomsday-premiers-retours-sur-la-serie-harry-potter-le-recap-pop-culture-de-la-semaine.html",
+  "summary": "Entre les révélations post-générique d’Avengers : Doomsday qui préparent déjà le terrain pour Secret Wars, les tout premiers retours dithyrambiques sur la séri…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-20",
+  "title": "« J’étais naïf, je pensais que ça allait prendre 10 jours » : cet étudiant niçois a gravé 180 DVD pour mettre à jour le GPS d’origine de sa Volvo de 2006",
+  "link": "https://www.numerama.com/tech/2404363-jetais-naif-je-pensais-que-ca-allait-prendre-dix-jours-cet-etudiant-francais-a-grave-180-dvd-pour-mettre-a-jour-le-gps-dorigine-de-sa-volvo-de-2006.html",
+  "summary": "Paul-Arthur Bracco voulait simplement pouvoir rallier Paris depuis Nice avec le GPS de sa Volvo de 2006. Plusieurs mois et 180 DVD gravés plus tard, cet étudia…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-20",
+  "title": "Mistral 5, widgets Claude et résolution de JEPA – le récap tech de la semaine",
+  "link": "https://www.numerama.com/tech/2404481-mistral-5-widgets-claude-et-resolution-de-jepa-le-recap-tech-de-la-semaine.html",
+  "summary": "Cette semaine, Mistral a lancé sa nouvelle génération Mistral 5 avec deux modèles, Nano et Flash, distribués via des fichiers torrent. Anthropic, de son côté,…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-20",
+  "title": "People, process, and GitHub: Eliminating 90% of enterprise AppSec risk",
+  "link": "https://www.youtube.com/watch?v=kTzVSauYdV8",
+  "summary": "Application security often gets underprioritized in large enterprises, letting legacy vulnerabilities pile up under delivery pressure and a rising tide of AI-d…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-20",
+  "title": "Two 20-year-olds are building robots to replant forests",
+  "link": "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q",
+  "summary": "In Portugal, Marta and Sebastião are working with Claude to build Trovador, a robot designed to climb hard-to-reach terrain and plant trees where forests have…",
+  "at": "2026-12-20T19:58:43.375783+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Beginner's Jam Winter 2026",
+  "link": "https://itch.io/jam/beginners-jam-winter-2026",
+  "summary": "Hosted by Vatredox Starts in 2026-12-26T16:00:00Z · Lasts 8 days 43 joined Ranked",
+  "at": "2026-12-20T19:58:43.375783+00:00"
  }
 ]
