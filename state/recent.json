@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-12-19",
-  "title": "Expanding our safeguards on AI research",
-  "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-  "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 306 # Comments…",
-  "at": "2026-12-19T06:07:44.808122+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-19",
-  "title": "How to Turn a 6G Network Into a Radar",
-  "link": "https://www.youtube.com/watch?v=pSNkVMTdRcU",
-  "summary": "NVIDIA Aerial Sense brings integrated sensing and communication (ISAC) to cellular networks, enabling real-time target detection and tracking alongside connect…",
-  "at": "2026-12-19T06:07:44.808122+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-19",
-  "title": "How to Build 6G Applications That Use RAN Data in Real Time",
-  "link": "https://www.youtube.com/watch?v=HL_wsCUk0Zg",
-  "summary": "NVIDIA Aerial enables dApps to access real-time RAN data for AI inference, sensing, and network control. Explore the architecture with NVIDIA, Nokia, and DeepS…",
-  "at": "2026-12-19T06:07:44.808122+00:00"
- },
- {
   "cat": "Rapport à l'IA",
   "kind": "fait",
   "src": "Numerama",

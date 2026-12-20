@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-20 06:12 UTC (collecté sur les dernières 26 h)
-39 nouveaux éléments · 64/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-20 08:29 UTC (collecté sur les dernières 26 h)
+36 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Frostbyte Jam #2** — Hosted by Bytecraft Games Starts in 2026-12-19T17:00:00Z · Lasts 21 days 38 joined Ranked <https://itch.io/jam/frostbyte-jam-2>
@@ -16,8 +16,6 @@
 - [fait] KVR - top stories · 2026-12-19 · **rncbc.org updates Qtractor to v1.7.1 and Vee One Suite to v1.5.3 for Linux** — rncbc.org has announced the (northern) Early-Winter'26 releases of Qtractor version 1.7.1 , and the Vee One Suite version 1.5.3 of old-school software instrume… <https://www.kvraudio.com/news/rncbc-org-updates-qtractor-to-v1-7-1-and-vee-one-suite-to-v1-5-3-for-linux-70700?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70700>
 
 ## Opportunités IA
-- [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-19 · **How to Turn a 6G Network Into a Radar** — NVIDIA Aerial Sense brings integrated sensing and communication (ISAC) to cellular networks, enabling real-time target detection and tracking alongside connect… <https://www.youtube.com/watch?v=pSNkVMTdRcU>
-- [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-19 · **How to Build 6G Applications That Use RAN Data in Real Time** — NVIDIA Aerial enables dApps to access real-time RAN data for AI inference, sensing, and network control. Explore the architecture with NVIDIA, Nokia, and DeepS… <https://www.youtube.com/watch?v=HL_wsCUk0Zg>
 - [fait] OpenAI (YouTube : OpenAI) · 2026-12-19 · **GPT-6.3 Astra for Developers** — Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s f… <https://www.youtube.com/watch?v=rULRmRt6UT0>
 - [fait] OpenAI (YouTube : OpenAI) · 2026-12-19 · **What would you build inside ChatGPT in one day?** — 82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartm… <https://www.youtube.com/shorts/EwzbLgHGjj8>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-19 · **Quoting Maciej Cegłowski** — There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrot… <https://simonwillison.net/2026/Dec/19/maciej-ceglowski/>
@@ -25,7 +23,6 @@
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-19 · **How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)** — How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of… <https://simonwillison.net/2026/Dec/19/datasette-io/>
 
 ## Outils gratuits
-- [avis] Hacker News - front page · 2026-12-19 · **Expanding our safeguards on AI research** — Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 306 # Comments… <https://www.anthropic.com/news/expanding-safeguards-ai-research>
 - [avis] Hacker News - front page · 2026-12-19 · **MIT + NO CLAUDE License (MITNC-1.0)** — Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 986 # Comments: 277 <https://github.com/the-shop/mitnc>
 - [fait] BlenderNation · 2026-12-19 · **Jet Engine Test – Made in Blender** — DemNikoArt made a short animation of a jet engine test to see if his new jet engine rig holds up in a real animation scenario. A breakdown video shows how it c… <https://www.blendernation.com/2026/12/19/jet-engine-test-made-in-blender/>
 - [fait] BlenderNation · 2026-12-19 · **Fall and Break Objects: a beginner fracture tutorial for Blender** — PIXXO 3D shows beginners how to smash an object in Blender, with a neat trick so it doesn’t look broken before it hits the ground. He fractures a watertight Su… <https://www.blendernation.com/2026/12/19/fall-and-break-objects-a-beginner-fracture-tutorial-for-blender/>
