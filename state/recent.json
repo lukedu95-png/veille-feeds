@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-18",
-  "title": "How to detect which button was pressed",
-  "link": "https://forum.godotengine.org/t/how-to-detect-which-button-was-pressed/148830",
-  "summary": "Godot Version 4.6 Question So I am randomizing the buttons in my game. Each button’s text is in an array, and what I want to do is use a fore loop to detect wh…",
-  "at": "2026-12-19T01:38:41.304946+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - blog",
-  "date": "2026-12-18",
-  "title": "The itch.io Winter Sale 2026 is live!",
-  "link": "https://itch.io/blog/1864933/the-itchio-winter-sale-2026-is-live",
-  "summary": "The itch.io Winter Sale 2026 is live! It runs until Tuesday, January 5th at 10:00 AM PT , so you have the whole holiday season to look through it. There are ov…",
-  "at": "2026-12-19T01:38:41.304946+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-18",
-  "title": "ChatGPT’s Skydive voice control is now on Windows",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-  "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Op…",
-  "at": "2026-12-19T01:38:41.304946+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-18",
-  "title": "What’s new with GPT-6.3 Astra?",
-  "link": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-  "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and…",
-  "at": "2026-12-19T01:38:41.304946+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Seasonal RPG Game Jam #2 - Winter 2026",
-  "link": "https://itch.io/jam/seasonal-rpg-game-jam-2-winter-2026",
-  "summary": "Hosted by artistotel Starts in 2026-12-20T23:00:28Z · Lasts 90 days 40 joined",
-  "at": "2026-12-19T01:38:41.304946+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -428,5 +378,15 @@
   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…",
   "at": "2026-12-20T01:24:18.844263+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-20",
+  "title": "How to change the wait_time timer from another script",
+  "link": "https://forum.godotengine.org/t/how-to-change-the-wait-time-timer-from-another-script/148876",
+  "summary": "Godot Version 4.6 Question So I want to be able to increase the amount of bullets a player shoots in my game. When I put in this code, I get “Invalid access to…",
+  "at": "2026-12-20T06:12:15.506731+00:00"
  }
 ]
