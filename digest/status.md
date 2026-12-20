@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-19 22:18 UTC
+Run : 2026-12-20 01:24 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,14 +12,14 @@ Run : 2026-12-19 22:18 UTC
 | OpenAI - news | OK | 1481 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 5 | 0 |
-| Forum Godot (top jour) | OK | 13 | 1 |
-| BlenderNation | OK | 10 | 1 |
+| Hacker News - front page | OK | 6 | 1 |
+| Forum Godot (top jour) | OK | 12 | 1 |
+| BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
-| KVR - top stories | OK | 30 | 1 |
+| KVR - top stories | OK | 30 | 0 |
 | KVR - instruments | OK | 30 | 0 |
 | KVR - effets | OK | 30 | 0 |
 | Hugging Face - blog | OK | 100 | 0 |
@@ -64,7 +64,7 @@ Run : 2026-12-19 22:18 UTC
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
-| Claude (YouTube : Claude) | OK | 15 | 1 |
+| Claude (YouTube : Claude) | OK | 15 | 0 |
 | ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
 | Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-19 22:18 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 52 | 4 |
+| itch.io - jams à venir | OK | 52 | 0 |
