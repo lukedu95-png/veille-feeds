@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-20 08:29 UTC
+Run : 2026-12-20 09:43 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Run : 2026-12-20 08:29 UTC
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
 | Bedroom Producers Blog | OK | 16 | 0 |
-| Rekkerd.org | OK | 100 | 0 |
+| Rekkerd.org | ERREUR : HTTPSConnectionPool(host='rekkerd.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError… | 0 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
 | Numerama | OK | 15 | 0 |

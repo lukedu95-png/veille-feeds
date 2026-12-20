@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-20 08:29 UTC (collecté sur les dernières 26 h)
-36 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-20 09:43 UTC (collecté sur les dernières 26 h)
+36 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Frostbyte Jam #2** — Hosted by Bytecraft Games Starts in 2026-12-19T17:00:00Z · Lasts 21 days 38 joined Ranked <https://itch.io/jam/frostbyte-jam-2>
