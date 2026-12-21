@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-20 22:33 UTC
+Run : 2026-12-21 01:31 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-20 22:33 UTC
 | OpenAI - news | OK | 1481 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 5 | 0 |
-| Forum Godot (top jour) | OK | 9 | 1 |
+| Hacker News - front page | OK | 7 | 0 |
+| Forum Godot (top jour) | OK | 13 | 3 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -28,7 +28,7 @@ Run : 2026-12-20 22:33 UTC
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-20 22:33 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 0 |
+| itch.io - jams à venir | OK | 52 | 1 |
