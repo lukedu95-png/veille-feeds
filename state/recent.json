@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-12-19",
-  "title": "Don't pay Claude API rates",
-  "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-  "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 332 # Comments:…",
-  "at": "2026-12-20T01:24:18.844263+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-19",
-  "title": "CharacterBody3D.apply_floor_snap() seems to ignore SeparationRayShape3D",
-  "link": "https://forum.godotengine.org/t/characterbody3d-apply-floor-snap-seems-to-ignore-separationrayshape3d/148866",
-  "summary": "Godot Version 4.7 Question I’m writing a character controller. When my character is falling, I’m moving it downward due to the force of gravity and then callin…",
-  "at": "2026-12-20T01:24:18.844263+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-19",
-  "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-  "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-  "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of…",
-  "at": "2026-12-20T01:24:18.844263+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -248,5 +218,65 @@
   "link": "https://itch.io/jam/trijam-404",
   "summary": "Hosted by Trijam , nerdPoint , KrisKuroni Starts in 2026-12-25T10:00:00Z · Lasts 3 days 40 joined Ranked",
   "at": "2026-12-21T01:31:33.531166+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-21",
+  "title": "Grid of checkboxes",
+  "link": "https://forum.godotengine.org/t/grid-of-checkboxes/148931",
+  "summary": "Godot Version 4.7.2 Question I have been trying to make a row of checkboxes inside of an GridContainer, however it doesn’t seem to be shrinking the checkboxes…",
+  "at": "2026-12-21T07:11:28.729312+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-21",
+  "title": "Are you a game designer or game developer?",
+  "link": "https://forum.godotengine.org/t/are-you-a-game-designer-or-game-developer/148925",
+  "summary": "Of course, many of us are both. But now with coding LLMs, you can actually be a designer- only . Art is now relatively easy to generate, though still a bit ted…",
+  "at": "2026-12-21T07:11:28.729312+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-21",
+  "title": "It's been a while! Dynamic Weather, Melting Snow, and Animal Behavior in My Godot RPG",
+  "link": "https://forum.godotengine.org/t/its-been-a-while-dynamic-weather-melting-snow-and-animal-behavior-in-my-godot-rpg/148928",
+  "summary": "Hi everyone! It’s been a while since I last posted here. Dynamic Weather, Melting Snow & Animal Behavior | Settling in Another World Before sharing my progress…",
+  "at": "2026-12-21T07:11:28.729312+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-21",
+  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+  "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evenin…",
+  "at": "2026-12-21T07:11:28.729312+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-21",
+  "title": "J’ai essayé le Jaecoo 5 électrique : un équipement royal pour 32 490 euros, mais une batterie timide",
+  "link": "https://www.numerama.com/vroom/2404359-jai-essaye-le-jaecoo-5-electrique-un-equipement-royal-pour-32-490-euros-mais-une-batterie-timide.html",
+  "summary": "Lancé en France en septembre 2026 à 32 490 euros en finition unique, le Jaecoo 5 100 % électrique a dépassé les 1 000 commandes. Que vaut cette déclinaison à b…",
+  "at": "2026-12-21T07:11:28.729312+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-21",
+  "title": "☕️ Chez Google, Helium chasse déjà Hydrogen",
+  "link": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen/",
+  "summary": "Chez Google, un élément chasse l’autre. Après Hydrogen lancé mi-novembre, voici déjà venir Helium, le nouveau modèle IA destiné aussi bien tâches du quotidien…",
+  "at": "2026-12-21T07:11:28.729312+00:00"
  }
 ]
