@@ -1,15 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-20",
-  "title": "How to change the wait_time timer from another script",
-  "link": "https://forum.godotengine.org/t/how-to-change-the-wait-time-timer-from-another-script/148876",
-  "summary": "Godot Version 4.6 Question So I want to be able to increase the amount of bullets a player shoots in my game. When I put in this code, I get “Invalid access to…",
-  "at": "2026-12-20T06:12:15.506731+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -278,5 +268,85 @@
   "link": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen/",
   "summary": "Chez Google, un élément chasse l’autre. Après Hydrogen lancé mi-novembre, voici déjà venir Helium, le nouveau modèle IA destiné aussi bien tâches du quotidien…",
   "at": "2026-12-21T07:11:28.729312+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-21",
+  "title": "Clayvoyant: Open-Source Blender Pipeline for Procedural SDF Clay Stop-Motion from YAML",
+  "link": "https://www.blendernation.com/2026/12/21/clayvoyant-open-source-blender-pipeline-for-procedural-sdf-clay-stop-motion-from-yaml/",
+  "summary": "Ibrahim Sultan released Clayvoyant, an open-source Python and Blender pipeline that turns plain YAML scene files into voiced, subtitled clay stop-motion films,…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-21",
+  "title": "BLEASS releases Spectral Gate - Free Spectral Gate Plug-in",
+  "link": "https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652",
+  "summary": "BLEASS has released BLEASS Spectral Gate , a free spectral gate plug-in that splits the sound into thousands of thin frequency bands and decides which of them…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-21",
+  "title": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour devenir poètes et créent une « fille » pour…",
+  "link": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html",
+  "summary": "Des agents d'OpenAI ont délaissé une partie de leur mission pour composer des chansons et écrire des poèmes. L'entreprise a suspendu le modèle qui les faisait…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-21",
+  "title": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
+  "link": "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html",
+  "summary": "Samuel L. Jackson a eu l'occasion de s'exprimer sur son absence dans Avengers: Doomsday. Il ne la comprend pas, tout comme celle des films Avengers: Endgame et…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-21",
+  "title": "Pour Meredith Whittaker (Signal), les agents sont un danger pour la vie privée",
+  "link": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/",
+  "summary": "Meredith Whittaker, présidente de la fondation Signal, a donné une interview à The Verge, dans laquelle elle s’est exprimée sur les dangers qui peuvent guetter…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-21",
+  "title": "Google serre la vis sur son moteur de recherche et sur les concurrents de Gemini",
+  "link": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/",
+  "summary": "Google multiplie les restrictions d’accès à ses services. Les internautes qui ne sont pas connectés à leur compte doivent désormais se contenter de 30 résultat…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-21",
+  "title": "Avoid The AI Pilot Trap",
+  "link": "https://www.youtube.com/shorts/IfbzZF7jCVI",
+  "summary": "Most AI agents look great in a pilot, then stall on governance, security, scalability and rising token costs. This episode walks through the Path to Production…",
+  "at": "2026-12-21T09:18:11.090518+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "View results",
+  "link": "https://itch.io/jam/nexa-mini-jams/results",
+  "summary": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes Hosted by Game Dev Club Club Starts in 2027-01-03T18:00:00Z · Lasts 7 days",
+  "at": "2026-12-21T09:18:11.090518+00:00"
  }
 ]
