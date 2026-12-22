@@ -1,65 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-21",
-  "title": "Grid of checkboxes",
-  "link": "https://forum.godotengine.org/t/grid-of-checkboxes/148931",
-  "summary": "Godot Version 4.7.2 Question I have been trying to make a row of checkboxes inside of an GridContainer, however it doesn’t seem to be shrinking the checkboxes…",
-  "at": "2026-12-21T07:11:28.729312+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-21",
-  "title": "Are you a game designer or game developer?",
-  "link": "https://forum.godotengine.org/t/are-you-a-game-designer-or-game-developer/148925",
-  "summary": "Of course, many of us are both. But now with coding LLMs, you can actually be a designer- only . Art is now relatively easy to generate, though still a bit ted…",
-  "at": "2026-12-21T07:11:28.729312+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-21",
-  "title": "It's been a while! Dynamic Weather, Melting Snow, and Animal Behavior in My Godot RPG",
-  "link": "https://forum.godotengine.org/t/its-been-a-while-dynamic-weather-melting-snow-and-animal-behavior-in-my-godot-rpg/148928",
-  "summary": "Hi everyone! It’s been a while since I last posted here. Dynamic Weather, Melting Snow & Animal Behavior | Settling in Another World Before sharing my progress…",
-  "at": "2026-12-21T07:11:28.729312+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-21",
-  "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-  "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evenin…",
-  "at": "2026-12-21T07:11:28.729312+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-21",
-  "title": "J’ai essayé le Jaecoo 5 électrique : un équipement royal pour 32 490 euros, mais une batterie timide",
-  "link": "https://www.numerama.com/vroom/2404359-jai-essaye-le-jaecoo-5-electrique-un-equipement-royal-pour-32-490-euros-mais-une-batterie-timide.html",
-  "summary": "Lancé en France en septembre 2026 à 32 490 euros en finition unique, le Jaecoo 5 100 % électrique a dépassé les 1 000 commandes. Que vaut cette déclinaison à b…",
-  "at": "2026-12-21T07:11:28.729312+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-21",
-  "title": "☕️ Chez Google, Helium chasse déjà Hydrogen",
-  "link": "https://next.ink/brief-article/chez-google-helium-chasse-deja-hydrogen/",
-  "summary": "Chez Google, un élément chasse l’autre. Après Hydrogen lancé mi-novembre, voici déjà venir Helium, le nouveau modèle IA destiné aussi bien tâches du quotidien…",
-  "at": "2026-12-21T07:11:28.729312+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -828,5 +768,65 @@
   "link": "https://80.lv/articles/shaping-an-atmospheric-medieval-castle-village-in-the-mountains-using-a-mid-poly-workflow/",
   "summary": "Xinrun Liu discussed implementing a Nanite-based mid-poly workflow for faster and easier scene creation, explained how she used a single tileable wood material…",
   "at": "2026-12-22T07:29:44.247749+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-22",
+  "title": "Behind the Scenes: The Shattered Dominion",
+  "link": "https://www.blendernation.com/2026/12/22/behind-the-scenes-the-shattered-dominion/",
+  "summary": "Zubin Sahney shot ten models on a white background in a single studio day, then built a crown, armor, creatures and an entire realm around each of them in Blen…",
+  "at": "2026-12-22T09:17:27.943264+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-22",
+  "title": "« Deux modèles beaucoup plus intelligents » : Anthropic lance Claude Opus 5.6 et Sonnet 5.6, dix jours après GPT-6.3 Astra",
+  "link": "https://www.numerama.com/tech/2406021-deux-modeles-beaucoup-plus-intelligents-anthropic-lance-claude-opus-5-6-et-sonnet-5-6-dix-jours-apres-gpt-6-3-astra.html",
+  "summary": "Dix jours après GPT-6.3 Astra, Anthropic répond à OpenAI avec deux nouveaux modèles. Claude Opus 5.6 prend la tête du classement d'Artificial Analysis sans aug…",
+  "at": "2026-12-22T09:17:27.943264+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-22",
+  "title": "Google contredit Google sur les conséquences des aperçus IA pour le trafic web",
+  "link": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/",
+  "summary": "Les internautes cliquent beaucoup moins sur les liens quand l’IA leur fournit directement une réponse. Ce constat, partagé par bon nombre d’éditeurs de sites w…",
+  "at": "2026-12-22T09:17:27.943264+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-22",
+  "title": "De nouveaux modèles d’IA chez Anthropic et OpenAI, avec toujours plus de restrictions",
+  "link": "https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/",
+  "summary": "À quelques jours de Noël, les LLM se ramassent à la pelle sous les sapins. Coup sur coup, Anthropic et OpenAI ont dévoilé de nouveaux modèles IA (n’en jetez pl…",
+  "at": "2026-12-22T09:17:27.943264+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
+  "date": "2026-12-22",
+  "title": "Path to Production for AI: Extending to Foundry for Greater Control",
+  "link": "https://www.youtube.com/watch?v=z57aWhqqjXY",
+  "summary": "Path to Production for Agents is a masterclass series for teams that already know what the Microsoft AI platform can do and now need to answer the harder quest…",
+  "at": "2026-12-22T09:17:27.943264+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "PSX Horror Jam 2027",
+  "link": "https://itch.io/jam/psx-horror-jam-2027",
+  "summary": "Hosted by GamingAssets PSX Starts in 2027-01-15T18:00:00Z · Lasts 9 days 36 joined Ranked Next",
+  "at": "2026-12-22T09:17:27.943264+00:00"
  }
 ]
