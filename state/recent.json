@@ -3,56 +3,6 @@
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
-  "date": "2026-12-20",
-  "title": "10,000 blinking lights",
-  "link": "https://forum.godotengine.org/t/10-000-blinking-lights/148914",
-  "summary": "Godot Version 4.6.3.stable Question I want to make a scene with 10,000 blinking holiday lights. Each light will have it’s own: Transform3D, LightOnOff, which d…",
-  "at": "2026-12-21T01:31:33.531166+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-20",
-  "title": "Weird @ Editing thing",
-  "link": "https://forum.godotengine.org/t/weird-editing-thing/148913",
-  "summary": "I don’t know if this is intentional or not, but I was just editing a message where I had @export , and it doubled the exports behind the @ every time I edited…",
-  "at": "2026-12-21T01:31:33.531166+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-21",
-  "title": "Wheel stopped working. can somebody help me out here?",
-  "link": "https://forum.godotengine.org/t/wheel-stopped-working-can-somebody-help-me-out-here/148916",
-  "summary": "Godot Version Godot 4.7.2 stable Question while testing out stuff for my next game, the wheel scene/object stopped working. im not entirely sure what’s causing…",
-  "at": "2026-12-21T01:31:33.531166+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-20",
-  "title": "The Web Component (Datasette Advent Day 20)",
-  "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-  "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see thi…",
-  "at": "2026-12-21T01:31:33.531166+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Trijam #404: The 3 hour game jam",
-  "link": "https://itch.io/jam/trijam-404",
-  "summary": "Hosted by Trijam , nerdPoint , KrisKuroni Starts in 2026-12-25T10:00:00Z · Lasts 3 days 40 joined Ranked",
-  "at": "2026-12-21T01:31:33.531166+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
   "date": "2026-12-21",
   "title": "Grid of checkboxes",
   "link": "https://forum.godotengine.org/t/grid-of-checkboxes/148931",
@@ -858,5 +808,25 @@
   "link": "https://itch.io/jam/amare-games-festival-2027",
   "summary": "Hosted by Amare Games , Jeneara , Steamberry Studio Starts in 2027-02-01T04:00:00Z · Lasts 42 days 37 joined Next Page 1 of 6",
   "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-22",
+  "title": "Newer Version of Godot Project Doesn't Produce Working TaskBar Icon",
+  "link": "https://forum.godotengine.org/t/newer-version-of-godot-project-doesnt-produce-working-taskbar-icon/149000",
+  "summary": "Godot Version 4.7.2 stable Question I have two versions of the same Godot project in 4.7.2. A current version, and old backup which is a month old. On the new…",
+  "at": "2026-12-22T07:29:44.247749+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-22",
+  "title": "Shaping an Atmospheric Medieval Castle Village in the Mountains Using a Mid-Poly Workflow",
+  "link": "https://80.lv/articles/shaping-an-atmospheric-medieval-castle-village-in-the-mountains-using-a-mid-poly-workflow/",
+  "summary": "Xinrun Liu discussed implementing a Nanite-based mid-poly workflow for faster and easier scene creation, explained how she used a single tileable wood material…",
+  "at": "2026-12-22T07:29:44.247749+00:00"
  }
 ]
