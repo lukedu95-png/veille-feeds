@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-22 01:36 UTC (collecté sur les dernières 26 h)
-86 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-22 03:29 UTC (collecté sur les dernières 26 h)
+86 nouveaux éléments · 68/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Trijam #404: The 3 hour game jam** — Hosted by Trijam , nerdPoint , KrisKuroni Starts in 2026-12-25T10:00:00Z · Lasts 3 days 40 joined Ranked <https://itch.io/jam/trijam-404>
