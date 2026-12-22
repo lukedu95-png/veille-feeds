@@ -828,5 +828,55 @@
   "link": "https://itch.io/jam/psx-horror-jam-2027",
   "summary": "Hosted by GamingAssets PSX Starts in 2027-01-15T18:00:00Z · Lasts 9 days 36 joined Ranked Next",
   "at": "2026-12-22T09:17:27.943264+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-22",
+  "title": "FREE: BLEASS Spectal Gate effect plugin",
+  "link": "https://rekkerd.org/free-bleass-spectal-gate-effect-plugin/",
+  "summary": "BLEASS has announced the release of a free spectral gate plugin for Windows, macOS, Linux. BLEASS Spectral Gate splits the sound into thousands of thin frequen…",
+  "at": "2026-12-22T10:43:57.516178+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-22",
+  "title": "Meta Muses can now talk to each other",
+  "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+  "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal…",
+  "at": "2026-12-22T10:43:57.516178+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-22",
+  "title": "« N’appelez pas ça des garde-fous » : à peine sorti, Claude Opus 5.6 exaspère les utilisateurs qui testent ses limites",
+  "link": "https://www.numerama.com/tech/2406155-nappelez-pas-ca-des-garde-fous-a-peine-sorti-claude-opus-5-6-exaspere-les-utilisateurs-qui-testent-ses-limites.html",
+  "summary": "Annoncées avant la sortie du modèle, les restrictions d'Anthropic sont désormais à l'épreuve du réel. Du tokenizer à l'arbre généalogique, les témoignages de r…",
+  "at": "2026-12-22T10:43:57.516178+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-22",
+  "title": "L’IA et l’humanité ne sont pas « deux camps opposés » : Anthropic réécrit la Constitution de Claude et lui rappelle qu’il n’est pas un extraterrestre",
+  "link": "https://www.numerama.com/tech/2406153-lia-et-lhumanite-ne-sont-pas-deux-camps-opposes-anthropic-reecrit-la-constitution-de-claude-et-lui-rappelle-quil-nest-pas-un-extraterrestre.html",
+  "summary": "À l’occasion du lancement de Claude Opus 5.6 et Sonnet 5.6, le 21 décembre 2026, Anthropic a réécrit la Constitution de son intelligence artificielle. L’entrep…",
+  "at": "2026-12-22T10:43:57.516178+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-22",
+  "title": "« Je pense que c’est une erreur » : pour lutter contre la concentration des pouvoirs dans l’IA, le patron français de Hugging Face défend son rachat par Nvidia",
+  "link": "https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html",
+  "summary": "Quatre sénateurs américains s’inquiètent du pouvoir que conférerait à Nvidia le rachat de Hugging Face pour près de 13 milliards de dollars. Pour Clément Delan…",
+  "at": "2026-12-22T10:43:57.516178+00:00"
  }
 ]
