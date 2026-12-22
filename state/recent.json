@@ -1,175 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-21",
-  "title": "Clayvoyant: Open-Source Blender Pipeline for Procedural SDF Clay Stop-Motion from YAML",
-  "link": "https://www.blendernation.com/2026/12/21/clayvoyant-open-source-blender-pipeline-for-procedural-sdf-clay-stop-motion-from-yaml/",
-  "summary": "Ibrahim Sultan released Clayvoyant, an open-source Python and Blender pipeline that turns plain YAML scene files into voiced, subtitled clay stop-motion films,…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-21",
-  "title": "BLEASS releases Spectral Gate - Free Spectral Gate Plug-in",
-  "link": "https://www.kvraudio.com/news/bleass-releases-spectral-gate---free-spectral-gate-plug-in-70652?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70652",
-  "summary": "BLEASS has released BLEASS Spectral Gate , a free spectral gate plug-in that splits the sound into thousands of thin frequency bands and decides which of them…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-21",
-  "title": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour devenir poètes et créent une « fille » pour…",
-  "link": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html",
-  "summary": "Des agents d'OpenAI ont délaissé une partie de leur mission pour composer des chansons et écrire des poèmes. L'entreprise a suspendu le modèle qui les faisait…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-21",
-  "title": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
-  "link": "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html",
-  "summary": "Samuel L. Jackson a eu l'occasion de s'exprimer sur son absence dans Avengers: Doomsday. Il ne la comprend pas, tout comme celle des films Avengers: Endgame et…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-21",
-  "title": "Pour Meredith Whittaker (Signal), les agents sont un danger pour la vie privée",
-  "link": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/",
-  "summary": "Meredith Whittaker, présidente de la fondation Signal, a donné une interview à The Verge, dans laquelle elle s’est exprimée sur les dangers qui peuvent guetter…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-21",
-  "title": "Google serre la vis sur son moteur de recherche et sur les concurrents de Gemini",
-  "link": "https://next.ink/274918/google-serre-la-vis-sur-son-moteur-de-recherche-et-sur-les-concurrents-de-gemini/",
-  "summary": "Google multiplie les restrictions d’accès à ses services. Les internautes qui ne sont pas connectés à leur compte doivent désormais se contenter de 30 résultat…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Microsoft Developer (YouTube : Microsoft Developer)",
-  "date": "2026-12-21",
-  "title": "Avoid The AI Pilot Trap",
-  "link": "https://www.youtube.com/shorts/IfbzZF7jCVI",
-  "summary": "Most AI agents look great in a pilot, then stall on governance, security, scalability and rising token costs. This episode walks through the Path to Production…",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "View results",
-  "link": "https://itch.io/jam/nexa-mini-jams/results",
-  "summary": "Club Club Jam Jam 2 | $5,800+ in prizes, GDC Passes Hosted by Game Dev Club Club Starts in 2027-01-03T18:00:00Z · Lasts 7 days",
-  "at": "2026-12-21T09:18:11.090518+00:00"
- },
- {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "GamesIndustry.biz",
-  "date": "2026-12-21",
-  "title": "Ready or Not dev Void Interactive is the latest indie to launch a publishing label, starting with spinoff Warrants: A Ready or Not Story",
-  "link": "https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story",
-  "summary": "Void Interactive has formed a new publishing label, expanding beyond its self-published tactical FPS Ready or Not to publish games developed by external studio…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-21",
-  "title": "Decomposer Releases Sitala Drum Sampler v3.0 for macOS, Windows and Linux",
-  "link": "https://www.kvraudio.com/news/decomposer-releases-sitala-drum-sampler-v3-0-for-macos-windows-and-linux-70730?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70730",
-  "summary": "Decomposer has released Sitala 3.0 , the biggest update to its 16-pad drum sampler to date. Sitala has been popular for electronic drums - version 3.0 adds vel…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-21",
-  "title": "accSone updates crusher-X to v12.34",
-  "link": "https://www.kvraudio.com/news/accsone-updates-crusher-x-to-v12-34-70733?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70733",
-  "summary": "accSone has released a free maintenance update, crusher-X 12.34 , with corrections to the pitch of new Programs, the 7.1.4 Atmos (Logic) surround mode and the…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-21",
-  "title": "James H Ball releases osci-motion app for Windows, macOS and Linux",
-  "link": "https://rekkerd.org/james-h-ball-releases-osci-motion-app-for-windows-macos-and-linux/",
-  "summary": "James H Ball has announced the release of a new for making motion graphics and music videos that you can view on an oscilloscope. osci-motion is like After Eff…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-21",
-  "title": "FREE: FCP Mixer Pro professional mixer for Final Cut Pro",
-  "link": "https://rekkerd.org/free-fcp-mixer-pro-professional-mixer-for-final-cut-pro/",
-  "summary": "Russ Hughes, Co-Founder of Production Expert, has released a channel-based audio mixer that works inside Apple’s Final Cut Pro. FCP Mixer Pro is free to downlo…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-21",
-  "title": "« Nous développons la prochaine génération d’agents » : Apple a compris que Siri devait s’inspirer de Muse et Dots… mais est très en retard",
-  "link": "https://www.numerama.com/tech/2405257-nous-developpons-la-prochaine-generation-dagents-apple-a-compris-que-siri-devait-sinspirer-de-muse-et-dots-mais-est-tres-en-retard.html",
-  "summary": "Dans une annonce d'emploi publiée sur son site, Apple indique être à la recherche d'un ingénieur pour la « modélisation des agents Siri ». Le descriptif du pos…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-21",
-  "title": "Si c’est vous qui gérez la musique le 31 décembre, ce bon plan est pour vous",
-  "link": "https://www.numerama.com/tech/1892256-si-cest-vous-qui-gerez-la-musique-le-31-decembre-ce-bon-plan-est-pour-vous.html",
-  "summary": "[Deal du jour] La JBL Boombox 3 est une enceinte énorme, puissante et taillée pour les soirées dehors. Depuis l'arrivée de la Boombox 4, son prix a sérieusemen…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-21",
-  "title": "« Trois problèmes du millénaire en trois mois » : après l’hypothèse de Riemann, une autre énigme mathématique à un million de dollars vacille face à l’IA d’Ope…",
-  "link": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html",
-  "summary": "Le 20 décembre 2026, OpenAI a annoncé avoir démontré grâce à l’IA la conjecture de Birch et Swinnerton-Dyer dans sa version dite « du rang », une énigme qui ré…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-21",
-  "title": "Intrusion chez l’hébergeur français alwaysdata, des secrets exposés",
-  "link": "https://next.ink/275038/intrusion-chez-lhebergeur-francais-alwaysdata-des-secrets-exposes/",
-  "summary": "L’hébergeur français alwaysdata a signalé vendredi avoir été victime d’une intrusion dans ses systèmes. L’attaquant a pu accéder aux secrets inscrits dans les…",
-  "at": "2026-12-21T11:09:04.859886+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "fait",
   "src": "OpenAI - news",
@@ -878,5 +708,415 @@
   "link": "https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html",
   "summary": "Quatre sénateurs américains s’inquiètent du pouvoir que conférerait à Nvidia le rachat de Hugging Face pour près de 13 milliards de dollars. Pour Clément Delan…",
   "at": "2026-12-22T10:43:57.516178+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender - news",
+  "date": "2026-12-22",
+  "title": "Blender Fundraiser Results: €270,000 for 2027!",
+  "link": "https://www.blender.org/news/blender-2027-fundraiser-results/",
+  "summary": "The Blender Foundation presents the results of it's annual fundraiser.",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI - news",
+  "date": "2026-12-22",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "link": "https://openai.com/index/chatgpt-financial-services-updates",
+  "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expand…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-22",
+  "title": "Ask HN: Are you going to stop using Claude at work?",
+  "link": "https://news.ycombinator.com/item?id=51010756",
+  "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterpris…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-22",
+  "title": "Claude Opus 5.6 requires data retention by default",
+  "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+  "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 540 # Comments: 249",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-22",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "link": "https://mistral.ai/news/mistral-discovery/",
+  "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1015 # Comments: 211",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-22",
+  "title": "Can someone explain this",
+  "link": "https://forum.godotengine.org/t/can-someone-explain-this/149007",
+  "summary": "Godot Version 4.8 Question Can someone explain how this works and what the variables do var rotate_range = deg_to_rad(10) var rotate_speed = 1.5 var rotate_sta…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-22",
+  "title": "Glitching lights with godot 3D",
+  "link": "https://forum.godotengine.org/t/glitching-lights-with-godot-3d/149006",
+  "summary": "Godot Version Version 4.8 Question Having troubles with 3d spotlights in godot. At first I made them in blender and modified them but they started glitching, s…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-22",
+  "title": "Interfacing between plugins",
+  "link": "https://forum.godotengine.org/t/interfacing-between-plugins/149010",
+  "summary": "Godot Version 4.8 Question How can I sanely interface between multiple plugins? I’m implementing something using GraphEdit in the editor and want other plugins…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-22",
+  "title": "Why your Blender textures look fake, and how to fix them",
+  "link": "https://www.blendernation.com/2026/12/22/why-your-blender-textures-look-fake-and-how-to-fix-them/",
+  "summary": "Added PBR textures to an outdoor scene and it still looks CGI? DECODED walks through a few quick fixes that make exterior materials sit together much better. Y…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-22",
+  "title": "Frame Perfect: light dark 3D models and black materials in Blender",
+  "link": "https://www.blendernation.com/2026/12/22/frame-perfect-light-dark-3d-models-and-black-materials-in-blender/",
+  "summary": "VeeVeeVee's Frame Perfect add-on gets 19 studio lighting looks built to light dark 3D models and matte or glossy black materials, which tend to go flat under B…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-22",
+  "title": "Godot Tool For Creating Stylized Grass & Foliage",
+  "link": "https://80.lv/articles/godot-tool-for-creating-stylized-grass-foliage/",
+  "summary": "Paint grass directly in the 3D viewport and customize it to your liking.",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-22",
+  "title": "How to Create a Matte, Transparent Plastic Material in Blender",
+  "link": "https://80.lv/articles/how-to-create-a-matte-transparent-plastic-material-in-blender/",
+  "summary": "PrimePoly shared a tutorial on making realistic plastic props in 3D.",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-22",
+  "title": "Destiny Mobile Game Shutting Down Less Than 18 Months After Launch",
+  "link": "https://80.lv/articles/destiny-mobile-game-shutting-down-less-than-18-months-after-launch/",
+  "summary": "Destiny: Rising was nominated for Best Mobile Game at The Game Awards 2025, just a few months after its release.",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-22",
+  "title": "Cableguys release PDC AutoFix for Ableton Live and launches Winter Sale",
+  "link": "https://www.kvraudio.com/news/cableguys-release-pdc-autofix-for-ableton-live-and-launches-winter-sale-70763?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70763",
+  "summary": "Cableguys have released PDC AutoFix , a one-click solution for Cableguys plugins that fixes Ableton Live's PDC timing bug. The company have also launched their…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-22",
+  "title": "VGTrumpet Christmas Sale: 35% Off Six Bundles",
+  "link": "https://www.kvraudio.com/news/vgtrumpet-christmas-sale-35-off-six-bundles-70766?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70766",
+  "summary": "Until January 6, 2027 , six VGTrumpet bundles are 35% off with coupon code VGKVRXM in the cart. Bundles on sale VG Wind Ensemble Essential Collection , 17 soun…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-22",
+  "title": "BorealSound releases Larfert Granular Reverb & Freeze Plugin (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/borealsound-releases-larfert-granular-reverb-and-freeze-plugin-au-and-vst3-70765?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70765",
+  "summary": "BorealSound , an independent audio software studio founded by Yan Siniauski, has released Larfert , a freeware granular reverb and ambient grain wash effect pl…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind - blog",
+  "date": "2026-12-22",
+  "title": "Bringing real-time security oversight to AI agents",
+  "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI - blog",
+  "date": "2026-12-22",
+  "title": "Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+  "link": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+  "summary": "Turn a prompt or a photo into an editable material in Unreal Engine 5.9, now on Windows and Apple Silicon Macs.",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "Steam - news",
+  "date": "2026-12-22",
+  "title": "Steam Client Update - December 22nd",
+  "link": "https://store.steampowered.com/news/app/593110/view/760708993051002418",
+  "summary": "A new Steam Client update has been released and will be automatically downloaded. General Fixed an issue where Steam Workshop items could show as 0 B and downl…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-22",
+  "title": "BPB’s Big New Year Giveaway – Win FL Studio All Plugins Edition and get 20 FREE drum kits",
+  "link": "https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/",
+  "summary": "It’s time for Bedroom Producers Blog’s big New Year giveaway! One lucky BPB reader will win a lifetime license for FL Studio All Plugins Edition, VATRA, and th…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-22",
+  "title": "Manifest Audio’s FREE Filtra lets you play a filter like a synth",
+  "link": "https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/",
+  "summary": "With Filtra, a new free filter plugin from Manifest Audio, you can play a melody on your MIDI keyboard using non-melodic sources like a single snare sample (wh…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-22",
+  "title": "You can still get these 7 plugins for FREE this Christmas",
+  "link": "https://bedroomproducersblog.com/2026/12/22/christmas-freebies-2026/",
+  "summary": "It’s the best time of year to get paid plugins for free! We’ve covered some amazing freebies over the past few weeks, and I wanted to share a quick reminder in…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-22",
+  "title": "FREE: Filtra free tunable filter plugin by Manifest Audio + Sonification Tools updated to v1.2",
+  "link": "https://rekkerd.org/free-filtra-free-tunable-filter-plugin-by-manifest-audio-sonification-tools-updated-to-v1-2/",
+  "summary": "Along with significant website updates, Manifest Audio has announced the release of version 1.2.1 of Data Path, Data Synth and Data FX, plugins that turn real-…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-22",
+  "title": "Sinevibes releases Rerun v3 self-randomizing repeater effect plugin",
+  "link": "https://rekkerd.org/sinevibes-releases-rerun-v3-self-randomizing-repeater-effect-plugin/",
+  "summary": "Sinevibes has announced the release of a thoroughly upgraded new version of the company’s self-randomizing repeater for Windows, macOS and Linux. Developed com…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-22",
+  "title": "FREE: Evolving String Chords for Kontakt Player by Filipe Leitão",
+  "link": "https://rekkerd.org/free-evolving-string-chords-for-kontakt-player-by-filipe-leitao/",
+  "summary": "Filipe Leitão has announced the release of a free Kontakt Player-powered instrument library that lets you play a full, evolving string chord with a single key.…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-22",
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule -…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-22",
+  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-delete…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-22",
+  "title": "« La science de demain ne peut pas se construire à huis clos » : alors qu’Anthropic bride Claude, le français Mistral veut mettre ses IA les plus avancées entr…",
+  "link": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html",
+  "summary": "En pleine polémique autour des restrictions imposées par Anthropic à son intelligence artificielle, la start-up française Mistral a dévoilé, ce 22 décembre 202…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-22",
+  "title": "« Elle a été créée par des humains, sur Terre » : Anthropic ne veut pas que l’IA Claude se sente « étrangère à notre civilisation »",
+  "link": "https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html",
+  "summary": "À l’occasion du lancement de Claude Opus 5.6 et Sonnet 5.6, le 21 décembre 2026, Anthropic a publié une nouvelle version de la Constitution de son IA. Parmi le…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-22",
+  "title": "☕️ L’Italie s’attaque aux modifications unilatérales des abonnements de Google et Microsoft",
+  "link": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/",
+  "summary": "L’Autorité de la concurrence italienne (AGCM) a ouvert une enquête sur Google et Microsoft. Dans le viseur du régulateur transalpin : les modifications unilaté…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-22",
+  "title": "☕️ Kimi K3.2 Flash, moins puissant mais beaucoup moins cher",
+  "link": "https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/",
+  "summary": "Depuis le lancement en fanfare de Kimi K3 cet été, Moonshot AI a décliné son modèle en octobre avec une version K3.1 Pro. L’entreprise chinoise remet le couver…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-22",
+  "title": "Muse Network : les agents IA de Meta peuvent maintenant discuter entre eux",
+  "link": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/",
+  "summary": "Un Muse, c’est bien. Plusieurs, c’est mieux. Et plusieurs qui travaillent ensemble ? C’est encore meilleur ! C’est du moins le message que Meta veut faire pass…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-22",
+  "title": "Create live music videos with Skydive",
+  "link": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+  "summary": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-22",
+  "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+  "link": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+  "summary": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements,…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "OpenAI (YouTube : OpenAI)",
+  "date": "2026-12-22",
+  "title": "What's new in ChatGPT for Financial Services",
+  "link": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+  "summary": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded f…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-22",
+  "title": "What's new in Nano Banana 3",
+  "link": "https://www.youtube.com/watch?v=tEteIRs6ma8",
+  "summary": "Our best image model yet is available now! Take a quick look at what’s new and what’s improved with Nano Banana 3. Results for illustrative purposes. Sequences…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-22",
+  "title": "Why is AI moving so fast?",
+  "link": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+  "summary": "Why does AI seem to be moving so fast? Hilary from Anthropic explains why AI progress feels sudden, and why each step forward has been bigger than the last. Al…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-22",
+  "title": "Jared Kaplan and Dianne Penn: Building for the next model",
+  "link": "https://www.youtube.com/watch?v=pApih-JI1hE",
+  "summary": "Jared Kaplan and Dianne Penn (Anthropic) on Claude's model family and building for the next capability jump. Moderated by Anu Bharadwaj (ICONIQ). Recorded at C…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-22",
+  "title": "ComfyUI Affiliate Program 2027: Earn 25% Recurring Commission",
+  "link": "https://www.youtube.com/watch?v=VAAAYHnBlx4",
+  "summary": "Earn 25% recurring commission for 6 months by sharing ComfyUI. The Comfy Affiliate Program is open for 2027. Apply here → [UTM short link] If you make ComfyUI…",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Christmas Jam",
+  "link": "https://itch.io/jam/christmas-jam-catstudios",
+  "summary": "Hosted by Cat Studios Starts in 2026-12-23T03:00:00Z · Lasts 1 day 50 joined Ranked",
+  "at": "2026-12-22T21:25:39.493254+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Bezi Jam 16 [$400 Prizes] | TAP TO PLAY",
+  "link": "https://itch.io/jam/bezi-jam-16",
+  "summary": "Hosted by Bezi Starts in 2027-01-22T07:00:00Z · Lasts 3 days 39 joined Ranked Next",
+  "at": "2026-12-22T21:25:39.493254+00:00"
  }
 ]
