@@ -4,16 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-20",
-  "title": "[Devlog #01] Rendering an 8K 2,787-Province Grand Strategy Map in Godot 4.8 Forward+ (16-bit ID Map + Dual 1D LUTs)",
-  "link": "https://forum.godotengine.org/t/devlog-01-rendering-an-8k-2-787-province-grand-strategy-map-in-godot-4-8-forward-16-bit-id-map-dual-1d-luts/148909",
-  "summary": "Hi everyone! I’m sharing an engineering breakdown of Shanhe Atlas, a global grand strategy map foundation built on Godot 4.8-stable (Vulkan Forward+). One of t…",
-  "at": "2026-12-20T22:33:22.824452+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-20",
   "title": "10,000 blinking lights",
   "link": "https://forum.godotengine.org/t/10-000-blinking-lights/148914",
   "summary": "Godot Version 4.6.3.stable Question I want to make a scene with 10,000 blinking holiday lights. Each light will have it’s own: Transform3D, LightOnOff, which d…",
@@ -788,5 +778,85 @@
   "link": "https://www.youtube.com/watch?v=xsOHDYdvl1Y",
   "summary": "What's it like funding games? This talk goes over the stats, learnings, and reflections on starting and running Outersloth, an indie game fund created from the…",
   "at": "2026-12-21T22:58:50.781988+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-21",
+  "title": "Opus 5.6 can't write a tokenizer",
+  "link": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+  "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 647 # Comments: 2…",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-21",
+  "title": "Quoting Artificial Analysis",
+  "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+  "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half…",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-21",
+  "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+  "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their p…",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-21",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in…",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google for Developers (YouTube : Google for Developers)",
+  "date": "2026-12-22",
+  "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+  "link": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
+  "summary": "Google DeepMind's Chief Information Security Officer John \"Four\" Flynn and Raluca Ada Popa, Head of Gemini Security, join host Logan Kilpatrick to introduce Ge…",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-22",
+  "title": "Comfy Tatami: Open Source PBR Textures",
+  "link": "https://www.youtube.com/watch?v=37-qyTAEsY4",
+  "summary": "Join Comfy's Purz and Chris live with Alexis Rolland, who built Comfy Tatami. Tatami is Comfy's open-weight model for physically based rendering (PBR) material…",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Zōkei Jam🌸",
+  "link": "https://itch.io/jam/zkei-jam",
+  "summary": "Hosted by Kdev , terrorManZero Starts in 2026-12-24T11:30:00Z · Lasts 2 days 43 joined Ranked",
+  "at": "2026-12-22T01:36:33.754071+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Amare Games Festival 2027",
+  "link": "https://itch.io/jam/amare-games-festival-2027",
+  "summary": "Hosted by Amare Games , Jeneara , Steamberry Studio Starts in 2027-02-01T04:00:00Z · Lasts 42 days 37 joined Next Page 1 of 6",
+  "at": "2026-12-22T01:36:33.754071+00:00"
  }
 ]
