@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-23 07:10 UTC (collecté sur les dernières 26 h)
-63 nouveaux éléments · 52/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-23 08:56 UTC (collecté sur les dernières 26 h)
+64 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **PSX Horror Jam 2027** — Hosted by GamingAssets PSX Starts in 2027-01-15T18:00:00Z · Lasts 9 days 36 joined Ranked Next <https://itch.io/jam/psx-horror-jam-2027>
@@ -52,6 +52,7 @@
 
 ## Rapport à l'IA
 - [fait] Next.ink · 2026-12-23 · **Meta aurait partagé 90 To de livres piratés sur BitTorrent** — Meta aurait eu le sens du partage sur BitTorrent. Pour récupérer les livres piratés nécessaires à l’entraînement de ses modèles d’IA, le groupe aurait envoyé q… <https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/>
+- [fait] Next.ink · 2026-12-23 · **☕️ GPT-Ada, le nouveau modèle IA d’OpenAI très VIP** — OpenAI segmente un peu plus son offre avec un nouveau modèle frontière. GPT-Ada, dont le nom rend hommage à Ada Lovelace, est très exclusif : il n’est en effet… <https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/>
 - [fait] Numerama · 2026-12-22 · **« Deux modèles beaucoup plus intelligents » : Anthropic lance Claude Opus 5.6 et Sonnet 5.6, dix jours après GPT-6.3 Astra** — Dix jours après GPT-6.3 Astra, Anthropic répond à OpenAI avec deux nouveaux modèles. Claude Opus 5.6 prend la tête du classement d'Artificial Analysis sans aug… <https://www.numerama.com/tech/2406021-deux-modeles-beaucoup-plus-intelligents-anthropic-lance-claude-opus-5-6-et-sonnet-5-6-dix-jours-apres-gpt-6-3-astra.html>
 - [fait] Next.ink · 2026-12-22 · **Google contredit Google sur les conséquences des aperçus IA pour le trafic web** — Les internautes cliquent beaucoup moins sur les liens quand l’IA leur fournit directement une réponse. Ce constat, partagé par bon nombre d’éditeurs de sites w… <https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/>
 - [fait] Next.ink · 2026-12-22 · **De nouveaux modèles d’IA chez Anthropic et OpenAI, avec toujours plus de restrictions** — À quelques jours de Noël, les LLM se ramassent à la pelle sous les sapins. Coup sur coup, Anthropic et OpenAI ont dévoilé de nouveaux modèles IA (n’en jetez pl… <https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/>
