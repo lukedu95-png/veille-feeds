@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-23 08:56 UTC
+Run : 2026-12-23 10:50 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -15,20 +15,20 @@ Run : 2026-12-23 08:56 UTC
 | Hacker News - front page | OK | 11 | 0 |
 | Forum Godot (top jour) | OK | 13 | 0 |
 | BlenderNation | OK | 10 | 0 |
-| 80 Level | OK | 10 | 0 |
-| GamesIndustry.biz | OK | 100 | 0 |
+| 80 Level | OK | 10 | 1 |
+| GamesIndustry.biz | OK | 100 | 1 |
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
-| KVR - top stories | OK | 30 | 0 |
+| KVR - top stories | OK | 30 | 2 |
 | KVR - instruments | OK | 30 | 0 |
-| KVR - effets | OK | 30 | 0 |
+| KVR - effets | OK | 30 | 1 |
 | Hugging Face - blog | OK | 100 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
 | GitHub - blog | OK | 10 | 0 |
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -39,11 +39,11 @@ Run : 2026-12-23 08:56 UTC
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
 | Bedroom Producers Blog | OK | 16 | 0 |
-| Rekkerd.org | OK | 100 | 0 |
+| Rekkerd.org | OK | 100 | 1 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 0 |
-| Next.ink | OK | 50 | 1 |
+| The Verge - IA | OK | 10 | 1 |
+| Numerama | OK | 15 | 3 |
+| Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |

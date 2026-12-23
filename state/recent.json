@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-22",
-  "title": "Newer Version of Godot Project Doesn't Produce Working TaskBar Icon",
-  "link": "https://forum.godotengine.org/t/newer-version-of-godot-project-doesnt-produce-working-taskbar-icon/149000",
-  "summary": "Godot Version 4.7.2 stable Question I have two versions of the same Godot project in 4.7.2. A current version, and old backup which is a month old. On the new…",
-  "at": "2026-12-22T07:29:44.247749+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-22",
-  "title": "Shaping an Atmospheric Medieval Castle Village in the Mountains Using a Mid-Poly Workflow",
-  "link": "https://80.lv/articles/shaping-an-atmospheric-medieval-castle-village-in-the-mountains-using-a-mid-poly-workflow/",
-  "summary": "Xinrun Liu discussed implementing a Nanite-based mid-poly workflow for faster and easier scene creation, explained how she used a single tileable wood material…",
-  "at": "2026-12-22T07:29:44.247749+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -638,5 +618,115 @@
   "link": "https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/",
   "summary": "OpenAI segmente un peu plus son offre avec un nouveau modèle frontière. GPT-Ada, dont le nom rend hommage à Ada Lovelace, est très exclusif : il n’est en effet…",
   "at": "2026-12-23T08:56:04.851004+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-23",
+  "title": "Grotesque Breathing Animation Made with Blender's Shape Keys",
+  "link": "https://80.lv/articles/grotesque-breathing-animation-made-with-blender-s-shape-keys/",
+  "summary": "Tomasz Woźniakowski shared a new work in his disturbingly attractive style.",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Jeu indé / marché",
+  "kind": "fait",
+  "src": "GamesIndustry.biz",
+  "date": "2026-12-23",
+  "title": "Do game subscription platforms owe developers more? | Opinion",
+  "link": "https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion",
+  "summary": "The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, an…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-23",
+  "title": "KV331 Audio updates SynthMaster to v3.5 with a new UI/UX, skin editor and stereo signal path",
+  "link": "https://www.kvraudio.com/news/kv331-audio-updates-synthmaster-to-v3-5-with-a-new-ui-ux-skin-editor-and-stereo-signal-path-70782?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70782",
+  "summary": "KV331 Audio has released SynthMaster 3.5 , a major new update to their flagship hybrid synth, which brings the following new features: Brand new customizable U…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-23",
+  "title": "Ample Sound Releases Cloud Drum 4 – Free Virtual Tongue Drum (VST2, VST3, AU & AAX)",
+  "link": "https://www.kvraudio.com/news/ample-sound-releases-cloud-drum-4-free-virtual-tongue-drum-vst2-vst3-au-and-aax-70783?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70783",
+  "summary": "Ample Sound has released Ample Percussion Cloud Drum 4 (APC4) , a free virtual steel tongue drum built on the new Ample China Traditional Percussion 4 architec…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-23",
+  "title": "Cozy Audio releases Time Room - 278 studio devices from five eras in one plug-in (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/cozy-audio-releases-time-room---278-studio-devices-from-five-eras-in-one-plug-in-au-and-vst3-70778?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70778",
+  "summary": "Cozy Audio has released Time Room , a plug-in \"with a whole studio inside\". Time Room includes 278 devices from five eras (the 60s, 70s, 80s, 2000s and now), f…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-23",
+  "title": "Quoting Boris Cherny",
+  "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+  "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more tha…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-23",
+  "title": "FREE: Subverb reverb effect plugin by Full Bucket Music",
+  "link": "https://rekkerd.org/free-subverb-reverb-effect-plugin-by-full-bucket-music/",
+  "summary": "Full Bucket Music has introduced a new reverb effect plugin for Windows and macOS (VST/VST3, AU, AAX and CLAP). An offspring of the tiny reverb unit within the…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-23",
+  "title": "This $99 phone has a vibe-codable OS",
+  "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+  "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone fr…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-23",
+  "title": "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoi…",
+  "link": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html",
+  "summary": "Pendant deux mois et demi, les évaluateurs de METR ont eu accès aux coulisses d’Anthropic, presque comme des salariés. Ils ont lu ce que les IA se disent entre…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-23",
+  "title": "« Époque formidable » ou « slop » : Anthropic publie d’un seul coup 222 notes de Claude sur la cryptographie et laisse les experts démêler le vrai du flou",
+  "link": "https://www.numerama.com/cyberguerre/2406947-epoque-formidable-ou-slop-anthropic-publie-dun-seul-coup-222-notes-de-claude-sur-la-cryptographie-et-laisse-les-experts-demeler-le-vrai-du-flou.html",
+  "summary": "Anthropic a publié d'un bloc des travaux signés par son IA Claude. Leur volume dépasse ce que les spécialistes peuvent relire à court terme.",
+  "at": "2026-12-23T10:50:06.521802+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-23",
+  "title": "LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
+  "link": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html",
+  "summary": "LM Studio, une des applications de référence pour faire tourner des IA en local sur Mac, lance Bionic sur iPhone et iPad. L'application permet de confier du tr…",
+  "at": "2026-12-23T10:50:06.521802+00:00"
  }
 ]
