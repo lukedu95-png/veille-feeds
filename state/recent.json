@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-23",
-  "title": "3d model is appering over a mesh but not every",
-  "link": "https://forum.godotengine.org/t/3d-model-is-appering-over-a-mesh-but-not-every/149085",
-  "summary": "Godot Version 4.7.2 Question Context first: I have a cube model so that if it is a ceiling and floor of another (redundantly) floor of a building it transparen…",
-  "at": "2026-12-23T07:10:32.753815+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-23",
-  "title": "Meta aurait partagé 90 To de livres piratés sur BitTorrent",
-  "link": "https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/",
-  "summary": "Meta aurait eu le sens du partage sur BitTorrent. Pour récupérer les livres piratés nécessaires à l’entraînement de ses modèles d’IA, le groupe aurait envoyé q…",
-  "at": "2026-12-23T07:10:32.753815+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Axmed`s Winter Jam",
-  "link": "https://itch.io/jam/axmeds-winter-jam",
-  "summary": "Hosted by Axmed Starts in 2026-12-23T12:00:00Z · Lasts 4 days 40 joined Ranked",
-  "at": "2026-12-23T07:10:32.753815+00:00"
- },
- {
   "cat": "Rapport à l'IA",
   "kind": "fait",
   "src": "Next.ink",
@@ -618,5 +588,55 @@
   "link": "https://www.numerama.com/pop-culture/2407815-dans-fable-coucher-avec-tout-le-monde-pourrait-vous-couter-tres-cher.html",
   "summary": "Playground Games a décidé de ne pas limiter le nombre de relations que l'on pourra avoir dans Fable. En revanche, des divorces à répétition pourraient bien vou…",
   "at": "2026-12-24T09:03:13.777249+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-24",
+  "title": "Wish you all merry christmass fellow developers!",
+  "link": "https://forum.godotengine.org/t/wish-you-all-merry-christmass-fellow-developers/149138",
+  "summary": "Merry christmass, i wish that all of your projects and games and dreams will come true someday, and that the future will bring happiness, also i wish you will…",
+  "at": "2026-12-24T10:53:50.110539+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-24",
+  "title": "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
+  "link": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
+  "summary": "Jusqu’où peut-on laisser les intelligences artificielles nous dépasser sans en perdre le contrôle ? Sam Altman aimerait que le gouvernement américain tranche l…",
+  "at": "2026-12-24T10:53:50.110539+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-24",
+  "title": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
+  "link": "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
+  "summary": "Un ballon, une peluche ou un camion à emballer avant ce soir ? Wrap Math, un site créé avec Muse, l'agent IA de Meta, calcule la quantité de papier à découper…",
+  "at": "2026-12-24T10:53:50.110539+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-24",
+  "title": "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des «…",
+  "link": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
+  "summary": "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans u…",
+  "at": "2026-12-24T10:53:50.110539+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-24",
+  "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
+  "link": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
+  "summary": "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiq…",
+  "at": "2026-12-24T10:53:50.110539+00:00"
  }
 ]
