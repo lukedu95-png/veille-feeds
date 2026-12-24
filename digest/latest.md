@@ -1,13 +1,12 @@
-# Digest veille — 2026-12-23 23:45 UTC (collecté sur les dernières 26 h)
-62 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-24 02:54 UTC (collecté sur les dernières 26 h)
+60 nouveaux éléments · 63/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **SAPPHIC HORROR JAM** — Hosted by earacorn , Harper Crane Starts in 2027-04-01T05:00:00Z · Lasts 30 days 39 joined <https://itch.io/jam/sapphic-horror-jam>
 - [fait] itch.io - jams à venir · ? · **Axmed`s Winter Jam** — Hosted by Axmed Starts in 2026-12-23T12:00:00Z · Lasts 4 days 40 joined Ranked <https://itch.io/jam/axmeds-winter-jam>
+- [fait] itch.io - jams à venir · ? · **The Organic Matters Jam** — Hosted by ORGANIC MATTERS Starts in 2027-01-04T09:00:01Z · Lasts 14 days 39 joined Next Page 1 of 6 <https://itch.io/jam/organic-matters-jam>
 
 ## Jeu indé / marché
 - [fait] GamesIndustry.biz · 2026-12-23 · **Do game subscription platforms owe developers more? | Opinion** — The role and influence of video game subscription services has become quite the industry talking point. Are services like PC Game Pass, PlayStation Network, an… <https://www.gamesindustry.biz/do-game-subscription-platforms-owe-developers-more-opinion>
-- [fait] Game Developer · 2026-12-22 · **Steam tightens rules around third-party events, eliminates Next Fest replacements** — Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says. <https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements>
 
 ## Musique
 - [fait] KVR - top stories · 2026-12-23 · **KV331 Audio updates SynthMaster to v3.5 with a new UI/UX, skin editor and stereo signal path** — KV331 Audio has released SynthMaster 3.5 , a major new update to their flagship hybrid synth, which brings the following new features: Brand new customizable U… <https://www.kvraudio.com/news/kv331-audio-updates-synthmaster-to-v3-5-with-a-new-ui-ux-skin-editor-and-stereo-signal-path-70782?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70782>
@@ -26,7 +25,6 @@
 - [fait] Rekkerd.org · 2026-12-23 · **FREE: Creator Essentials: Viral Editing Sounds Vol. 1 (limited time)** — Best Service has launched a limited time promotion on a collection of royalty-free sound effects. Creator Essentials: Viral Editing Sounds Vol. 1 is offered as… <https://rekkerd.org/free-creator-essentials-viral-editing-sounds-vol-1-limited-time/>
 - [fait] Rekkerd.org · 2026-12-23 · **FREE: PDC AutoFix for Ableton Live by Cableguys** — Cableguys has announced the release of a free one-click solution for Cableguys plugins that fixes a serious timing bug in Ableton Live’s PDC (plugin delay comp… <https://rekkerd.org/free-pdc-autofix-for-ableton-live-by-cableguys/>
 - [fait] Rekkerd.org · 2026-12-23 · **FREE: DustGlass digital delay plugin by Pointless Audio** — Pointless Audio has introduced a digital delay effect plugin for Windows, macOS and Linux (VST3, AU, CLAP and AAX). DustGlass takes its character from the AMS… <https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/>
-- [fait] KVR - top stories · 2026-12-22 · **Full Bucket Music releases Full Bucket Subverb for Windows and macOS (Free VST2, VST3, CLAP, AU & AAX)** — Full Bucket Music has released Full Bucket Subverb , a free crude algorithmic reverb plug-in for Windows and macOS (VST2/VST3/CLAP/AU/AAX). It is written in na… <https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774>
 
 ## Opportunités IA
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-23 · **Quoting Boris Cherny** — When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more tha… <https://simonwillison.net/2026/Dec/23/boris-cherny/>
@@ -36,6 +34,7 @@
 - [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-23 · **Open Source for Cyber Defense. 🦾** —  <https://www.youtube.com/shorts/UN-adq4Lj9E>
 - [fait] GitHub (YouTube : GitHub) · 2026-12-23 · **What Octoverse 2026 reveals about AI agents and developer growth | S02E10 | The GitHub Podcast** — In episode 10 of The GitHub Podcast Season 2, Cassidy Williams sits down with Tala from GitHub's Business Insights team to unpack the Octoverse 2026 report. Ta… <https://www.youtube.com/watch?v=8yOpC2schvk>
 - [fait] Runway (YouTube : Runway) · 2026-12-23 · **Runway AI Tutorial for Beginners | Official 2027 Guide** — Try Runway: https://app.runwayml.com Learn how to use Runway to create images and make your first AI video. In this beginner’s tutorial, I’ll show you how to a… <https://www.youtube.com/watch?v=6Q3Of2bVS8E>
+- [avis] Simon Willison (tests d'outils IA) · 2026-12-23 · **Datasette Edit (Datasette Advent Day 23)** — Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and… <https://simonwillison.net/2026/Dec/23/datasette-edit/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-22 · **Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)** — Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In to… <https://simonwillison.net/2026/Dec/22/opentelemetry-traces/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-22 · **datasette-export-database 0.3a3** — Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Op… <https://simonwillison.net/2026/Dec/22/datasette-export-database/>
 
@@ -65,7 +64,6 @@
 - [fait] Numerama · 2026-12-23 · **En rentrant de la Lune, Apollo 8 aurait photographié un essai nucléaire chinois : une IA repère ce détail resté inaperçu pendant 58 ans** — Une photo de la Terre prise par la mission lunaire Apollo 8 refait surface sur les réseaux sociaux. On y voit un flash longtemps passé inaperçu qui, selon une… <https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html>
 - [fait] Next.ink · 2026-12-23 · **Les vrais experts de Grammarly obtiennent réparation pour leurs doubles IA** — Grammarly, le correcteur grammatical et orthographique en ligne, a accepté un accord à l’amiable avec des auteurs spoliés par sa fonction de révision de textes… <https://next.ink/275453/les-vrais-experts-de-grammarly-obtiennent-reparation-pour-leurs-doubles-ia/>
 - [fait] Next.ink · 2026-12-23 · **Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt** — La France n’est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C’est le cas également du Portugal qui, ce 22 décembre, a… <https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/>
-- [fait] The Verge - IA · 2026-12-22 · **Grammarly settles lawsuit from authors over its AI ‘expert review’ feature** — Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its "Expert Review" AI feature that used the names of… <https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement>
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-12-23 · **3d model is appering over a mesh but not every** — Godot Version 4.7.2 Question Context first: I have a cube model so that if it is a ceiling and floor of another (redundantly) floor of a building it transparen… <https://forum.godotengine.org/t/3d-model-is-appering-over-a-mesh-but-not-every/149085>

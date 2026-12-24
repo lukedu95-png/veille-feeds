@@ -1,45 +1,5 @@
 [
  {
-  "cat": "Jeu indé / marché",
-  "kind": "fait",
-  "src": "Game Developer",
-  "date": "2026-12-22",
-  "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-  "link": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-  "summary": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
-  "at": "2026-12-22T23:53:10.334828+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - top stories",
-  "date": "2026-12-22",
-  "title": "Full Bucket Music releases Full Bucket Subverb for Windows and macOS (Free VST2, VST3, CLAP, AU & AAX)",
-  "link": "https://www.kvraudio.com/news/full-bucket-music-releases-full-bucket-subverb-for-windows-and-macos-free-vst2-vst3-clap-au-and-aax-70774?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70774",
-  "summary": "Full Bucket Music has released Full Bucket Subverb , a free crude algorithmic reverb plug-in for Windows and macOS (VST2/VST3/CLAP/AU/AAX). It is written in na…",
-  "at": "2026-12-22T23:53:10.334828+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-22",
-  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-  "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of…",
-  "at": "2026-12-22T23:53:10.334828+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "SAPPHIC HORROR JAM",
-  "link": "https://itch.io/jam/sapphic-horror-jam",
-  "summary": "Hosted by earacorn , Harper Crane Starts in 2027-04-01T05:00:00Z · Lasts 30 days 39 joined",
-  "at": "2026-12-22T23:53:10.334828+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "avis",
   "src": "Simon Willison (tests d'outils IA)",
@@ -618,5 +578,25 @@
   "link": "https://www.youtube.com/watch?v=JMzCxBFsUSo",
   "summary": "Learn how to share your DaVinci Resolve timeline with clients and collaborators remotely. This video shows you how to set up a direct monitoring session, confi…",
   "at": "2026-12-23T23:45:55.854719+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-23",
+  "title": "Datasette Edit (Datasette Advent Day 23)",
+  "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+  "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and…",
+  "at": "2026-12-24T02:54:23.335678+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "The Organic Matters Jam",
+  "link": "https://itch.io/jam/organic-matters-jam",
+  "summary": "Hosted by ORGANIC MATTERS Starts in 2027-01-04T09:00:01Z · Lasts 14 days 39 joined Next Page 1 of 6",
+  "at": "2026-12-24T02:54:23.335678+00:00"
  }
 ]
