@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-24 07:21 UTC (collecté sur les dernières 26 h)
-59 nouveaux éléments · 47/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-24 09:03 UTC (collecté sur les dernières 26 h)
+62 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Axmed`s Winter Jam** — Hosted by Axmed Starts in 2026-12-23T12:00:00Z · Lasts 4 days 40 joined Ranked <https://itch.io/jam/axmeds-winter-jam>
@@ -37,6 +37,7 @@
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-23 · **Datasette Edit (Datasette Advent Day 23)** — Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and… <https://simonwillison.net/2026/Dec/23/datasette-edit/>
 
 ## Outils gratuits
+- [fait] BlenderNation · 2026-12-24 · **Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks** — PromptKettle released a free sample from the Airport Ground Support Vehicle Kit: an electric baggage tractor, a covered baggage cart, a safety cone and a pair… <https://www.blendernation.com/2026/12/24/free-model-download-airport-ground-support-vehicles-baggage-tractor-cart-cone-and-chocks/>
 - [fait] 80 Level · 2026-12-23 · **Grotesque Breathing Animation Made with Blender's Shape Keys** — Tomasz Woźniakowski shared a new work in his disturbingly attractive style. <https://80.lv/articles/grotesque-breathing-animation-made-with-blender-s-shape-keys/>
 - [avis] Hacker News - front page · 2026-12-23 · **Shellvetica** — Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 635 # Comments: 104 <https://eieio.games/shellvetica/>
 - [fait] BlenderNation · 2026-12-23 · **Create Low Poly Vehicles** — Ryan King Art shows how to model three low poly vehicles in Blender. Source <https://www.blendernation.com/2026/12/23/create-low-poly-vehicles/>
@@ -46,6 +47,8 @@
 - [fait] 80 Level · 2026-12-23 · **Sparseal Makes Its 3D Modeling & Texturing App Uniform Free** — A timely Christmas surprise. <https://80.lv/articles/sparseal-makes-its-3d-modeling-texturing-app-uniform-free/>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-24 · **Votre Muse a désormais sa propre adresse mail en France** — Muse, l'agent IA de Meta, peut désormais avoir sa propre adresse mail en France. Il peut recevoir vos messages et en envoyer depuis une boîte en @muse.ai, sans… <https://www.numerama.com/tech/2407837-votre-muse-a-desormais-sa-propre-adresse-mail-en-france.html>
+- [fait] Numerama · 2026-12-24 · **Dans Fable, coucher avec tout le monde pourrait vous coûter très cher** — Playground Games a décidé de ne pas limiter le nombre de relations que l'on pourra avoir dans Fable. En revanche, des divorces à répétition pourraient bien vou… <https://www.numerama.com/pop-culture/2407815-dans-fable-coucher-avec-tout-le-monde-pourrait-vous-couter-tres-cher.html>
 - [fait] Next.ink · 2026-12-23 · **Meta aurait partagé 90 To de livres piratés sur BitTorrent** — Meta aurait eu le sens du partage sur BitTorrent. Pour récupérer les livres piratés nécessaires à l’entraînement de ses modèles d’IA, le groupe aurait envoyé q… <https://next.ink/275292/meta-aurait-partage-90-to-de-livres-pirates-sur-bittorrent/>
 - [fait] Next.ink · 2026-12-23 · **☕️ GPT-Ada, le nouveau modèle IA d’OpenAI très VIP** — OpenAI segmente un peu plus son offre avec un nouveau modèle frontière. GPT-Ada, dont le nom rend hommage à Ada Lovelace, est très exclusif : il n’est en effet… <https://next.ink/brief-article/gpt-ada-le-nouveau-modele-ia-dopenai-tres-vip/>
 - [fait] The Verge - IA · 2026-12-23 · **This $99 phone has a vibe-codable OS** — Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone fr… <https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os>
