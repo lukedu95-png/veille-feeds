@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-24 02:54 UTC (collecté sur les dernières 26 h)
-60 nouveaux éléments · 63/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-24 07:21 UTC (collecté sur les dernières 26 h)
+59 nouveaux éléments · 47/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Axmed`s Winter Jam** — Hosted by Axmed Starts in 2026-12-23T12:00:00Z · Lasts 4 days 40 joined Ranked <https://itch.io/jam/axmeds-winter-jam>
@@ -35,8 +35,6 @@
 - [fait] GitHub (YouTube : GitHub) · 2026-12-23 · **What Octoverse 2026 reveals about AI agents and developer growth | S02E10 | The GitHub Podcast** — In episode 10 of The GitHub Podcast Season 2, Cassidy Williams sits down with Tala from GitHub's Business Insights team to unpack the Octoverse 2026 report. Ta… <https://www.youtube.com/watch?v=8yOpC2schvk>
 - [fait] Runway (YouTube : Runway) · 2026-12-23 · **Runway AI Tutorial for Beginners | Official 2027 Guide** — Try Runway: https://app.runwayml.com Learn how to use Runway to create images and make your first AI video. In this beginner’s tutorial, I’ll show you how to a… <https://www.youtube.com/watch?v=6Q3Of2bVS8E>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-23 · **Datasette Edit (Datasette Advent Day 23)** — Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and… <https://simonwillison.net/2026/Dec/23/datasette-edit/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-22 · **Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)** — Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In to… <https://simonwillison.net/2026/Dec/22/opentelemetry-traces/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-22 · **datasette-export-database 0.3a3** — Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Op… <https://simonwillison.net/2026/Dec/22/datasette-export-database/>
 
 ## Outils gratuits
 - [fait] 80 Level · 2026-12-23 · **Grotesque Breathing Animation Made with Blender's Shape Keys** — Tomasz Woźniakowski shared a new work in his disturbingly attractive style. <https://80.lv/articles/grotesque-breathing-animation-made-with-blender-s-shape-keys/>
@@ -66,6 +64,7 @@
 - [fait] Next.ink · 2026-12-23 · **Le Portugal passe en « mode alerte » face aux cyberattaques et pointe l’IA du doigt** — La France n’est pas le seul pays européen à crouler sous les cyberattaques et les fuites de données. C’est le cas également du Portugal qui, ce 22 décembre, a… <https://next.ink/275365/le-portugal-passe-en-mode-alerte-face-aux-cyberattaques-et-pointe-lia-du-doigt/>
 
 ## Risques outils
+- [avis] Forum Godot (top jour) · 2026-12-24 · **How to get the left and right angle of a wall using the get_wall_normal() function** — Godot Version godot 4.4 Question im trying to make a wall run and i want to know what the left or right angle of a wall specifically using the get_wall_normal(… <https://forum.godotengine.org/t/how-to-get-the-left-and-right-angle-of-a-wall-using-the-get-wall-normal-function/149137>
 - [avis] Forum Godot (top jour) · 2026-12-23 · **3d model is appering over a mesh but not every** — Godot Version 4.7.2 Question Context first: I have a cube model so that if it is a ceiling and floor of another (redundantly) floor of a building it transparen… <https://forum.godotengine.org/t/3d-model-is-appering-over-a-mesh-but-not-every/149085>
 - [fait] Godot - blog · 2026-12-23 · **Dev snapshot: Godot 4.9 dev 1** — One last gift before the holidays! <https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/>
 - [avis] Forum Godot (top jour) · 2026-12-23 · **Dev snapshot: Godot 4.9 dev 1** — One last gift before the holidays! Separate rendering thread by default, multi-node snapping, substring highlights, resizable scrollbars, and more await in our… <https://forum.godotengine.org/t/dev-snapshot-godot-4-9-dev-1/149121>

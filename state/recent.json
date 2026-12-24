@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-22",
-  "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-  "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-  "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In to…",
-  "at": "2026-12-23T02:52:26.242126+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-22",
-  "title": "datasette-export-database 0.3a3",
-  "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-  "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Op…",
-  "at": "2026-12-23T02:52:26.242126+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -598,5 +578,15 @@
   "link": "https://itch.io/jam/organic-matters-jam",
   "summary": "Hosted by ORGANIC MATTERS Starts in 2027-01-04T09:00:01Z · Lasts 14 days 39 joined Next Page 1 of 6",
   "at": "2026-12-24T02:54:23.335678+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-24",
+  "title": "How to get the left and right angle of a wall using the get_wall_normal() function",
+  "link": "https://forum.godotengine.org/t/how-to-get-the-left-and-right-angle-of-a-wall-using-the-get-wall-normal-function/149137",
+  "summary": "Godot Version godot 4.4 Question im trying to make a wall run and i want to know what the left or right angle of a wall specifically using the get_wall_normal(…",
+  "at": "2026-12-24T07:21:37.529042+00:00"
  }
 ]
