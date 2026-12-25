@@ -418,5 +418,45 @@
   "link": "https://forum.godotengine.org/t/nine-is-out-now-a-free-godot-puzzle-platformer/149171",
   "summary": "Hey all! I just released Nine , a wordless pixel-art puzzle-platformer I made in Godot. You can play it free in your browser on itch.io . Its simple, but hopef…",
   "at": "2026-12-25T07:38:16.039757+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-25",
+  "title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained",
+  "link": "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/",
+  "summary": "Richard Yot gives a condensed overview of rendering technology, starting with raster engines and moving to ray tracing a and full spectral renderers. Worth a w…",
+  "at": "2026-12-25T09:16:17.689333+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-25",
+  "title": "DustGlass is a FREE granular delay built with code from Mutable Instruments’ Beads",
+  "link": "https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/",
+  "summary": "Pointless Audio’s new free granular delay, DustGlass, lets you freeze the echoes and turn them into a pad. This one’s a lot of fun for ambient work. For exampl…",
+  "at": "2026-12-25T09:16:17.689333+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-25",
+  "title": "Play string chords with one finger in Filipe Leitão’s FREE Kontakt Player library",
+  "link": "https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/",
+  "summary": "Felipe Leitão has released Evolving String Chords, a free sample library for Kontakt Player. There are some really nice string sounds here, so if you already h…",
+  "at": "2026-12-25T09:16:17.689333+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-25",
+  "title": "BandLab Studio is no longer free, will require a subscription to open your old projects",
+  "link": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/",
+  "summary": "BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song…",
+  "at": "2026-12-25T09:16:17.689333+00:00"
  }
 ]

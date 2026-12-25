@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-25 07:38 UTC (collecté sur les dernières 26 h)
-42 nouveaux éléments · 59/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-25 09:16 UTC (collecté sur les dernières 26 h)
+46 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **New Year, New Jam 2027** — Hosted by The Magical Gurl , Expanding Universe Games , TwoHotMilfs.Studio Starts in 2026-12-31T05:00:00Z · Lasts 28 days 47 joined <https://itch.io/jam/new-year-new-jam-2027>
@@ -7,6 +7,9 @@
 - [fait] itch.io - jams à venir · ? · **JUMPY JAM** — Hosted by EvgeniiParanko , Anchous_blupblup Starts in 2026-12-25T06:00:00Z · Lasts 3 days 41 joined Ranked <https://itch.io/jam/tiny-jumpy-jam>
 
 ## Musique
+- [fait] Bedroom Producers Blog · 2026-12-25 · **DustGlass is a FREE granular delay built with code from Mutable Instruments’ Beads** — Pointless Audio’s new free granular delay, DustGlass, lets you freeze the echoes and turn them into a pad. This one’s a lot of fun for ambient work. For exampl… <https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/>
+- [fait] Bedroom Producers Blog · 2026-12-25 · **Play string chords with one finger in Filipe Leitão’s FREE Kontakt Player library** — Felipe Leitão has released Evolving String Chords, a free sample library for Kontakt Player. There are some really nice string sounds here, so if you already h… <https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/>
+- [fait] Bedroom Producers Blog · 2026-12-25 · **BandLab Studio is no longer free, will require a subscription to open your old projects** — BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song… <https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/>
 - [fait] KVR - top stories · 2026-12-24 · **discoDSP updates TED-8 to 1.7, OB-Xd to 4.4, Discovery Pro to 9.11, Corona to 7.2 and more** — discoDSP has released TED-8 1.7, with a redesigned panel and a screen for each LFO, and OB-Xd 4.4, with a new 4-pole filter. There are also updates to Discover… <https://www.kvraudio.com/news/discodsp-updates-ted-8-to-1-7-ob-xd-to-4-4-discovery-pro-to-9-11-corona-to-7-2-and-more-70818?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70818>
 - [fait] KVR - top stories · 2026-12-24 · **Crave DSP releases Crave EQ 3** — Crave DSP has released Crave EQ 3 , a major new version of its 32-band parametric equalizer for mixing and mastering. Version 3 brings continuously variable sl… <https://www.kvraudio.com/news/crave-dsp-releases-crave-eq-3-70823?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70823>
 - [fait] KVR - top stories · 2026-12-24 · **Rast Sound releases Mad Filter v2.0 - free until January 10th** — Rast Sound has released Mad Filter 2 , a major update to its creative filter plug-in for macOS and Windows. Redesigned from the ground up with new analog-inspi… <https://www.kvraudio.com/news/rast-sound-releases-mad-filter-v2-0---free-until-january-10th-70802?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70802>
@@ -28,6 +31,7 @@
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-24 · **Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)** — Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases… <https://simonwillison.net/2026/Dec/24/dbshare-town/>
 
 ## Outils gratuits
+- [fait] BlenderNation · 2026-12-25 · **How Ray Tracing Works in Blender – 50 Years of Rendering Explained** — Richard Yot gives a condensed overview of rendering technology, starting with raster engines and moving to ray tracing a and full spectral renderers. Worth a w… <https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/>
 - [fait] BlenderNation · 2026-12-24 · **Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks** — PromptKettle released a free sample from the Airport Ground Support Vehicle Kit: an electric baggage tractor, a covered baggage cart, a safety cone and a pair… <https://www.blendernation.com/2026/12/24/free-model-download-airport-ground-support-vehicles-baggage-tractor-cart-cone-and-chocks/>
 - [avis] Hacker News - front page · 2026-12-24 · **Jensen Huang says Nvidia will now be a frontier AI model company** — Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/i… <https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda>
 - [fait] 80 Level · 2026-12-24 · **80 Level Contest: Win Steam Keys for Olga, Spooky Cozy Mystery Game** — Relax and unveil the mysteries of Olga - Episode 1 . For free if you win one of the Steam keys in our giveaway! <https://80.lv/articles/80-level-contest-win-steam-keys-for-olga-spooky-cozy-mystery-game/>
