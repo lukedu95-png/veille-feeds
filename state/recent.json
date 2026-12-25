@@ -1,15 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-24",
-  "title": "How to get the left and right angle of a wall using the get_wall_normal() function",
-  "link": "https://forum.godotengine.org/t/how-to-get-the-left-and-right-angle-of-a-wall-using-the-get-wall-normal-function/149137",
-  "summary": "Godot Version godot 4.4 Question im trying to make a wall run and i want to know what the left or right angle of a wall specifically using the get_wall_normal(…",
-  "at": "2026-12-24T07:21:37.529042+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -458,5 +448,15 @@
   "link": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/",
   "summary": "BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song…",
   "at": "2026-12-25T09:16:17.689333+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-25",
+  "title": "Blender Jobs for December 25, 2026",
+  "link": "https://www.blendernation.com/2026/12/25/blender-jobs-for-december-25-2026/",
+  "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Character & Background Artist For more jobs, look here. Source",
+  "at": "2026-12-25T11:01:58.558976+00:00"
  }
 ]
