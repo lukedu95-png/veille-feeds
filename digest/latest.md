@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-24 23:35 UTC (collecté sur les dernières 26 h)
-45 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-25 02:45 UTC (collecté sur les dernières 26 h)
+42 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **The Organic Matters Jam** — Hosted by ORGANIC MATTERS Starts in 2027-01-04T09:00:01Z · Lasts 14 days 39 joined Next Page 1 of 6 <https://itch.io/jam/organic-matters-jam>
@@ -18,7 +18,6 @@
 - [fait] Bedroom Producers Blog · 2026-12-24 · **Fracture Sounds releases Blueprint: Angelic Choir: a FREE vocal ensemble for Kontakt 8 Player** — Developer Fracture Sounds has released Blueprint: Angelic Choir, a free vocal ensemble for Kontakt 8 Player. I’m running out of ways to say how much I love Fra… <https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/>
 - [fait] Rekkerd.org · 2026-12-24 · **Reveal Sound updates Spire synthesizer to v1.5.50 incl. wavetable oscillator** — Reveal Sound has announced the release of a major update to its software synthesizer instrument. A free update for existing users, version 1.5.50 of Spire brin… <https://rekkerd.org/reveal-sound-updates-spire-synthesizer-to-v1-5-50-incl-wavetable-oscillator/>
 - [fait] Rekkerd.org · 2026-12-24 · **FREE: Speldosa Music Box instrument by Klevgrand (limited time)** — Klevgrand has announced a limited time promotion on its virtual instrument created in collaboration with Wintergatan. A Christmas present, Speldosa is offered… <https://rekkerd.org/free-speldosa-music-box-instrument-by-klevgrand-limited-time/>
-- [fait] Rekkerd.org · 2026-12-23 · **FREE: DustGlass digital delay plugin by Pointless Audio** — Pointless Audio has introduced a digital delay effect plugin for Windows, macOS and Linux (VST3, AU, CLAP and AAX). DustGlass takes its character from the AMS… <https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/>
 
 ## Opportunités IA
 - [fait] GitHub - changelog · 2026-12-24 · **Automations cron trigger and more in Copilot for JetBrains** — This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also… <https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/>
@@ -55,6 +54,4 @@
 - [avis] Forum Godot (top jour) · 2026-12-24 · **Do you use C# or GDScript?** — Do you perfer to use C# or GDScript when programming in Godot, or something else via GDExtension? Because all have pros and cons. I personally use GDScript for… <https://forum.godotengine.org/t/do-you-use-c-or-gdscript/149149>
 - [avis] Forum Godot (top jour) · 2026-12-24 · **Window Transparency Issue** — Godot Version 4.8 Ive been working on a desktop pet. When i run it it works as fine and is transparent. However when sent to my friend and he runs it the trans… <https://forum.godotengine.org/t/window-transparency-issue/149154>
 - [avis] Forum Godot (top jour) · 2026-12-24 · **Godot keeps freezing when buillding the project** — Godot Version A custom 4.8.mono build from the LimboAI github page Operating System: Linux Fedora 45 Workstation Question Hi! So I’ve been experiencing some is… <https://forum.godotengine.org/t/godot-keeps-freezing-when-buillding-the-project/149153>
-- [fait] ComfyUI - releases · 2026-12-23 · **v0.50.0** — What's Changed Optimize resident quantized weights for GEMM by @rattus128 in #17861 Fix portable release CI. by @comfyanonymous in #18461 Update workflow templ… <https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0>
-- [fait] Blackmagic Design (YouTube : Blackmagic Design) · 2026-12-23 · **How to Set Up a Remote Monitoring Session in DaVinci Resolve** — Learn how to share your DaVinci Resolve timeline with clients and collaborators remotely. This video shows you how to set up a direct monitoring session, confi… <https://www.youtube.com/watch?v=JMzCxBFsUSo>
 

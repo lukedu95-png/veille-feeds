@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI - releases",
-  "date": "2026-12-23",
-  "title": "v0.50.0",
-  "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
-  "summary": "What's Changed Optimize resident quantized weights for GEMM by @rattus128 in #17861 Fix portable release CI. by @comfyanonymous in #18461 Update workflow templ…",
-  "at": "2026-12-23T23:45:55.854719+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-23",
-  "title": "FREE: DustGlass digital delay plugin by Pointless Audio",
-  "link": "https://rekkerd.org/free-dustglass-digital-delay-plugin-by-pointless-audio/",
-  "summary": "Pointless Audio has introduced a digital delay effect plugin for Windows, macOS and Linux (VST3, AU, CLAP and AAX). DustGlass takes its character from the AMS…",
-  "at": "2026-12-23T23:45:55.854719+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "Blackmagic Design (YouTube : Blackmagic Design)",
-  "date": "2026-12-23",
-  "title": "How to Set Up a Remote Monitoring Session in DaVinci Resolve",
-  "link": "https://www.youtube.com/watch?v=JMzCxBFsUSo",
-  "summary": "Learn how to share your DaVinci Resolve timeline with clients and collaborators remotely. This video shows you how to set up a direct monitoring session, confi…",
-  "at": "2026-12-23T23:45:55.854719+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "avis",
   "src": "Simon Willison (tests d'outils IA)",
