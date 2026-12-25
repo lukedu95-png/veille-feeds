@@ -1,86 +1,6 @@
 [
  {
   "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-24",
-  "title": "Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks",
-  "link": "https://www.blendernation.com/2026/12/24/free-model-download-airport-ground-support-vehicles-baggage-tractor-cart-cone-and-chocks/",
-  "summary": "PromptKettle released a free sample from the Airport Ground Support Vehicle Kit: an electric baggage tractor, a covered baggage cart, a safety cone and a pair…",
-  "at": "2026-12-24T09:03:13.777249+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-24",
-  "title": "Votre Muse a désormais sa propre adresse mail en France",
-  "link": "https://www.numerama.com/tech/2407837-votre-muse-a-desormais-sa-propre-adresse-mail-en-france.html",
-  "summary": "Muse, l'agent IA de Meta, peut désormais avoir sa propre adresse mail en France. Il peut recevoir vos messages et en envoyer depuis une boîte en @muse.ai, sans…",
-  "at": "2026-12-24T09:03:13.777249+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-24",
-  "title": "Dans Fable, coucher avec tout le monde pourrait vous coûter très cher",
-  "link": "https://www.numerama.com/pop-culture/2407815-dans-fable-coucher-avec-tout-le-monde-pourrait-vous-couter-tres-cher.html",
-  "summary": "Playground Games a décidé de ne pas limiter le nombre de relations que l'on pourra avoir dans Fable. En revanche, des divorces à répétition pourraient bien vou…",
-  "at": "2026-12-24T09:03:13.777249+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-24",
-  "title": "Wish you all merry christmass fellow developers!",
-  "link": "https://forum.godotengine.org/t/wish-you-all-merry-christmass-fellow-developers/149138",
-  "summary": "Merry christmass, i wish that all of your projects and games and dreams will come true someday, and that the future will bring happiness, also i wish you will…",
-  "at": "2026-12-24T10:53:50.110539+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-24",
-  "title": "« Plus intelligents que les humains à certains égards » : le patron d’OpenAI veut qu’on limite les capacités des modèles d’IA et appelle l’État à intervenir",
-  "link": "https://www.numerama.com/tech/2407823-plus-intelligents-que-les-humains-a-certains-egards-le-patron-dopenai-veut-quon-limite-les-capacites-des-modeles-dia-et-appelle-letat-a-intervenir.html",
-  "summary": "Jusqu’où peut-on laisser les intelligences artificielles nous dépasser sans en perdre le contrôle ? Sam Altman aimerait que le gouvernement américain tranche l…",
-  "at": "2026-12-24T10:53:50.110539+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-24",
-  "title": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
-  "link": "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
-  "summary": "Un ballon, une peluche ou un camion à emballer avant ce soir ? Wrap Math, un site créé avec Muse, l'agent IA de Meta, calcule la quantité de papier à découper…",
-  "at": "2026-12-24T10:53:50.110539+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-24",
-  "title": "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des «…",
-  "link": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
-  "summary": "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans u…",
-  "at": "2026-12-24T10:53:50.110539+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-24",
-  "title": "IA générative : la quantification des LLM expliquée simplement, avec Qwen4-35B-A3B",
-  "link": "https://next.ink/275480/ia-generative-la-quantification-des-llm-expliquee-simplement-avec-qwen4-35b-a3b/",
-  "summary": "La quantification consiste à réduire l’espace occupé en mémoire par les grands modèles de langage, permettant ainsi de les faire tourner sur des cartes graphiq…",
-  "at": "2026-12-24T10:53:50.110539+00:00"
- },
- {
-  "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
   "date": "2026-12-24",
@@ -458,5 +378,95 @@
   "link": "https://www.blendernation.com/2026/12/25/blender-jobs-for-december-25-2026/",
   "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Character & Background Artist For more jobs, look here. Source",
   "at": "2026-12-25T11:01:58.558976+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-25",
+  "title": "Scaling issue in 3D project",
+  "link": "https://forum.godotengine.org/t/scaling-issue-in-3d-project/149181",
+  "summary": "Godot Version GODOT-4.8 Question Hi everyone I am having a problem for past few weeks and I cant solve this scaling problem in my project, the way I animated t…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-25",
+  "title": "Ability System Trouble",
+  "link": "https://forum.godotengine.org/t/ability-system-trouble/149192",
+  "summary": "Godot Version 4.8 Question With my time with Godot I always wanted to make a modular ability system, mainly for 2D top-down or side scroller projects. I can bu…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-25",
+  "title": "Do you know some big efficiency boosters?",
+  "link": "https://forum.godotengine.org/t/do-you-know-some-big-efficiency-boosters/149193",
+  "summary": "I got a challenge from a friend, and i need to make game in a week with scope similar to game that took me 2 moths of work, i can’t stretch my time much, do yo…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-25",
+  "title": "Rigging Grease Pencil Characters in Blender",
+  "link": "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender/",
+  "summary": "Kenan Proffitt’s latest tutorial is a starter guide to creating Grease Pencil character rigs in Blender. You’ll learn how to build a rig for a 2D character and…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-25",
+  "title": "Holiday Cookies Tutorial",
+  "link": "https://www.blendernation.com/2026/12/25/holiday-cookies-tutorial/",
+  "summary": "Let’s use some nifty modeling tricks and physics simulation in Blender and create a holiday themed cookie plate. Source",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-25",
+  "title": "Pelican brass band Christmas carols",
+  "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+  "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipoppin…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-25",
+  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+  "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+  "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugi…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-25",
+  "title": "J’ai testé la conduite assistée de Volkswagen en Chine : loin d’être larguée, elle ose même forcer le passage comme un local",
+  "link": "https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html",
+  "summary": "Lors d’un déplacement à Xiamen, j’ai pris la place du conducteur dans trois nouveaux modèles prévus pour la Chine : ID. AURA T6, ID. UNYX 08 et ID. ERA 5X, mai…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-25",
+  "title": "Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day",
+  "link": "https://www.youtube.com/watch?v=8guZ2QbuBA8",
+  "summary": "Learn how GitHub Copilot Fusion decides when to use a single model and when to combine multiple models for demanding tasks. In this GitHub Copilot Day session,…",
+  "at": "2026-12-25T21:17:15.961906+00:00"
  }
 ]
