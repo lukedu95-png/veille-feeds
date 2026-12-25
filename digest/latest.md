@@ -1,8 +1,7 @@
-# Digest veille — 2026-12-25 02:45 UTC (collecté sur les dernières 26 h)
-42 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-25 07:38 UTC (collecté sur les dernières 26 h)
+42 nouveaux éléments · 59/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **The Organic Matters Jam** — Hosted by ORGANIC MATTERS Starts in 2027-01-04T09:00:01Z · Lasts 14 days 39 joined Next Page 1 of 6 <https://itch.io/jam/organic-matters-jam>
 - [fait] itch.io - jams à venir · ? · **New Year, New Jam 2027** — Hosted by The Magical Gurl , Expanding Universe Games , TwoHotMilfs.Studio Starts in 2026-12-31T05:00:00Z · Lasts 28 days 47 joined <https://itch.io/jam/new-year-new-jam-2027>
 - [fait] itch.io - jams à venir · ? · **KA-Mas Jam** — Hosted by KAPLAY Starts in 2026-12-25T12:00:00Z · Lasts 16 days 42 joined Ranked Featured <https://itch.io/jam/kamas-jam>
 - [fait] itch.io - jams à venir · ? · **JUMPY JAM** — Hosted by EvgeniiParanko , Anchous_blupblup Starts in 2026-12-25T06:00:00Z · Lasts 3 days 41 joined Ranked <https://itch.io/jam/tiny-jumpy-jam>
@@ -27,7 +26,6 @@
 - [fait] Two Minute Papers (YouTube : Two Minute Papers) · 2026-12-24 · **DeepSeek’s New AI: This Is Where It Gets Insane** —  <https://www.youtube.com/shorts/0m_ksWy_J9c>
 - [fait] Two Minute Papers (YouTube : Two Minute Papers) · 2026-12-24 · **OpenAI's AI Took On A Million Dollar Math Problem** —  <https://www.youtube.com/shorts/sv32lXG0BRQ>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-24 · **Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)** — Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases… <https://simonwillison.net/2026/Dec/24/dbshare-town/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-23 · **Datasette Edit (Datasette Advent Day 23)** — Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and… <https://simonwillison.net/2026/Dec/23/datasette-edit/>
 
 ## Outils gratuits
 - [fait] BlenderNation · 2026-12-24 · **Free Model Download: Airport Ground Support Vehicles – Baggage Tractor, Cart, Cone and Chocks** — PromptKettle released a free sample from the Airport Ground Support Vehicle Kit: an electric baggage tractor, a covered baggage cart, a safety cone and a pair… <https://www.blendernation.com/2026/12/24/free-model-download-airport-ground-support-vehicles-baggage-tractor-cart-cone-and-chocks/>
@@ -49,6 +47,8 @@
 - [fait] Next.ink · 2026-12-24 · **Mistral AI lance Discovery, un laboratoire de recherche scientifique inspiré des Bell Labs** — Mistral AI annonce le lancement d’une nouvelle équipe, inspirée des célèbres Bell Labs, dont l’objectif sera de faire progresser la recherche scientifique « gr… <https://next.ink/275393/mistral-ai-lance-discovery-un-laboratoire-de-recherche-scientifique-inspire-des-bell-labs/>
 
 ## Risques outils
+- [avis] Forum Godot (top jour) · 2026-12-25 · **Nodes/Functions for the Player and Mob Spawner Start Early** — Godot Version 4.7.2 Question I have progressed further in creating a 2D, vertical, shoot’em up game, but even when using the Godot Documentation tutorial here… <https://forum.godotengine.org/t/nodes-functions-for-the-player-and-mob-spawner-start-early/149168>
+- [avis] Forum Godot (top jour) · 2026-12-25 · **Nine is out now! A free Godot puzzle-platformer!** — Hey all! I just released Nine , a wordless pixel-art puzzle-platformer I made in Godot. You can play it free in your browser on itch.io . Its simple, but hopef… <https://forum.godotengine.org/t/nine-is-out-now-a-free-godot-puzzle-platformer/149171>
 - [avis] Forum Godot (top jour) · 2026-12-24 · **How to get the left and right angle of a wall using the get_wall_normal() function** — Godot Version godot 4.4 Question im trying to make a wall run and i want to know what the left or right angle of a wall specifically using the get_wall_normal(… <https://forum.godotengine.org/t/how-to-get-the-left-and-right-angle-of-a-wall-using-the-get-wall-normal-function/149137>
 - [avis] Forum Godot (top jour) · 2026-12-24 · **Wish you all merry christmass fellow developers!** — Merry christmass, i wish that all of your projects and games and dreams will come true someday, and that the future will bring happiness, also i wish you will… <https://forum.godotengine.org/t/wish-you-all-merry-christmass-fellow-developers/149138>
 - [avis] Forum Godot (top jour) · 2026-12-24 · **Do you use C# or GDScript?** — Do you perfer to use C# or GDScript when programming in Godot, or something else via GDExtension? Because all have pros and cons. I personally use GDScript for… <https://forum.godotengine.org/t/do-you-use-c-or-gdscript/149149>
