@@ -3,46 +3,6 @@
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
-  "date": "2026-12-24",
-  "title": "Window Transparency Issue",
-  "link": "https://forum.godotengine.org/t/window-transparency-issue/149154",
-  "summary": "Godot Version 4.8 Ive been working on a desktop pet. When i run it it works as fine and is transparent. However when sent to my friend and he runs it the trans…",
-  "at": "2026-12-24T23:35:54.562214+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-24",
-  "title": "Godot keeps freezing when buillding the project",
-  "link": "https://forum.godotengine.org/t/godot-keeps-freezing-when-buillding-the-project/149153",
-  "summary": "Godot Version A custom 4.8.mono build from the LimboAI github page Operating System: Linux Fedora 45 Workstation Question Hi! So I’ve been experiencing some is…",
-  "at": "2026-12-24T23:35:54.562214+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-24",
-  "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-  "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-  "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases…",
-  "at": "2026-12-24T23:35:54.562214+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "JUMPY JAM",
-  "link": "https://itch.io/jam/tiny-jumpy-jam",
-  "summary": "Hosted by EvgeniiParanko , Anchous_blupblup Starts in 2026-12-25T06:00:00Z · Lasts 3 days 41 joined Ranked",
-  "at": "2026-12-24T23:35:54.562214+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
   "date": "2026-12-25",
   "title": "Nodes/Functions for the Player and Mob Spawner Start Early",
   "link": "https://forum.godotengine.org/t/nodes-functions-for-the-player-and-mob-spawner-start-early/149168",
@@ -198,5 +158,35 @@
   "link": "https://www.youtube.com/watch?v=8guZ2QbuBA8",
   "summary": "Learn how GitHub Copilot Fusion decides when to use a single model and when to combine multiple models for demanding tasks. In this GitHub Copilot Day session,…",
   "at": "2026-12-25T21:17:15.961906+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-26",
+  "title": "Welcome to Vesper Lake",
+  "link": "https://forum.godotengine.org/t/welcome-to-vesper-lake/149213",
+  "summary": "Watch the Vesper Lake announcement teaser Ever dreamed of leaving the rush of the city behind and making a home in a little village by a lake? Vesper Lake is a…",
+  "at": "2026-12-26T02:36:50.516938+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "BYOG × AniMela Narrative Game Jam 2027",
+  "link": "https://itch.io/jam/byog",
+  "summary": "Hosted by Yadu Rajiv , GameDev India Starts in 2027-01-08T12:30:00Z · Lasts 6 days 40 joined Ranked",
+  "at": "2026-12-26T02:36:50.516938+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Size Game Index Jam #1",
+  "link": "https://itch.io/jam/size-game-index-jam-1",
+  "summary": "Hosted by Ketter Starts in 2027-01-02T12:00:00Z · Lasts 58 days 40 joined Ranked Next",
+  "at": "2026-12-26T02:36:50.516938+00:00"
  }
 ]
