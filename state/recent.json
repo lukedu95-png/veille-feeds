@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-25",
-  "title": "How Ray Tracing Works in Blender – 50 Years of Rendering Explained",
-  "link": "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/",
-  "summary": "Richard Yot gives a condensed overview of rendering technology, starting with raster engines and moving to ray tracing a and full spectral renderers. Worth a w…",
-  "at": "2026-12-25T09:16:17.689333+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-25",
-  "title": "DustGlass is a FREE granular delay built with code from Mutable Instruments’ Beads",
-  "link": "https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/",
-  "summary": "Pointless Audio’s new free granular delay, DustGlass, lets you freeze the echoes and turn them into a pad. This one’s a lot of fun for ambient work. For exampl…",
-  "at": "2026-12-25T09:16:17.689333+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-25",
-  "title": "Play string chords with one finger in Filipe Leitão’s FREE Kontakt Player library",
-  "link": "https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/",
-  "summary": "Felipe Leitão has released Evolving String Chords, a free sample library for Kontakt Player. There are some really nice string sounds here, so if you already h…",
-  "at": "2026-12-25T09:16:17.689333+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-25",
-  "title": "BandLab Studio is no longer free, will require a subscription to open your old projects",
-  "link": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/",
-  "summary": "BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song…",
-  "at": "2026-12-25T09:16:17.689333+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-25",
-  "title": "Blender Jobs for December 25, 2026",
-  "link": "https://www.blendernation.com/2026/12/25/blender-jobs-for-december-25-2026/",
-  "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Character & Background Artist For more jobs, look here. Source",
-  "at": "2026-12-25T11:01:58.558976+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -238,5 +188,175 @@
   "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
   "summary": "",
   "at": "2026-12-26T10:34:02.672029+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-26",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 457 # Comments: 178",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-26",
+  "title": "If using Opus 5.6, check your projects and skills with a different provider",
+  "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+  "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/ite…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-26",
+  "title": "TileMapLayer misalignment on game, but not on workspace",
+  "link": "https://forum.godotengine.org/t/tilemaplayer-misalignment-on-game-but-not-on-workspace/149252",
+  "summary": "Godot Version V4.8 Question Hi. when I start the game, I see that the path on the TileMapLayer is misaligned by one pixel. However, when I check the workspace,…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-26",
+  "title": "When to update AStar for pathfinding",
+  "link": "https://forum.godotengine.org/t/when-to-update-astar-for-pathfinding/149249",
+  "summary": "Godot Version Stable-4.4 Question In my game i have grid-based gameplay, and enemies on that grid. They use AStar pathfinding, with the relevant code shown bel…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-26",
+  "title": "How do I make my VScrollBar background texture tile correctly?",
+  "link": "https://forum.godotengine.org/t/how-do-i-make-my-vscrollbar-background-texture-tile-correctly/149238",
+  "summary": "Godot Version v4.8.stable.official [6b1d9928d] Question I’ve finally gotten around to implementing a theme for my game, but I’m having problems with the scroll…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-26",
+  "title": "Rendering a 240-Frame 1080p Blender 5.2 Cycles Flythrough of the Library of Alexandria",
+  "link": "https://www.blendernation.com/2026/12/26/rendering-a-240-frame-1080p-blender-5-2-cycles-flythrough-of-the-library-of-alexandria/",
+  "summary": "A procedural Blender reconstruction of the Great Library of Alexandria comes with a Cycles flythrough, an interactive browser walkthrough and a detailed techni…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-26",
+  "title": "Real Curvature in Blender Eevee (Geometry Nodes)",
+  "link": "https://www.blendernation.com/2026/12/26/real-curvature-in-blender-eevee-geometry-nodes/",
+  "summary": "Jim Morren shows how to generate real curvature data with Geometry Nodes and use it in materials in both Eevee and Cycles. Because the setup reads directly fro…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-26",
+  "title": "HoRNet RhyGenerator One MK2 Released - Free MIDI Rhythm Generator",
+  "link": "https://www.kvraudio.com/news/hornet-rhygenerator-one-mk2-released---free-midi-rhythm-generator-70824?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70824",
+  "summary": "HoRNet Plugins has released RhyGenerator One MK2 , a permanently free MIDI rhythm generator and sequencer. Set the number of steps and hits to create an evenly…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-26",
+  "title": "Aly James Lab releases Elastic Bender v3.0 – Vintage Pitch Shifting, BF-2 Flanger Emulation and New Rubber Tone Effect",
+  "link": "https://www.kvraudio.com/news/aly-james-lab-releases-elastic-bender-v3-0-vintage-pitch-shifting-bf-2-flanger-emulation-and-new-rubber-tone-effect-70842?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70842",
+  "summary": "Aly James Lab has released Elastic Bender v3.0 , a complete redesign of the dynamic pitch-shifting and modulation effect plug-in, originally released in 2014.…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-26",
+  "title": "FreQtik introduces Tape Stop — Tape Effect with Sidechain and Drift Motor for Windows",
+  "link": "https://www.kvraudio.com/news/freqtik-introduces-tape-stop-tape-effect-with-sidechain-and-drift-motor-for-windows-70081?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70081",
+  "summary": "FreQtik has released Tape Stop , a free VST3 effect combining classic tape slowdowns with integrated sidechain control, editable rhythmic patterns and a contin…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-26",
+  "title": "Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+  "link": "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/",
+  "summary": "Early 90s Ambient Techno gives you 47 synth loops and 17 pad loops to chop, layer, mangle, or do whatever you like with. Loopmasters is giving away the £29.95…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-26",
+  "title": "Get a free SoundMorph sound library with $49 USD Christmas Cash",
+  "link": "https://rekkerd.org/free-soundmorph-sound-library-christmas-gift/",
+  "summary": "As part of its 12 Days of SoundMorph promotion, SoundMorph is offering a Christmas Gift for a few days only. Customers can pick up one of four sound libraries…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-26",
+  "title": "Une énigme mathématique vacille, SpaceX récupère le booster du Starship, Mistral met ses IA au service des chercheurs – le récap’ sciences de la semaine",
+  "link": "https://www.numerama.com/sciences/2407587-une-enigme-mathematique-vacille-spacex-recupere-le-booster-du-starship-mistral-met-ses-ia-au-service-des-chercheurs-le-recap-sciences-de-la-semaine.html",
+  "summary": "OpenAI affirme que son IA a démontré un problème mathématique vieux de plus de 60 ans. SpaceX a rattrapé le Super Heavy, le propulseur du Starship, juste après…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-26",
+  "title": "« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte",
+  "link": "https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html",
+  "summary": "Google a réuni 70 astuces pour mieux utiliser ses outils, de Gemini à Maps. Neuf d'entre elles concernent la sécurité, et certaines ne prennent que quelques mi…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-26",
+  "title": "Building factories on the Copilot SDK | GitHub Copilot Day",
+  "link": "https://www.youtube.com/watch?v=YFESqMTwimQ",
+  "summary": "Take the factory pattern beyond coding using the same durable agent runtime that powers Copilot CLI, the Copilot app, and VS Code. In this GitHub Copilot Day s…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-26",
+  "title": "Can a robot be gentle?",
+  "link": "https://www.youtube.com/shorts/WQMj9XC1LAI",
+  "summary": "Plenty of robots are built to take care of people. At a community café in Japan, the people take care of the robot. They call it Sho-chan, and when it drifts i…",
+  "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Jingle Jam 2027",
+  "link": "https://itch.io/jam/jingle-jam-2027",
+  "summary": "Hosted by KMorKZ , Tek3 , Alakazoo Starts in 2027-01-08T13:00:00Z · Lasts 2 days 54 joined Ranked",
+  "at": "2026-12-26T20:05:26.097360+00:00"
  }
 ]
