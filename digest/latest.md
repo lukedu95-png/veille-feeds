@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-26 07:12 UTC (collecté sur les dernières 26 h)
-22 nouveaux éléments · 58/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-26 08:51 UTC (collecté sur les dernières 26 h)
+22 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **BYOG × AniMela Narrative Game Jam 2027** — Hosted by Yadu Rajiv , GameDev India Starts in 2027-01-08T12:30:00Z · Lasts 6 days 40 joined Ranked <https://itch.io/jam/byog>
