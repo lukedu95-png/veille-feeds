@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-26 02:36 UTC (collecté sur les dernières 26 h)
-19 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-26 07:12 UTC (collecté sur les dernières 26 h)
+22 nouveaux éléments · 58/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **BYOG × AniMela Narrative Game Jam 2027** — Hosted by Yadu Rajiv , GameDev India Starts in 2027-01-08T12:30:00Z · Lasts 6 days 40 joined Ranked <https://itch.io/jam/byog>
@@ -11,6 +11,8 @@
 - [fait] Bedroom Producers Blog · 2026-12-25 · **BandLab Studio is no longer free, will require a subscription to open your old projects** — BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song… <https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/>
 
 ## Opportunités IA
+- [avis] Simon Willison (tests d'outils IA) · 2026-12-26 · **Quoting Sholto Douglas, Anthropic** — 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing ho… <https://simonwillison.net/2026/Dec/26/sholto-douglas/>
+- [fait] Two Minute Papers (YouTube : Two Minute Papers) · 2026-12-26 · **OpenAI’s GPT 6.3 Astra Is Getting Harder To Control** —  <https://www.youtube.com/shorts/gizPI5W0L4g>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-25 · **Pelican brass band Christmas carols** — For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipoppin… <https://simonwillison.net/2026/Dec/25/pelican-brass-band/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-25 · **How I build and release Datasette plugins (Datasette Advent Day 25)** — How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugi… <https://simonwillison.net/2026/Dec/25/building-datasette-plugins/>
 - [fait] GitHub (YouTube : GitHub) · 2026-12-25 · **Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day** — Learn how GitHub Copilot Fusion decides when to use a single model and when to combine multiple models for demanding tasks. In this GitHub Copilot Day session,… <https://www.youtube.com/watch?v=8guZ2QbuBA8>
@@ -26,6 +28,7 @@
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-12-26 · **Welcome to Vesper Lake** — Watch the Vesper Lake announcement teaser Ever dreamed of leaving the rush of the city behind and making a home in a little village by a lake? Vesper Lake is a… <https://forum.godotengine.org/t/welcome-to-vesper-lake/149213>
+- [avis] Forum Godot (top jour) · 2026-12-26 · **I am confused with the array i have made, help** — Godot Version 4.7.1 Question I will be honest I am so lost. I am trying to make a camera system for my game where if you click on an object it will change the… <https://forum.godotengine.org/t/i-am-confused-with-the-array-i-have-made-help/149219>
 - [avis] Forum Godot (top jour) · 2026-12-25 · **Nodes/Functions for the Player and Mob Spawner Start Early** — Godot Version 4.7.2 Question I have progressed further in creating a 2D, vertical, shoot’em up game, but even when using the Godot Documentation tutorial here… <https://forum.godotengine.org/t/nodes-functions-for-the-player-and-mob-spawner-start-early/149168>
 - [avis] Forum Godot (top jour) · 2026-12-25 · **Nine is out now! A free Godot puzzle-platformer!** — Hey all! I just released Nine , a wordless pixel-art puzzle-platformer I made in Godot. You can play it free in your browser on itch.io . Its simple, but hopef… <https://forum.godotengine.org/t/nine-is-out-now-a-free-godot-puzzle-platformer/149171>
 - [avis] Forum Godot (top jour) · 2026-12-25 · **Scaling issue in 3D project** — Godot Version GODOT-4.8 Question Hi everyone I am having a problem for past few weeks and I cant solve this scaling problem in my project, the way I animated t… <https://forum.godotengine.org/t/scaling-issue-in-3d-project/149181>

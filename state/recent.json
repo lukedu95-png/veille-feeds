@@ -188,5 +188,35 @@
   "link": "https://itch.io/jam/size-game-index-jam-1",
   "summary": "Hosted by Ketter Starts in 2027-01-02T12:00:00Z · Lasts 58 days 40 joined Ranked Next",
   "at": "2026-12-26T02:36:50.516938+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-26",
+  "title": "I am confused with the array i have made, help",
+  "link": "https://forum.godotengine.org/t/i-am-confused-with-the-array-i-have-made-help/149219",
+  "summary": "Godot Version 4.7.1 Question I will be honest I am so lost. I am trying to make a camera system for my game where if you click on an object it will change the…",
+  "at": "2026-12-26T07:12:44.200501+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-26",
+  "title": "Quoting Sholto Douglas, Anthropic",
+  "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+  "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing ho…",
+  "at": "2026-12-26T07:12:44.200501+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-26",
+  "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+  "link": "https://www.youtube.com/shorts/gizPI5W0L4g",
+  "summary": "",
+  "at": "2026-12-26T07:12:44.200501+00:00"
  }
 ]
