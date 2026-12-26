@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-26 08:51 UTC
+Run : 2026-12-26 10:34 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -38,11 +38,11 @@ Run : 2026-12-26 08:51 UTC
 | WhisperX - releases | OK | 10 | 0 |
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
-| Bedroom Producers Blog | OK | 16 | 0 |
+| Bedroom Producers Blog | OK | 16 | 2 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 0 |
+| Numerama | OK | 15 | 1 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
@@ -66,7 +66,7 @@ Run : 2026-12-26 08:51 UTC
 | Runway (YouTube : Runway) | OK | 15 | 0 |
 | Claude (YouTube : Claude) | OK | 15 | 0 |
 | ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
-| Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
+| Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 1 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |

@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-25",
-  "title": "Nodes/Functions for the Player and Mob Spawner Start Early",
-  "link": "https://forum.godotengine.org/t/nodes-functions-for-the-player-and-mob-spawner-start-early/149168",
-  "summary": "Godot Version 4.7.2 Question I have progressed further in creating a 2D, vertical, shoot’em up game, but even when using the Godot Documentation tutorial here…",
-  "at": "2026-12-25T07:38:16.039757+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-25",
-  "title": "Nine is out now! A free Godot puzzle-platformer!",
-  "link": "https://forum.godotengine.org/t/nine-is-out-now-a-free-godot-puzzle-platformer/149171",
-  "summary": "Hey all! I just released Nine , a wordless pixel-art puzzle-platformer I made in Godot. You can play it free in your browser on itch.io . Its simple, but hopef…",
-  "at": "2026-12-25T07:38:16.039757+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -218,5 +198,45 @@
   "link": "https://www.youtube.com/shorts/gizPI5W0L4g",
   "summary": "",
   "at": "2026-12-26T07:12:44.200501+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-26",
+  "title": "Pick one of four SoundMorph sound effects libraries for FREE this Christmas",
+  "link": "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/",
+  "summary": "SoundMorph’s $49 Christmas offer is back until December 28 at 11:59 p.m. Pacific. Of the four sound effect libraries we can get for free in SoundMorph’s Christ…",
+  "at": "2026-12-26T10:34:02.672029+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-26",
+  "title": "Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
+  "link": "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/",
+  "summary": "Back in March, you could get Excite Audio’s Bloom Ensemble Strings Lite for a dollar at Plugin Boutique. This Christmas, you can get the $29 orchestral strings…",
+  "at": "2026-12-26T10:34:02.672029+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-26",
+  "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui délé…",
+  "link": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+  "summary": "Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presq…",
+  "at": "2026-12-26T10:34:02.672029+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-26",
+  "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+  "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
+  "summary": "",
+  "at": "2026-12-26T10:34:02.672029+00:00"
  }
 ]
