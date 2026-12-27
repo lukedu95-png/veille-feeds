@@ -1,10 +1,9 @@
-# Digest veille — 2026-12-27 01:52 UTC (collecté sur les dernières 26 h)
-28 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-27 07:06 UTC (collecté sur les dernières 26 h)
+28 nouveaux éléments · 53/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **BYOG × AniMela Narrative Game Jam 2027** — Hosted by Yadu Rajiv , GameDev India Starts in 2027-01-08T12:30:00Z · Lasts 6 days 40 joined Ranked <https://itch.io/jam/byog>
-- [fait] itch.io - jams à venir · ? · **Size Game Index Jam #1** — Hosted by Ketter Starts in 2027-01-02T12:00:00Z · Lasts 58 days 40 joined Ranked Next <https://itch.io/jam/size-game-index-jam-1>
 - [fait] itch.io - jams à venir · ? · **Jingle Jam 2027** — Hosted by KMorKZ , Tek3 , Alakazoo Starts in 2027-01-08T13:00:00Z · Lasts 2 days 54 joined Ranked <https://itch.io/jam/jingle-jam-2027>
+- [fait] itch.io - jams à venir · ? · **Garbage jam #9** — Hosted by polosik Starts in 2026-12-28T13:00:00Z · Lasts 7 days 42 joined Ranked Next <https://itch.io/jam/garbage-jam-9>
 
 ## Musique
 - [fait] Bedroom Producers Blog · 2026-12-26 · **Pick one of four SoundMorph sound effects libraries for FREE this Christmas** — SoundMorph’s $49 Christmas offer is back until December 28 at 11:59 p.m. Pacific. Of the four sound effect libraries we can get for free in SoundMorph’s Christ… <https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/>
@@ -34,7 +33,8 @@
 - [fait] Numerama · 2026-12-26 · **« Si vous perdez votre téléphone » : Google publie une copieuse liste de conseils de fin d’année, et certains peuvent sauver votre compte** — Google a réuni 70 astuces pour mieux utiliser ses outils, de Gemini à Maps. Neuf d'entre elles concernent la sécurité, et certaines ne prennent que quelques mi… <https://www.numerama.com/cyberguerre/2408433-si-vous-perdez-votre-telephone-google-publie-une-copieuse-liste-de-conseils-de-fin-dannee-et-certains-peuvent-sauver-votre-compte.html>
 
 ## Risques outils
-- [avis] Forum Godot (top jour) · 2026-12-26 · **Welcome to Vesper Lake** — Watch the Vesper Lake announcement teaser Ever dreamed of leaving the rush of the city behind and making a home in a little village by a lake? Vesper Lake is a… <https://forum.godotengine.org/t/welcome-to-vesper-lake/149213>
+- [avis] Forum Godot (top jour) · 2026-12-27 · **Trying to detect if player is moving** — Hi, I have a very basic question I’m trying to make an octopath traveller encounter system where, if the player’s moving, an encounter will happen after a rand… <https://forum.godotengine.org/t/trying-to-detect-if-player-is-moving/149269>
+- [avis] Forum Godot (top jour) · 2026-12-27 · **Tweening variables** — Godot Version 4.7.2.stable Question Is it possible to tween a variable as you would a node’s property? All I could find was the deprecated “interpolate_propert… <https://forum.godotengine.org/t/tweening-variables/149272>
 - [avis] Forum Godot (top jour) · 2026-12-26 · **I am confused with the array i have made, help** — Godot Version 4.7.1 Question I will be honest I am so lost. I am trying to make a camera system for my game where if you click on an object it will change the… <https://forum.godotengine.org/t/i-am-confused-with-the-array-i-have-made-help/149219>
 - [avis] Forum Godot (top jour) · 2026-12-26 · **TileMapLayer misalignment on game, but not on workspace** — Godot Version V4.8 Question Hi. when I start the game, I see that the path on the TileMapLayer is misaligned by one pixel. However, when I check the workspace,… <https://forum.godotengine.org/t/tilemaplayer-misalignment-on-game-but-not-on-workspace/149252>
 - [avis] Forum Godot (top jour) · 2026-12-26 · **When to update AStar for pathfinding** — Godot Version Stable-4.4 Question In my game i have grid-based gameplay, and enemies on that grid. They use AStar pathfinding, with the relevant code shown bel… <https://forum.godotengine.org/t/when-to-update-astar-for-pathfinding/149249>

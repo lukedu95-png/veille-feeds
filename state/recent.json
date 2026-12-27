@@ -4,36 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-26",
-  "title": "Welcome to Vesper Lake",
-  "link": "https://forum.godotengine.org/t/welcome-to-vesper-lake/149213",
-  "summary": "Watch the Vesper Lake announcement teaser Ever dreamed of leaving the rush of the city behind and making a home in a little village by a lake? Vesper Lake is a…",
-  "at": "2026-12-26T02:36:50.516938+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "BYOG × AniMela Narrative Game Jam 2027",
-  "link": "https://itch.io/jam/byog",
-  "summary": "Hosted by Yadu Rajiv , GameDev India Starts in 2027-01-08T12:30:00Z · Lasts 6 days 40 joined Ranked",
-  "at": "2026-12-26T02:36:50.516938+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Size Game Index Jam #1",
-  "link": "https://itch.io/jam/size-game-index-jam-1",
-  "summary": "Hosted by Ketter Starts in 2027-01-02T12:00:00Z · Lasts 58 days 40 joined Ranked Next",
-  "at": "2026-12-26T02:36:50.516938+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-26",
   "title": "I am confused with the array i have made, help",
   "link": "https://forum.godotengine.org/t/i-am-confused-with-the-array-i-have-made-help/149219",
   "summary": "Godot Version 4.7.1 Question I will be honest I am so lost. I am trying to make a camera system for my game where if you click on an object it will change the…",
@@ -278,5 +248,35 @@
   "link": "https://forum.godotengine.org/t/help-with-a-script-that-changes-a-camera-outside-the-ui-scene/149262",
   "summary": "Godot Version 4.6 Question I am making a main menu and this script is located in the UI scene. var ccam is the camera in the UI scene and it is supposed to set…",
   "at": "2026-12-27T01:52:18.595891+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-27",
+  "title": "Trying to detect if player is moving",
+  "link": "https://forum.godotengine.org/t/trying-to-detect-if-player-is-moving/149269",
+  "summary": "Hi, I have a very basic question I’m trying to make an octopath traveller encounter system where, if the player’s moving, an encounter will happen after a rand…",
+  "at": "2026-12-27T07:06:09.516594+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-27",
+  "title": "Tweening variables",
+  "link": "https://forum.godotengine.org/t/tweening-variables/149272",
+  "summary": "Godot Version 4.7.2.stable Question Is it possible to tween a variable as you would a node’s property? All I could find was the deprecated “interpolate_propert…",
+  "at": "2026-12-27T07:06:09.516594+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Garbage jam #9",
+  "link": "https://itch.io/jam/garbage-jam-9",
+  "summary": "Hosted by polosik Starts in 2026-12-28T13:00:00Z · Lasts 7 days 42 joined Ranked Next",
+  "at": "2026-12-27T07:06:09.516594+00:00"
  }
 ]
