@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-26",
-  "title": "I am confused with the array i have made, help",
-  "link": "https://forum.godotengine.org/t/i-am-confused-with-the-array-i-have-made-help/149219",
-  "summary": "Godot Version 4.7.1 Question I will be honest I am so lost. I am trying to make a camera system for my game where if you click on an object it will change the…",
-  "at": "2026-12-26T07:12:44.200501+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-26",
-  "title": "Quoting Sholto Douglas, Anthropic",
-  "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-  "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing ho…",
-  "at": "2026-12-26T07:12:44.200501+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
-  "date": "2026-12-26",
-  "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-  "link": "https://www.youtube.com/shorts/gizPI5W0L4g",
-  "summary": "",
-  "at": "2026-12-26T07:12:44.200501+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "Bedroom Producers Blog",
@@ -278,5 +248,25 @@
   "link": "https://itch.io/jam/garbage-jam-9",
   "summary": "Hosted by polosik Starts in 2026-12-28T13:00:00Z · Lasts 7 days 42 joined Ranked Next",
   "at": "2026-12-27T07:06:09.516594+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-27",
+  "title": "Orthographic Plotter: Match Blender Cameras to Isometric and Technical Drawings",
+  "link": "https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/",
+  "summary": "Orthographic Plotter is Mark Kingsnorth's new Blender add-on for matching an orthographic camera to isometric, dimetric or trimetric drawings. Source",
+  "at": "2026-12-27T10:41:13.315127+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-27",
+  "title": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte l…",
+  "link": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
+  "summary": "Trois actualités à retenir cette semaine dans le cyberespace, une fronde d'utilisateurs et de concurrents contre la décision d'Anthropic de brider son prochain…",
+  "at": "2026-12-27T10:41:13.315127+00:00"
  }
 ]

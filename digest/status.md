@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-27 09:04 UTC
+Run : 2026-12-27 10:41 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,9 +12,9 @@ Run : 2026-12-27 09:04 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | ERREUR : HTTPSConnectionPool(host='hnrss.org', port=443): Max retries exceeded with url: /frontpage?points=300 (Caused by Connec… | 0 | 0 |
+| Hacker News - front page | OK | 5 | 0 |
 | Forum Godot (top jour) | OK | 7 | 0 |
-| BlenderNation | OK | 10 | 0 |
+| BlenderNation | OK | 10 | 1 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
 | YouTube - blog officiel | OK | 20 | 0 |
@@ -42,7 +42,7 @@ Run : 2026-12-27 09:04 UTC
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 0 |
+| Numerama | OK | 15 | 1 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
