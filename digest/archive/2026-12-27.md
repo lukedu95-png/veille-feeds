@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-27 07:06 UTC (collecté sur les dernières 26 h)
-28 nouveaux éléments · 53/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-27 09:04 UTC (collecté sur les dernières 26 h)
+28 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Jingle Jam 2027** — Hosted by KMorKZ , Tek3 , Alakazoo Starts in 2027-01-08T13:00:00Z · Lasts 2 days 54 joined Ranked <https://itch.io/jam/jingle-jam-2027>
