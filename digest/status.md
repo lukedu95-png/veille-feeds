@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-26 22:51 UTC
+Run : 2026-12-27 01:52 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-26 22:51 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 3 | 0 |
-| Forum Godot (top jour) | OK | 6 | 0 |
+| Hacker News - front page | OK | 4 | 0 |
+| Forum Godot (top jour) | OK | 7 | 1 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |

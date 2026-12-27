@@ -3,96 +3,6 @@
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
-  "date": "2026-12-25",
-  "title": "Scaling issue in 3D project",
-  "link": "https://forum.godotengine.org/t/scaling-issue-in-3d-project/149181",
-  "summary": "Godot Version GODOT-4.8 Question Hi everyone I am having a problem for past few weeks and I cant solve this scaling problem in my project, the way I animated t…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-25",
-  "title": "Ability System Trouble",
-  "link": "https://forum.godotengine.org/t/ability-system-trouble/149192",
-  "summary": "Godot Version 4.8 Question With my time with Godot I always wanted to make a modular ability system, mainly for 2D top-down or side scroller projects. I can bu…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-25",
-  "title": "Do you know some big efficiency boosters?",
-  "link": "https://forum.godotengine.org/t/do-you-know-some-big-efficiency-boosters/149193",
-  "summary": "I got a challenge from a friend, and i need to make game in a week with scope similar to game that took me 2 moths of work, i can’t stretch my time much, do yo…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-25",
-  "title": "Rigging Grease Pencil Characters in Blender",
-  "link": "https://www.blendernation.com/2026/12/25/rigging-grease-pencil-characters-in-blender/",
-  "summary": "Kenan Proffitt’s latest tutorial is a starter guide to creating Grease Pencil character rigs in Blender. You’ll learn how to build a rig for a 2D character and…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-25",
-  "title": "Holiday Cookies Tutorial",
-  "link": "https://www.blendernation.com/2026/12/25/holiday-cookies-tutorial/",
-  "summary": "Let’s use some nifty modeling tricks and physics simulation in Blender and create a holiday themed cookie plate. Source",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-25",
-  "title": "Pelican brass band Christmas carols",
-  "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-  "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipoppin…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-25",
-  "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-  "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-  "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugi…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-25",
-  "title": "J’ai testé la conduite assistée de Volkswagen en Chine : loin d’être larguée, elle ose même forcer le passage comme un local",
-  "link": "https://www.numerama.com/vroom/2406879-jai-teste-la-conduite-assistee-de-volkswagen-en-chine-loin-detre-larguee-elle-ose-meme-forcer-le-passage-comme-un-local.html",
-  "summary": "Lors d’un déplacement à Xiamen, j’ai pris la place du conducteur dans trois nouveaux modèles prévus pour la Chine : ID. AURA T6, ID. UNYX 08 et ID. ERA 5X, mai…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub (YouTube : GitHub)",
-  "date": "2026-12-25",
-  "title": "Copilot Fusion: how we built frontier quality at a fraction of the cost | GitHub Copilot Day",
-  "link": "https://www.youtube.com/watch?v=8guZ2QbuBA8",
-  "summary": "Learn how GitHub Copilot Fusion decides when to use a single model and when to combine multiple models for demanding tasks. In this GitHub Copilot Day session,…",
-  "at": "2026-12-25T21:17:15.961906+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
   "date": "2026-12-26",
   "title": "Welcome to Vesper Lake",
   "link": "https://forum.godotengine.org/t/welcome-to-vesper-lake/149213",
@@ -358,5 +268,15 @@
   "link": "https://itch.io/jam/jingle-jam-2027",
   "summary": "Hosted by KMorKZ , Tek3 , Alakazoo Starts in 2027-01-08T13:00:00Z · Lasts 2 days 54 joined Ranked",
   "at": "2026-12-26T20:05:26.097360+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-26",
+  "title": "Help with a script that changes a camera outside the UI scene",
+  "link": "https://forum.godotengine.org/t/help-with-a-script-that-changes-a-camera-outside-the-ui-scene/149262",
+  "summary": "Godot Version 4.6 Question I am making a main menu and this script is located in the UI scene. var ccam is the camera in the UI scene and it is supposed to set…",
+  "at": "2026-12-27T01:52:18.595891+00:00"
  }
 ]
