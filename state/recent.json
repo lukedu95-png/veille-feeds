@@ -1,45 +1,5 @@
 [
  {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-26",
-  "title": "Pick one of four SoundMorph sound effects libraries for FREE this Christmas",
-  "link": "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/",
-  "summary": "SoundMorph’s $49 Christmas offer is back until December 28 at 11:59 p.m. Pacific. Of the four sound effect libraries we can get for free in SoundMorph’s Christ…",
-  "at": "2026-12-26T10:34:02.672029+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-26",
-  "title": "Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
-  "link": "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/",
-  "summary": "Back in March, you could get Excite Audio’s Bloom Ensemble Strings Lite for a dollar at Plugin Boutique. This Christmas, you can get the $29 orchestral strings…",
-  "at": "2026-12-26T10:34:02.672029+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-26",
-  "title": "« J’espère que ce sera utile » : le créateur de Claude Code affirme avoir transformé sa façon d’utiliser son propre outil et partage ses conseils pour lui délé…",
-  "link": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
-  "summary": "Dans une série de messages publiée sur X, Boris Cherny détaille en douze points son usage quotidien de Claude Code. Il y explique notamment pourquoi il a presq…",
-  "at": "2026-12-26T10:34:02.672029+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
-  "date": "2026-12-26",
-  "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-  "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
-  "summary": "",
-  "at": "2026-12-26T10:34:02.672029+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -268,5 +228,125 @@
   "link": "https://www.numerama.com/cyberguerre/2408475-le-patron-de-mistral-tacle-anthropic-claude-publie-222-notes-de-cryptographie-dun-coup-et-des-agents-dopenai-se-prennent-pour-des-poetes-on-vous-raconte-la-semaine-cyberguerre.html",
   "summary": "Trois actualités à retenir cette semaine dans le cyberespace, une fronde d'utilisateurs et de concurrents contre la décision d'Anthropic de brider son prochain…",
   "at": "2026-12-27T10:41:13.315127+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-27",
+  "title": "3D Retro Character",
+  "link": "https://forum.godotengine.org/t/3d-retro-character/149296",
+  "summary": "What if the C64 never died? I made a real-time 3D character engine in its 16 colors Hi everyone! I kept wondering what home computers would look like today if…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-27",
+  "title": "Best way to handle platformer moveset, obstacles, enemies, and collectibles in Godot 4.8?",
+  "link": "https://forum.godotengine.org/t/best-way-to-handle-platformer-moveset-obstacles-enemies-and-collectibles-in-godot-4-8/149279",
+  "summary": "Godot Version 4.8 Question (Attached above is a video of how the game looked like on *Roblox*) Heya, I’m here coming from Roblox, I had my game Monter’s Saga (…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-27",
+  "title": "How to handle send information to the backend to avoid \"hacking\"",
+  "link": "https://forum.godotengine.org/t/how-to-handle-send-information-to-the-backend-to-avoid-hacking/149291",
+  "summary": "Godot Version 4.8 (though this is a design question, not version-specific) Question I’m building a single-player maze game where the player clicks to navigate,…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-27",
+  "title": "How to Rig a Bandit in Blender (Step-by-Step)",
+  "link": "https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/",
+  "summary": "Brian Kouhi shares a free step-by-step guide to rigging a cartoony character in Blender, with downloadable assets for following along. Source",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Google DeepMind - blog",
+  "date": "2026-12-27",
+  "title": "Dedicated cryptanalysis safeguards for Gemini",
+  "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+  "summary": "",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-27",
+  "title": "Publishing Git repos with a static site generator",
+  "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+  "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-27",
+  "title": "Endings and Beginnings",
+  "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+  "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think abou…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-27",
+  "title": "Son coût est l’un des indicateurs les plus scrutés par les géants de l’IA : c’est quoi, l’inférence ?",
+  "link": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html",
+  "summary": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un data center. Cette étape discrète, appelée inférence, est…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-27",
+  "title": "J’ai testé la chaise ergonomique Sihoo Doro C300 Pro V2 : mon dos dit oui, mes coudes hésitent encore",
+  "link": "https://www.numerama.com/tech/2406311-jai-teste-la-chaise-ergonomique-sihoo-doro-c300-pro-v2-mon-dos-dit-oui-mes-coudes-hesitent-encore.html",
+  "summary": "Que vaut la Sihoo Doro C300 Pro V2 quand on y passe ses journées de travail ? J'ai pu tester ce fauteuil ergonomique bardé de réglages pendant deux semaines, v…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-27",
+  "title": "Agentic work is moving to the cloud | GitHub Copilot Day",
+  "link": "https://www.youtube.com/watch?v=88iUjrr3LQo",
+  "summary": "Keep building while GitHub Copilot handles development tasks outside your local environment. In this GitHub Copilot Day session, Phillip Carter walks through t…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-27",
+  "title": "A place where the little wins add up",
+  "link": "https://www.youtube.com/shorts/mx0oTbSDXE8",
+  "summary": "It’s easy to forget the little wins throughout the year. That’s why Pete built a place where they all add up. Find Little Wins at claude.ai/explore and make it…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blackmagic Design (YouTube : Blackmagic Design)",
+  "date": "2026-12-27",
+  "title": "Setting up Audio Recording in DaVinci Resolve",
+  "link": "https://www.youtube.com/watch?v=yXazuWu9zII",
+  "summary": "Watch this video to learn how to set up your microphone and record audio on the Fairlight page in DaVinci Resolve. You’ll see how to assign an input to a track…",
+  "at": "2026-12-27T20:36:37.951974+00:00"
  }
 ]

@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-27 10:41 UTC
+Run : 2026-12-27 20:36 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Run : 2026-12-27 10:41 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 5 | 0 |
-| Forum Godot (top jour) | OK | 7 | 0 |
+| Forum Godot (top jour) | OK | 8 | 3 |
 | BlenderNation | OK | 10 | 1 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -23,12 +23,12 @@ Run : 2026-12-27 10:41 UTC
 | KVR - instruments | OK | 30 | 0 |
 | KVR - effets | OK | 30 | 0 |
 | Hugging Face - blog | OK | 100 | 0 |
-| Google DeepMind - blog | OK | 100 | 0 |
+| Google DeepMind - blog | OK | 100 | 1 |
 | GitHub - blog | OK | 10 | 0 |
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 2 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -42,7 +42,7 @@ Run : 2026-12-27 10:41 UTC
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 1 |
+| Numerama | OK | 15 | 2 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
@@ -61,15 +61,15 @@ Run : 2026-12-27 10:41 UTC
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
 | NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
-| GitHub (YouTube : GitHub) | OK | 15 | 0 |
+| GitHub (YouTube : GitHub) | OK | 15 | 1 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
-| Claude (YouTube : Claude) | OK | 15 | 0 |
+| Claude (YouTube : Claude) | OK | 15 | 1 |
 | ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
 | Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
-| Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
+| Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 1 |
 | GDC (YouTube : GDC) | OK | 15 | 0 |
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
