@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-27 22:57 UTC
+Run : 2026-12-28 02:20 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Run : 2026-12-27 22:57 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 9 | 1 |
+| Forum Godot (top jour) | OK | 12 | 3 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -52,7 +52,7 @@ Run : 2026-12-27 22:57 UTC
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
 | OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
-| Google for Developers (YouTube : Google for Developers) | ERREUR : HTTPSConnectionPool(host='www.youtube.com', port=443): Read timed out. (read timeout=25) | 0 | 0 |
+| Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
 | Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
 | Blender (YouTube : Blender) | OK | 15 | 0 |
 | Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
@@ -60,7 +60,7 @@ Run : 2026-12-27 22:57 UTC
 | Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
 | NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
-| Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
+| Hugging Face (YouTube : Hugging Face) | OK | 15 | 1 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |

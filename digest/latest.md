@@ -1,11 +1,13 @@
-# Digest veille — 2026-12-27 22:57 UTC (collecté sur les dernières 26 h)
-20 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-28 02:20 UTC (collecté sur les dernières 26 h)
+25 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Garbage jam #9** — Hosted by polosik Starts in 2026-12-28T13:00:00Z · Lasts 7 days 42 joined Ranked Next <https://itch.io/jam/garbage-jam-9>
 - [fait] itch.io - jams à venir · ? · **DeadStray Studios - Winter 2026 Jam** — Hosted by SJAMS , codeguy118 Submission closes in 2027-01-03T22:30:00Z 47 joined Ranked <https://itch.io/jam/deadstray-studios-winter-2026-jam>
+- [fait] itch.io - jams à venir · ? · **Mini Jam 227: Revolution** — Hosted by ZahranW Starts in 2027-01-01T04:00:00Z · Lasts 3 days 47 joined Ranked Next <https://itch.io/jam/mini-jam-227-revolution>
 
 ## Opportunités IA
+- [fait] Hugging Face (YouTube : Hugging Face) · 2026-12-28 · **2026 in AI** — How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s vir… <https://www.youtube.com/watch?v=2_AWrXSZmZY>
 - [fait] Google DeepMind - blog · 2026-12-27 · **Dedicated cryptanalysis safeguards for Gemini** —  <https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-27 · **Publishing Git repos with a static site generator** — Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting… <https://simonwillison.net/2026/Dec/27/git-repos-static/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-27 · **Endings and Beginnings** — Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think abou… <https://simonwillison.net/2026/Dec/27/endings-and-beginnings/>
@@ -22,6 +24,9 @@
 - [fait] Numerama · 2026-12-27 · **J’ai testé la chaise ergonomique Sihoo Doro C300 Pro V2 : mon dos dit oui, mes coudes hésitent encore** — Que vaut la Sihoo Doro C300 Pro V2 quand on y passe ses journées de travail ? J'ai pu tester ce fauteuil ergonomique bardé de réglages pendant deux semaines, v… <https://www.numerama.com/tech/2406311-jai-teste-la-chaise-ergonomique-sihoo-doro-c300-pro-v2-mon-dos-dit-oui-mes-coudes-hesitent-encore.html>
 
 ## Risques outils
+- [avis] Forum Godot (top jour) · 2026-12-28 · **Any Beginner Friendly Tutorials on State Machines Outside the documentation?** — Godot Version Godot 4.7.2 Question recently, Im starting my 4th project in godot, and ive already got to a roadblock. you see, im trying to make a simple enemy… <https://forum.godotengine.org/t/any-beginner-friendly-tutorials-on-state-machines-outside-the-documentation/149325>
+- [avis] Forum Godot (top jour) · 2026-12-28 · **Issues with acceleration for 3D platformer movement** — Godot Version 4.8 Question Hi, i’m trying to replicate the movement from my ROBLOX game in Godot to a T, and it’s been going pretty swell for the most part, bu… <https://forum.godotengine.org/t/issues-with-acceleration-for-3d-platformer-movement/149324>
+- [avis] Forum Godot (top jour) · 2026-12-28 · **Sphere Foundry - 3D character modeling tool** — Sphere Foundry is a 3D character creation tool that lets you build a character from scratch all the way to final animated game-ready model. ⦁ Block-out your me… <https://forum.godotengine.org/t/sphere-foundry-3d-character-modeling-tool/149323>
 - [avis] Forum Godot (top jour) · 2026-12-27 · **Trying to detect if player is moving** — Hi, I have a very basic question I’m trying to make an octopath traveller encounter system where, if the player’s moving, an encounter will happen after a rand… <https://forum.godotengine.org/t/trying-to-detect-if-player-is-moving/149269>
 - [avis] Forum Godot (top jour) · 2026-12-27 · **Tweening variables** — Godot Version 4.7.2.stable Question Is it possible to tween a variable as you would a node’s property? All I could find was the deprecated “interpolate_propert… <https://forum.godotengine.org/t/tweening-variables/149272>
 - [avis] Forum Godot (top jour) · 2026-12-27 · **3D Retro Character** — What if the C64 never died? I made a real-time 3D character engine in its 16 colors Hi everyone! I kept wondering what home computers would look like today if… <https://forum.godotengine.org/t/3d-retro-character/149296>

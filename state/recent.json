@@ -198,5 +198,55 @@
   "link": "https://itch.io/jam/deadstray-studios-winter-2026-jam",
   "summary": "Hosted by SJAMS , codeguy118 Submission closes in 2027-01-03T22:30:00Z 47 joined Ranked",
   "at": "2026-12-27T22:57:49.590098+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-28",
+  "title": "Any Beginner Friendly Tutorials on State Machines Outside the documentation?",
+  "link": "https://forum.godotengine.org/t/any-beginner-friendly-tutorials-on-state-machines-outside-the-documentation/149325",
+  "summary": "Godot Version Godot 4.7.2 Question recently, Im starting my 4th project in godot, and ive already got to a roadblock. you see, im trying to make a simple enemy…",
+  "at": "2026-12-28T02:20:56.124932+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-28",
+  "title": "Issues with acceleration for 3D platformer movement",
+  "link": "https://forum.godotengine.org/t/issues-with-acceleration-for-3d-platformer-movement/149324",
+  "summary": "Godot Version 4.8 Question Hi, i’m trying to replicate the movement from my ROBLOX game in Godot to a T, and it’s been going pretty swell for the most part, bu…",
+  "at": "2026-12-28T02:20:56.124932+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-28",
+  "title": "Sphere Foundry - 3D character modeling tool",
+  "link": "https://forum.godotengine.org/t/sphere-foundry-3d-character-modeling-tool/149323",
+  "summary": "Sphere Foundry is a 3D character creation tool that lets you build a character from scratch all the way to final animated game-ready model. ⦁ Block-out your me…",
+  "at": "2026-12-28T02:20:56.124932+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Hugging Face (YouTube : Hugging Face)",
+  "date": "2026-12-28",
+  "title": "2026 in AI",
+  "link": "https://www.youtube.com/watch?v=2_AWrXSZmZY",
+  "summary": "How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s vir…",
+  "at": "2026-12-28T02:20:56.124932+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Mini Jam 227: Revolution",
+  "link": "https://itch.io/jam/mini-jam-227-revolution",
+  "summary": "Hosted by ZahranW Starts in 2027-01-01T04:00:00Z · Lasts 3 days 47 joined Ranked Next",
+  "at": "2026-12-28T02:20:56.124932+00:00"
  }
 ]
