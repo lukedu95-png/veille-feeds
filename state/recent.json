@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-27",
-  "title": "Trying to detect if player is moving",
-  "link": "https://forum.godotengine.org/t/trying-to-detect-if-player-is-moving/149269",
-  "summary": "Hi, I have a very basic question I’m trying to make an octopath traveller encounter system where, if the player’s moving, an encounter will happen after a rand…",
-  "at": "2026-12-27T07:06:09.516594+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-27",
-  "title": "Tweening variables",
-  "link": "https://forum.godotengine.org/t/tweening-variables/149272",
-  "summary": "Godot Version 4.7.2.stable Question Is it possible to tween a variable as you would a node’s property? All I could find was the deprecated “interpolate_propert…",
-  "at": "2026-12-27T07:06:09.516594+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Garbage jam #9",
-  "link": "https://itch.io/jam/garbage-jam-9",
-  "summary": "Hosted by polosik Starts in 2026-12-28T13:00:00Z · Lasts 7 days 42 joined Ranked Next",
-  "at": "2026-12-27T07:06:09.516594+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -258,5 +228,85 @@
   "link": "https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/",
   "summary": "W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered…",
   "at": "2026-12-28T07:59:26.014372+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender - news",
+  "date": "2026-12-28",
+  "title": "Blender in 2026: A Year in Review",
+  "link": "https://www.blender.org/news/blender-in-2026/",
+  "summary": "Take a look at what we've achieved together this year.",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-28",
+  "title": "The 1 Idea That Makes Blender Simulation Zones Click",
+  "link": "https://www.blendernation.com/2026/12/28/the-1-idea-that-makes-blender-simulation-zones-click/",
+  "summary": "Richard Yot demystifies Simulation Zones in Blender's Geometry Nodes in a short tutorial. Source",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-28",
+  "title": "EarsDeep Lab Updates Complete 6-Plug-in Suite and Releases EarsDeep Lab Manager v1.2.0",
+  "link": "https://www.kvraudio.com/news/earsdeep-lab-updates-complete-6-plug-in-suite-and-releases-earsdeep-lab-manager-v1-2-0-70851?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70851",
+  "summary": "EarsDeep Lab has released a stability, DSP and security maintenance update across its six plug-ins for macOS (Apple-notarized Universal AU and VST3) and Window…",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-28",
+  "title": "Catfxnk Creative updates FxnkyCat Meter and FxnkyCat Space to 1.2.0",
+  "link": "https://www.kvraudio.com/news/catfxnk-creative-updates-fxnkycat-meter-and-fxnkycat-space-to-1-2-0-70862?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70862",
+  "summary": "Catfxnk Creative has released version 1.2.0 of FxnkyCat Meter and FxnkyCat Space for Windows and macOS. FxnkyCat Meter , the free LUFS, true peak, VU, stereo a…",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-28",
+  "title": "« Inutilement difficile » : pourquoi les mathématiques de Claude, l’IA d’Anthropic, exaspèrent jusqu’à des médaillés Fields",
+  "link": "https://www.numerama.com/tech/2408635-inutilement-difficile-pourquoi-les-mathematiques-de-claude-lia-danthropic-exasperent-jusqua-des-medailles-fields.html",
+  "summary": "Un groupe de neuf mathématiciens, dont trois médaillés Fields, a demandé à Anthropic de rendre lisibles les preuves obtenues avec Claude. Il reproche à l'entre…",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-28",
+  "title": "« C’était un test » : un ingénieur d’Anthropic admet que Claude Desktop inspectait en douce le PC de certains utilisateurs",
+  "link": "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
+  "summary": "Un module chiffré intégré à Claude Desktop pouvait relever des informations sur l'ordinateur de certains utilisateurs. Anthropic affirme avoir voulu repérer le…",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-28",
+  "title": "Des médecins s’insurgent contre la violence dans les hôpitaux de GTA 6",
+  "link": "https://www.numerama.com/pop-culture/2408619-des-medecins-sinsurgent-contre-la-violence-dans-les-hopitaux-de-gta-6.html",
+  "summary": "Aux États-Unis, une association de médecins urgentistes a écrit une lettre à Sam Houser, président de Rockstar Games, pour que la violence de GTA 6 ne touche p…",
+  "at": "2026-12-28T10:01:30.572647+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-28",
+  "title": "☕️ Mistral AI a été brièvement piraté : des sandboxes Vibe touchées",
+  "link": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/",
+  "summary": "L’entreprise d’Arthur Mensch a subi un piratage en novembre dernier. Mistral a envoyé un mail ce 24 décembre à une partie de ses utilisateurs qui se servait de…",
+  "at": "2026-12-28T10:01:30.572647+00:00"
  }
 ]
