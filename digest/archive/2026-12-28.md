@@ -1,10 +1,13 @@
-# Digest veille — 2026-12-28 02:20 UTC (collecté sur les dernières 26 h)
-25 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-28 07:59 UTC (collecté sur les dernières 26 h)
+26 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Garbage jam #9** — Hosted by polosik Starts in 2026-12-28T13:00:00Z · Lasts 7 days 42 joined Ranked Next <https://itch.io/jam/garbage-jam-9>
 - [fait] itch.io - jams à venir · ? · **DeadStray Studios - Winter 2026 Jam** — Hosted by SJAMS , codeguy118 Submission closes in 2027-01-03T22:30:00Z 47 joined Ranked <https://itch.io/jam/deadstray-studios-winter-2026-jam>
 - [fait] itch.io - jams à venir · ? · **Mini Jam 227: Revolution** — Hosted by ZahranW Starts in 2027-01-01T04:00:00Z · Lasts 3 days 47 joined Ranked Next <https://itch.io/jam/mini-jam-227-revolution>
+
+## Musique
+- [fait] Rekkerd.org · 2026-12-28 · **FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)** — W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered… <https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/>
 
 ## Opportunités IA
 - [fait] Hugging Face (YouTube : Hugging Face) · 2026-12-28 · **2026 in AI** — How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s vir… <https://www.youtube.com/watch?v=2_AWrXSZmZY>
@@ -15,6 +18,7 @@
 - [fait] Claude (YouTube : Claude) · 2026-12-27 · **A place where the little wins add up** — It’s easy to forget the little wins throughout the year. That’s why Pete built a place where they all add up. Find Little Wins at claude.ai/explore and make it… <https://www.youtube.com/shorts/mx0oTbSDXE8>
 
 ## Outils gratuits
+- [avis] Hacker News - front page · 2026-12-28 · **Anthropic engineer confirms putting a trojan in Claude Desktop** — Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1044 # Comments: 298 <https://twitter.com/addyosmani/status/2137276318526148657>
 - [fait] BlenderNation · 2026-12-27 · **Orthographic Plotter: Match Blender Cameras to Isometric and Technical Drawings** — Orthographic Plotter is Mark Kingsnorth's new Blender add-on for matching an orthographic camera to isometric, dimetric or trimetric drawings. Source <https://www.blendernation.com/2026/12/27/orthographic-plotter-match-blender-cameras-to-isometric-and-technical-drawings/>
 - [fait] BlenderNation · 2026-12-27 · **How to Rig a Bandit in Blender (Step-by-Step)** — Brian Kouhi shares a free step-by-step guide to rigging a cartoony character in Blender, with downloadable assets for following along. Source <https://www.blendernation.com/2026/12/27/how-to-rig-a-bandit-in-blender-step-by-step/>
 
@@ -34,5 +38,4 @@
 - [avis] Forum Godot (top jour) · 2026-12-27 · **How to handle send information to the backend to avoid "hacking"** — Godot Version 4.8 (though this is a design question, not version-specific) Question I’m building a single-player maze game where the player clicks to navigate,… <https://forum.godotengine.org/t/how-to-handle-send-information-to-the-backend-to-avoid-hacking/149291>
 - [fait] Blackmagic Design (YouTube : Blackmagic Design) · 2026-12-27 · **Setting up Audio Recording in DaVinci Resolve** — Watch this video to learn how to set up your microphone and record audio on the Fairlight page in DaVinci Resolve. You’ll see how to assign an input to a track… <https://www.youtube.com/watch?v=yXazuWu9zII>
 - [avis] Forum Godot (top jour) · 2026-12-27 · **Any way to change resolution without changing viewport size?** — Godot Version Godot-mono 4.7 Question I’d like to change my game’s resolution - the only way I know how to do this is by changing viewport size in project sett… <https://forum.godotengine.org/t/any-way-to-change-resolution-without-changing-viewport-size/149320>
-- [avis] Forum Godot (top jour) · 2026-12-26 · **Help with a script that changes a camera outside the UI scene** — Godot Version 4.6 Question I am making a main menu and this script is located in the UI scene. var ccam is the camera in the UI scene and it is supposed to set… <https://forum.godotengine.org/t/help-with-a-script-that-changes-a-camera-outside-the-ui-scene/149262>
 

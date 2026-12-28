@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-28 02:20 UTC
+Run : 2026-12-28 07:59 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-28 02:20 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 12 | 3 |
+| Hacker News - front page | OK | 8 | 1 |
+| Forum Godot (top jour) | OK | 10 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -39,7 +39,7 @@ Run : 2026-12-28 02:20 UTC
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
 | Bedroom Producers Blog | OK | 16 | 0 |
-| Rekkerd.org | OK | 100 | 0 |
+| Rekkerd.org | OK | 100 | 1 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
 | Numerama | OK | 15 | 0 |
@@ -60,7 +60,7 @@ Run : 2026-12-28 02:20 UTC
 | Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
 | NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
-| Hugging Face (YouTube : Hugging Face) | OK | 15 | 1 |
+| Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-28 02:20 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 52 | 1 |
+| itch.io - jams à venir | OK | 52 | 0 |

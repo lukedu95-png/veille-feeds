@@ -3,16 +3,6 @@
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
-  "date": "2026-12-26",
-  "title": "Help with a script that changes a camera outside the UI scene",
-  "link": "https://forum.godotengine.org/t/help-with-a-script-that-changes-a-camera-outside-the-ui-scene/149262",
-  "summary": "Godot Version 4.6 Question I am making a main menu and this script is located in the UI scene. var ccam is the camera in the UI scene and it is supposed to set…",
-  "at": "2026-12-27T01:52:18.595891+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
   "date": "2026-12-27",
   "title": "Trying to detect if player is moving",
   "link": "https://forum.godotengine.org/t/trying-to-detect-if-player-is-moving/149269",
@@ -248,5 +238,25 @@
   "link": "https://itch.io/jam/mini-jam-227-revolution",
   "summary": "Hosted by ZahranW Starts in 2027-01-01T04:00:00Z · Lasts 3 days 47 joined Ranked Next",
   "at": "2026-12-28T02:20:56.124932+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-28",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1044 # Comments: 298",
+  "at": "2026-12-28T07:59:26.014372+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-28",
+  "title": "FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)",
+  "link": "https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/",
+  "summary": "W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered…",
+  "at": "2026-12-28T07:59:26.014372+00:00"
  }
 ]
