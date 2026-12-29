@@ -3,26 +3,6 @@
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
-  "date": "2026-12-27",
-  "title": "Any way to change resolution without changing viewport size?",
-  "link": "https://forum.godotengine.org/t/any-way-to-change-resolution-without-changing-viewport-size/149320",
-  "summary": "Godot Version Godot-mono 4.7 Question I’d like to change my game’s resolution - the only way I know how to do this is by changing viewport size in project sett…",
-  "at": "2026-12-27T22:57:49.590098+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "DeadStray Studios - Winter 2026 Jam",
-  "link": "https://itch.io/jam/deadstray-studios-winter-2026-jam",
-  "summary": "Hosted by SJAMS , codeguy118 Submission closes in 2027-01-03T22:30:00Z 47 joined Ranked",
-  "at": "2026-12-27T22:57:49.590098+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
   "date": "2026-12-28",
   "title": "Any Beginner Friendly Tutorials on State Machines Outside the documentation?",
   "link": "https://forum.godotengine.org/t/any-beginner-friendly-tutorials-on-state-machines-outside-the-documentation/149325",
@@ -468,5 +448,15 @@
   "link": "https://itch.io/jam/webq3-browser-game-jam",
   "summary": "Hosted by WebQ3 Gaming Starts in 2027-01-08T18:00:00Z · Lasts 9 days 49 joined Ranked",
   "at": "2026-12-29T00:36:36.211558+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Game-like Jam 13",
+  "link": "https://itch.io/jam/gamelike-jam-013",
+  "summary": "Hosted by HyperGameDev Starts in 2027-01-01T04:59:59Z · Lasts 31 days 49 joined Ranked",
+  "at": "2026-12-29T02:31:15.761437+00:00"
  }
 ]

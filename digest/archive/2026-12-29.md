@@ -1,10 +1,10 @@
-# Digest veille — 2026-12-29 00:36 UTC (collecté sur les dernières 26 h)
-47 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-29 02:31 UTC (collecté sur les dernières 26 h)
+46 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **DeadStray Studios - Winter 2026 Jam** — Hosted by SJAMS , codeguy118 Submission closes in 2027-01-03T22:30:00Z 47 joined Ranked <https://itch.io/jam/deadstray-studios-winter-2026-jam>
 - [fait] itch.io - jams à venir · ? · **Mini Jam 227: Revolution** — Hosted by ZahranW Starts in 2027-01-01T04:00:00Z · Lasts 3 days 47 joined Ranked Next <https://itch.io/jam/mini-jam-227-revolution>
 - [fait] itch.io - jams à venir · ? · **WEBQ3 Browser Game Jam** — Hosted by WebQ3 Gaming Starts in 2027-01-08T18:00:00Z · Lasts 9 days 49 joined Ranked <https://itch.io/jam/webq3-browser-game-jam>
+- [fait] itch.io - jams à venir · ? · **Game-like Jam 13** — Hosted by HyperGameDev Starts in 2027-01-01T04:59:59Z · Lasts 31 days 49 joined Ranked <https://itch.io/jam/gamelike-jam-013>
 
 ## Musique
 - [fait] Rekkerd.org · 2026-12-28 · **FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)** — W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered… <https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/>
@@ -58,5 +58,4 @@
 - [avis] Forum Godot (top jour) · 2026-12-28 · **SteamDeck dpad triggering double inputs** — Godot Version Godot 4.7.2 Question Hi all, Just running into this issue where the steamdeck dpad seems to trigger two inputs. It’s noticeable in my UI as one p… <https://forum.godotengine.org/t/steamdeck-dpad-triggering-double-inputs/149410>
 - [fait] ComfyUI (Comfy Org) (YouTube : ComfyUI) · 2026-12-28 · **ComfyUI Tutorial for Beginners: AI Agents, API Nodes & App Mode (2027)** — What's covered: → API nodes: how they send work to hosted image, video, and language models, when they cost credits, and why your own VRAM doesn't matter → LLM… <https://www.youtube.com/watch?v=FZJ11qdB0Lg>
 - [fait] Blender Studio (YouTube : Blender Studio) · 2026-12-28 · **'Cowboi' Shader Nodes Groups** — Cowboi is finally showing his true colors, powered by Simon's shader node groups 🤠🎨 More from our 18th Open Movie coming in 2027! #BlenderStudio #b3d #OpenMovie <https://www.youtube.com/shorts/dRgxexeDPzE>
-- [avis] Forum Godot (top jour) · 2026-12-27 · **Any way to change resolution without changing viewport size?** — Godot Version Godot-mono 4.7 Question I’d like to change my game’s resolution - the only way I know how to do this is by changing viewport size in project sett… <https://forum.godotengine.org/t/any-way-to-change-resolution-without-changing-viewport-size/149320>
 

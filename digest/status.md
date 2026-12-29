@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-29 00:36 UTC
+Run : 2026-12-29 02:31 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-29 00:36 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 10 | 1 |
-| Forum Godot (top jour) | OK | 6 | 3 |
+| Hacker News - front page | OK | 11 | 0 |
+| Forum Godot (top jour) | OK | 3 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -38,12 +38,12 @@ Run : 2026-12-29 00:36 UTC
 | WhisperX - releases | OK | 10 | 0 |
 | Krita - news | OK | 20 | 0 |
 | Blender - releases (GitHub mirror) | OK | 10 | 0 |
-| Bedroom Producers Blog | OK | 16 | 3 |
-| Rekkerd.org | OK | 100 | 2 |
-| Ars Technica | OK | 20 | 1 |
-| The Verge - IA | OK | 10 | 3 |
-| Numerama | OK | 15 | 1 |
-| Next.ink | OK | 50 | 3 |
+| Bedroom Producers Blog | OK | 16 | 0 |
+| Rekkerd.org | OK | 100 | 0 |
+| Ars Technica | OK | 20 | 0 |
+| The Verge - IA | OK | 10 | 0 |
+| Numerama | OK | 15 | 0 |
+| Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |
@@ -59,16 +59,16 @@ Run : 2026-12-29 00:36 UTC
 | Google (YouTube : Google) | OK | 15 | 0 |
 | Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
-| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 1 |
-| Hugging Face (YouTube : Hugging Face) | OK | 15 | 1 |
-| GitHub (YouTube : GitHub) | OK | 15 | 1 |
+| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
+| Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
+| GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
-| Claude (YouTube : Claude) | OK | 15 | 1 |
-| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 1 |
+| Claude (YouTube : Claude) | OK | 15 | 0 |
+| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
 | Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
-| Blender Studio (YouTube : Blender Studio) | OK | 15 | 1 |
+| Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
 | GDC (YouTube : GDC) | OK | 15 | 0 |
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
