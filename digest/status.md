@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-29 08:14 UTC
+Run : 2026-12-29 09:48 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -42,8 +42,8 @@ Run : 2026-12-29 08:14 UTC
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
 | The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 1 |
-| Next.ink | OK | 50 | 1 |
+| Numerama | OK | 15 | 2 |
+| Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
 | Cal Newport | OK | 8 | 0 |
@@ -74,4 +74,4 @@ Run : 2026-12-29 08:14 UTC
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 1 |
+| itch.io - jams à venir | OK | 51 | 0 |
