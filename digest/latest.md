@@ -1,10 +1,10 @@
-# Digest veille — 2026-12-29 02:31 UTC (collecté sur les dernières 26 h)
-46 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-29 04:24 UTC (collecté sur les dernières 26 h)
+43 nouveaux éléments · 47/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **Mini Jam 227: Revolution** — Hosted by ZahranW Starts in 2027-01-01T04:00:00Z · Lasts 3 days 47 joined Ranked Next <https://itch.io/jam/mini-jam-227-revolution>
 - [fait] itch.io - jams à venir · ? · **WEBQ3 Browser Game Jam** — Hosted by WebQ3 Gaming Starts in 2027-01-08T18:00:00Z · Lasts 9 days 49 joined Ranked <https://itch.io/jam/webq3-browser-game-jam>
 - [fait] itch.io - jams à venir · ? · **Game-like Jam 13** — Hosted by HyperGameDev Starts in 2027-01-01T04:59:59Z · Lasts 31 days 49 joined Ranked <https://itch.io/jam/gamelike-jam-013>
+- [fait] itch.io - jams à venir · ? · **Sealed With A Kiss Jam 2027** — Hosted by Stella @ MakeVisualNovels Starts in 2027-01-01T05:00:00Z · Lasts 31 days 84 joined <https://itch.io/jam/swakjam-2027>
 
 ## Musique
 - [fait] Rekkerd.org · 2026-12-28 · **FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)** — W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered… <https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/>
@@ -19,13 +19,13 @@
 - [fait] Rekkerd.org · 2026-12-28 · **Melatonin updates Sine Machine synthesizer to v28 (incl. themes & iPad edition)** — Melatonin has announced a recent update to its “purist” additive synthesizer instrument for Windows, macOS and Linux. Version 28 of Sine Machine comes with man… <https://rekkerd.org/melatonin-updates-sine-machine-synthesizer-to-v28-incl-themes-ipad-edition/>
 
 ## Opportunités IA
-- [fait] Hugging Face (YouTube : Hugging Face) · 2026-12-28 · **2026 in AI** — How did AI agents go from handling a single voice note to working in teams of a hundred? In under five minutes, we look back at 2026 in AI, from OpenClaw’s vir… <https://www.youtube.com/watch?v=2_AWrXSZmZY>
 - [fait] NVIDIA Developer (YouTube : NVIDIA Developer) · 2026-12-28 · **AI Agents Need Security Built In** —  <https://www.youtube.com/shorts/OUFOFBEn4Cc>
 - [fait] Hugging Face (YouTube : Hugging Face) · 2026-12-28 · **What's new in Transformers.js 4.4? Response parsing, structured output and more** — Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city out of all three? In T… <https://www.youtube.com/watch?v=9P0eQm-Jxcc>
 - [fait] GitHub (YouTube : GitHub) · 2026-12-28 · **Building a self-testing web app with GitHub Copilot automations** — Follow a chain of GitHub Copilot automations that uses a web app like a real user, files bug reports with screenshots, reproduces failures, and proposes fixes… <https://www.youtube.com/watch?v=lXG4i35W9-E>
 - [fait] Claude (YouTube : Claude) · 2026-12-28 · **Finding a new dwarf planet with Claude** — A PhD student asked Claude to find Planet 9. In just under five hours of searching public telescope data, Claude found a new dwarf planet candidate about a thi… <https://www.youtube.com/shorts/vRQ1ejsllKA>
 
 ## Outils gratuits
+- [fait] 80 Level · 2026-12-29 · **Explore Endless Procedural World in This Tabletop Roguelike** — Candletales surprised one of its developers during an exploration test when its modular ruins linked up into what looked like an abandoned city. <https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/>
 - [avis] Hacker News - front page · 2026-12-28 · **Anthropic engineer confirms putting a trojan in Claude Desktop** — Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1044 # Comments: 298 <https://twitter.com/addyosmani/status/2137276318526148657>
 - [fait] BlenderNation · 2026-12-28 · **The 1 Idea That Makes Blender Simulation Zones Click** — Richard Yot demystifies Simulation Zones in Blender's Geometry Nodes in a short tutorial. Source <https://www.blendernation.com/2026/12/28/the-1-idea-that-makes-blender-simulation-zones-click/>
 - [avis] Hacker News - front page · 2026-12-28 · **Check if Claude's trojan ran on your device** — Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 561 # Comments: 174 <https://github.com/LayoutXML/Umber-Finch-check>
@@ -49,9 +49,6 @@
 - [fait] Next.ink · 2026-12-28 · **Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »** — Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges… <https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/>
 
 ## Risques outils
-- [avis] Forum Godot (top jour) · 2026-12-28 · **Any Beginner Friendly Tutorials on State Machines Outside the documentation?** — Godot Version Godot 4.7.2 Question recently, Im starting my 4th project in godot, and ive already got to a roadblock. you see, im trying to make a simple enemy… <https://forum.godotengine.org/t/any-beginner-friendly-tutorials-on-state-machines-outside-the-documentation/149325>
-- [avis] Forum Godot (top jour) · 2026-12-28 · **Issues with acceleration for 3D platformer movement** — Godot Version 4.8 Question Hi, i’m trying to replicate the movement from my ROBLOX game in Godot to a T, and it’s been going pretty swell for the most part, bu… <https://forum.godotengine.org/t/issues-with-acceleration-for-3d-platformer-movement/149324>
-- [avis] Forum Godot (top jour) · 2026-12-28 · **Sphere Foundry - 3D character modeling tool** — Sphere Foundry is a 3D character creation tool that lets you build a character from scratch all the way to final animated game-ready model. ⦁ Block-out your me… <https://forum.godotengine.org/t/sphere-foundry-3d-character-modeling-tool/149323>
 - [fait] Blender - news · 2026-12-28 · **Blender in 2026: A Year in Review** — Take a look at what we've achieved together this year. <https://www.blender.org/news/blender-in-2026/>
 - [avis] Forum Godot (top jour) · 2026-12-28 · **I'm Learning Godot By Building My Game** — Godot Version I am working in Godot 4.8 Question I am wanting to learn how to build an NPC that wanders around and can face the player when they interact with… <https://forum.godotengine.org/t/im-learning-godot-by-building-my-game/149399>
 - [avis] Forum Godot (top jour) · 2026-12-28 · **CAV Runtime: run AI models inside your Godot game, on the player's machine** — Hi! we have released CAV Runtime for Godot , a free add-on for Godot 4.3+ that runs AI models on the player’s own computer. There is no server, account or API… <https://forum.godotengine.org/t/cav-runtime-run-ai-models-inside-your-godot-game-on-the-players-machine/149402>
