@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-12-28",
-  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-  "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-  "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1044 # Comments: 298",
-  "at": "2026-12-28T07:59:26.014372+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-28",
-  "title": "FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)",
-  "link": "https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/",
-  "summary": "W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered…",
-  "at": "2026-12-28T07:59:26.014372+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "fait",
   "src": "Blender - news",
@@ -478,5 +458,35 @@
   "link": "https://www.numerama.com/cyberguerre/2409293-jai-insiste-pour-quil-soit-retire-face-a-la-gronde-anthropic-supprime-en-urgence-le-mouchard-glisse-dans-claude-et-son-ingenieur-refile-la-patate-chaude.html",
   "summary": "Un jour après avoir confirmé l'existence d'Umber Finch, l'ingénieur Addy Osmani assure n'avoir joué aucun rôle dans son lancement. Anthropic, de son côté, reco…",
   "at": "2026-12-29T09:48:03.481310+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-29",
+  "title": "CatSiesta releases PurlEbb - dual-voice reverse pitch shifter for macOS",
+  "link": "https://www.kvraudio.com/news/catsiesta-releases-purlebb---dual-voice-reverse-pitch-shifter-for-macos-70747?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70747",
+  "summary": "CatSiesta has released PurlEbb , a dual-voice reverse pitch shifter inspired by the Reverse Shift algorithm in the Eventide H3000 series. PurlEbb continuously…",
+  "at": "2026-12-29T11:35:15.579505+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-29",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlas…",
+  "at": "2026-12-29T11:35:15.579505+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-29",
+  "title": "Starlink en Ukraine : menacé par le Congrès, SpaceX avoue avoir appliqué un « code de la route » aux drones ukrainiens",
+  "link": "https://www.numerama.com/tech/2409371-starlink-en-ukraine-menace-par-le-congres-spacex-avoue-avoir-applique-un-code-de-la-route-aux-drones-ukrainiens.html",
+  "summary": "SpaceX reconnaît avoir bridé à la mi-octobre 2026 les terminaux Starlink de l'armée ukrainienne, qui perdaient la connexion au-delà de 129 km/h. L'entreprise s…",
+  "at": "2026-12-29T11:35:15.579505+00:00"
  }
 ]

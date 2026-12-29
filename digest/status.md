@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-29 09:48 UTC
+Run : 2026-12-29 11:35 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-29 09:48 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 9 | 0 |
-| Forum Godot (top jour) | OK | 3 | 0 |
+| Hacker News - front page | OK | 10 | 0 |
+| Forum Godot (top jour) | OK | 4 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -21,7 +21,7 @@ Run : 2026-12-29 09:48 UTC
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
 | KVR - instruments | OK | 30 | 0 |
-| KVR - effets | OK | 30 | 0 |
+| KVR - effets | OK | 30 | 1 |
 | Hugging Face - blog | OK | 100 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
 | GitHub - blog | OK | 10 | 0 |
@@ -41,8 +41,8 @@ Run : 2026-12-29 09:48 UTC
 | Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 0 |
-| Numerama | OK | 15 | 2 |
+| The Verge - IA | OK | 10 | 1 |
+| Numerama | OK | 15 | 1 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
 | Scott H. Young | OK | 10 | 0 |
