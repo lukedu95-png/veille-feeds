@@ -428,5 +428,35 @@
   "link": "https://itch.io/jam/swakjam-2027",
   "summary": "Hosted by Stella @ MakeVisualNovels Starts in 2027-01-01T05:00:00Z · Lasts 31 days 84 joined",
   "at": "2026-12-29T04:24:02.284234+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-29",
+  "title": "ChatGPT peut désormais fabriquer des apps iPhone sans installer Xcode sur un ordinateur",
+  "link": "https://www.numerama.com/tech/2409231-chatgpt-peut-desormais-fabriquer-des-apps-iphone-sans-installer-xcode-sur-un-ordinateur.html",
+  "summary": "OpenAI a annoncé le 28 décembre 2026 que Codex Cloud, son agent de programmation intégré à ChatGPT, sait créer des applications iPhone et iPad et les afficher…",
+  "at": "2026-12-29T08:14:55.503314+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-29",
+  "title": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
+  "link": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
+  "summary": "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entr…",
+  "at": "2026-12-29T08:14:55.503314+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Adventures in Dolmenwood Game Jam",
+  "link": "https://itch.io/jam/adventures-in-dolmenwood-jam",
+  "summary": "Hosted by necroticgnome , 3d6 Down the Line Starts in 2027-01-15T13:00:00Z · Lasts 31 days 55 joined Ranked",
+  "at": "2026-12-29T08:14:55.503314+00:00"
  }
 ]

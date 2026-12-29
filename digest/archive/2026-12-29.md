@@ -1,10 +1,11 @@
-# Digest veille — 2026-12-29 04:24 UTC (collecté sur les dernières 26 h)
-43 nouveaux éléments · 47/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-29 08:14 UTC (collecté sur les dernières 26 h)
+46 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **WEBQ3 Browser Game Jam** — Hosted by WebQ3 Gaming Starts in 2027-01-08T18:00:00Z · Lasts 9 days 49 joined Ranked <https://itch.io/jam/webq3-browser-game-jam>
 - [fait] itch.io - jams à venir · ? · **Game-like Jam 13** — Hosted by HyperGameDev Starts in 2027-01-01T04:59:59Z · Lasts 31 days 49 joined Ranked <https://itch.io/jam/gamelike-jam-013>
 - [fait] itch.io - jams à venir · ? · **Sealed With A Kiss Jam 2027** — Hosted by Stella @ MakeVisualNovels Starts in 2027-01-01T05:00:00Z · Lasts 31 days 84 joined <https://itch.io/jam/swakjam-2027>
+- [fait] itch.io - jams à venir · ? · **Adventures in Dolmenwood Game Jam** — Hosted by necroticgnome , 3d6 Down the Line Starts in 2027-01-15T13:00:00Z · Lasts 31 days 55 joined Ranked <https://itch.io/jam/adventures-in-dolmenwood-jam>
 
 ## Musique
 - [fait] Rekkerd.org · 2026-12-28 · **FREE: Creative Producer Christmas Bundle by W.A. Production (limited time)** — W.A. Production has released a free holiday gift featuring plugins, sample packs, a course and DAW templates. The Creative Producer Christmas Bundle is offered… <https://rekkerd.org/free-creative-producer-christmas-bundle-by-w-a-production-limited-time/>
@@ -31,6 +32,8 @@
 - [avis] Hacker News - front page · 2026-12-28 · **Check if Claude's trojan ran on your device** — Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 561 # Comments: 174 <https://github.com/LayoutXML/Umber-Finch-check>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-29 · **ChatGPT peut désormais fabriquer des apps iPhone sans installer Xcode sur un ordinateur** — OpenAI a annoncé le 28 décembre 2026 que Codex Cloud, son agent de programmation intégré à ChatGPT, sait créer des applications iPhone et iPad et les afficher… <https://www.numerama.com/tech/2409231-chatgpt-peut-desormais-fabriquer-des-apps-iphone-sans-installer-xcode-sur-un-ordinateur.html>
+- [fait] Next.ink · 2026-12-29 · **Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony** — Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entr… <https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/>
 - [fait] Numerama · 2026-12-28 · **« Inutilement difficile » : pourquoi les mathématiques de Claude, l’IA d’Anthropic, exaspèrent jusqu’à des médaillés Fields** — Un groupe de neuf mathématiciens, dont trois médaillés Fields, a demandé à Anthropic de rendre lisibles les preuves obtenues avec Claude. Il reproche à l'entre… <https://www.numerama.com/tech/2408635-inutilement-difficile-pourquoi-les-mathematiques-de-claude-lia-danthropic-exasperent-jusqua-des-medailles-fields.html>
 - [fait] Numerama · 2026-12-28 · **« C’était un test » : un ingénieur d’Anthropic admet que Claude Desktop inspectait en douce le PC de certains utilisateurs** — Un module chiffré intégré à Claude Desktop pouvait relever des informations sur l'ordinateur de certains utilisateurs. Anthropic affirme avoir voulu repérer le… <https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html>
 - [fait] Numerama · 2026-12-28 · **Des médecins s’insurgent contre la violence dans les hôpitaux de GTA 6** — Aux États-Unis, une association de médecins urgentistes a écrit une lettre à Sam Houser, président de Rockstar Games, pour que la violence de GTA 6 ne touche p… <https://www.numerama.com/pop-culture/2408619-des-medecins-sinsurgent-contre-la-violence-dans-les-hopitaux-de-gta-6.html>
