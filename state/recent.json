@@ -1,245 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "avis",
-  "src": "Hacker News - front page",
-  "date": "2026-12-28",
-  "title": "Check if Claude's trojan ran on your device",
-  "link": "https://github.com/LayoutXML/Umber-Finch-check",
-  "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 561 # Comments: 174",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-28",
-  "title": "I'm Learning Godot By Building My Game",
-  "link": "https://forum.godotengine.org/t/im-learning-godot-by-building-my-game/149399",
-  "summary": "Godot Version I am working in Godot 4.8 Question I am wanting to learn how to build an NPC that wanders around and can face the player when they interact with…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-28",
-  "title": "CAV Runtime: run AI models inside your Godot game, on the player's machine",
-  "link": "https://forum.godotengine.org/t/cav-runtime-run-ai-models-inside-your-godot-game-on-the-players-machine/149402",
-  "summary": "Hi! we have released CAV Runtime for Godot , a free add-on for Godot 4.3+ that runs AI models on the player’s own computer. There is no server, account or API…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-28",
-  "title": "SteamDeck dpad triggering double inputs",
-  "link": "https://forum.godotengine.org/t/steamdeck-dpad-triggering-double-inputs/149410",
-  "summary": "Godot Version Godot 4.7.2 Question Hi all, Just running into this issue where the steamdeck dpad seems to trigger two inputs. It’s noticeable in my UI as one p…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-28",
-  "title": "Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
-  "link": "https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/",
-  "summary": "Morphoice’s Polymorph has that raw sound I’d expect from a Polivoks, and I think it’s well worth downloading if you’re looking for something a bit different fr…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-28",
-  "title": "iZotope Japan is giving away its $99 Trash distortion plugin for FREE",
-  "link": "https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/",
-  "summary": "iZotope Japan is giving away the full desktop version of Trash until January 3, 2027, at 11:59 p.m. Japan time. The giveaway ends sooner if they run out of lic…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Bedroom Producers Blog",
-  "date": "2026-12-28",
-  "title": "Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
-  "link": "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/",
-  "summary": "With Numa Player 3, Studiologic has given its free virtual instrument a new sound engine, bigger knobs, and a new browser for your sound libraries. If you’re u…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-28",
-  "title": "FREE: Bloom Ensemble Strings Lite by Excite Audio (limited time)",
-  "link": "https://rekkerd.org/free-bloom-ensemble-strings-lite-by-excite-audio-limited-time/",
-  "summary": "Plugin Boutique has launched a limited time promotion on Excite Audio’s Bloom Ensemble Strings Lite, offering the virtual instrument for free through the end o…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-28",
-  "title": "Melatonin updates Sine Machine synthesizer to v28 (incl. themes & iPad edition)",
-  "link": "https://rekkerd.org/melatonin-updates-sine-machine-synthesizer-to-v28-incl-themes-ipad-edition/",
-  "summary": "Melatonin has announced a recent update to its “purist” additive synthesizer instrument for Windows, macOS and Linux. Version 28 of Sine Machine comes with man…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Ars Technica",
-  "date": "2026-12-28",
-  "title": "2026 was the year that AI changed security forever",
-  "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-  "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-28",
-  "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-  "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported ear…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-28",
-  "title": "I’m ready to hand my inbox over to AI",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-  "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-28",
-  "title": "The year AI broke our faith in the written world",
-  "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-  "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-28",
-  "title": "Microsoft le gardait secret depuis 34 ans : le code source de Windows 3.1 fuite sur Internet à cause d’un vieux CD d’IBM",
-  "link": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
-  "summary": "Le code source de Windows 3.1 a été publié le jour de Noël sur Internet Archive, sans autorisation connue de Microsoft. Il provient d'un CD lié à un système d'…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-28",
-  "title": "Anthropic collectait des données de configuration de certains ordinateurs via Claude",
-  "link": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/",
-  "summary": "Un développeur chinois a découvert, en faisant de la rétro-ingénierie sur Claude, qu‘Anthropic avait introduit un module capable de récupérer de nombreuses don…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-28",
-  "title": "☕️ Un remaster pour le fond d’écran de Windows XP, sans IA ni réunion interminable",
-  "link": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/",
-  "summary": "« Bliss » est une des images les plus iconiques du petit monde PC : le fond d’écran de Windows XP a effectivement accompagné des millions d’utilisateurs pendan…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-28",
-  "title": "Chez Meta, une réponse de l’IA vaut mieux qu’une « chiée de liens »",
-  "link": "https://next.ink/275800/chez-meta-une-reponse-de-lia-vaut-mieux-quune-chiee-de-liens/",
-  "summary": "Meta a bien conscience que les réponses générées par l’IA risquent de détourner les internautes des sites web ayant servi à entraîner ses modèles. Des échanges…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "NVIDIA Developer (YouTube : NVIDIA Developer)",
-  "date": "2026-12-28",
-  "title": "AI Agents Need Security Built In",
-  "link": "https://www.youtube.com/shorts/OUFOFBEn4Cc",
-  "summary": "",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Hugging Face (YouTube : Hugging Face)",
-  "date": "2026-12-28",
-  "title": "What's new in Transformers.js 4.4? Response parsing, structured output and more",
-  "link": "https://www.youtube.com/watch?v=9P0eQm-Jxcc",
-  "summary": "Ask Gemma, Qwen and LFM for the weather in Bern and you'll see three different ways to write the same tool call. How do you get the city out of all three? In T…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "GitHub (YouTube : GitHub)",
-  "date": "2026-12-28",
-  "title": "Building a self-testing web app with GitHub Copilot automations",
-  "link": "https://www.youtube.com/watch?v=lXG4i35W9-E",
-  "summary": "Follow a chain of GitHub Copilot automations that uses a web app like a real user, files bug reports with screenshots, reproduces failures, and proposes fixes…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Claude (YouTube : Claude)",
-  "date": "2026-12-28",
-  "title": "Finding a new dwarf planet with Claude",
-  "link": "https://www.youtube.com/shorts/vRQ1ejsllKA",
-  "summary": "A PhD student asked Claude to find Planet 9. In just under five hours of searching public telescope data, Claude found a new dwarf planet candidate about a thi…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
-  "date": "2026-12-28",
-  "title": "ComfyUI Tutorial for Beginners: AI Agents, API Nodes & App Mode (2027)",
-  "link": "https://www.youtube.com/watch?v=FZJ11qdB0Lg",
-  "summary": "What's covered: → API nodes: how they send work to hosted image, video, and language models, when they cost credits, and why your own VRAM doesn't matter → LLM…",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "fait",
-  "src": "Blender Studio (YouTube : Blender Studio)",
-  "date": "2026-12-28",
-  "title": "'Cowboi' Shader Nodes Groups",
-  "link": "https://www.youtube.com/shorts/dRgxexeDPzE",
-  "summary": "Cowboi is finally showing his true colors, powered by Simon's shader node groups 🤠🎨 More from our 18th Open Movie coming in 2027! #BlenderStudio #b3d #OpenMovie",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "WEBQ3 Browser Game Jam",
-  "link": "https://itch.io/jam/webq3-browser-game-jam",
-  "summary": "Hosted by WebQ3 Gaming Starts in 2027-01-08T18:00:00Z · Lasts 9 days 49 joined Ranked",
-  "at": "2026-12-29T00:36:36.211558+00:00"
- },
- {
   "cat": "Game jams & concours",
   "kind": "fait",
   "src": "itch.io - jams à venir",
@@ -628,5 +388,35 @@
   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing woul…",
   "at": "2026-12-30T00:49:44.004201+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-30",
+  "title": "Help with merging text",
+  "link": "https://forum.godotengine.org/t/help-with-merging-text/149479",
+  "summary": "Godot Version 4.6.2 Question I am trying to convert text from an array in the script to readable text in a RichTextLabel for a in-game newsletter. The problem…",
+  "at": "2026-12-30T02:58:19.976142+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-30",
+  "title": "Jarvis",
+  "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+  "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the m…",
+  "at": "2026-12-30T02:58:19.976142+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-30",
+  "title": "Quoting Amos Wenger",
+  "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+  "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may…",
+  "at": "2026-12-30T02:58:19.976142+00:00"
  }
 ]

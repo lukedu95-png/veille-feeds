@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-30 00:49 UTC
+Run : 2026-12-30 02:58 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2026-12-30 00:49 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 5 | 0 |
-| Forum Godot (top jour) | OK | 5 | 0 |
+| Hacker News - front page | OK | 7 | 0 |
+| Forum Godot (top jour) | OK | 6 | 1 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -28,12 +28,12 @@ Run : 2026-12-30 00:49 UTC
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 2 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
 | itch.io - blog | OK | 531 | 0 |
-| OBS - releases | OK | 10 | 1 |
+| OBS - releases | OK | 10 | 0 |
 | Audacity - releases | OK | 10 | 0 |
 | WhisperX - releases | OK | 10 | 0 |
 | Krita - news | OK | 20 | 0 |
@@ -41,7 +41,7 @@ Run : 2026-12-30 00:49 UTC
 | Bedroom Producers Blog | OK | 16 | 0 |
 | Rekkerd.org | OK | 100 | 0 |
 | Ars Technica | OK | 20 | 0 |
-| The Verge - IA | OK | 10 | 1 |
+| The Verge - IA | OK | 10 | 0 |
 | Numerama | OK | 15 | 0 |
 | Next.ink | OK | 50 | 0 |
 | Retrieval Practice | OK | 20 | 0 |
@@ -57,9 +57,9 @@ Run : 2026-12-30 00:49 UTC
 | Blender (YouTube : Blender) | OK | 15 | 0 |
 | Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
 | Google (YouTube : Google) | OK | 15 | 0 |
-| Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
+| Meta AI (YouTube : AI at Meta) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC5qxlwEKM7-5YZudb24… | 0 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
-| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
+| NVIDIA Developer (YouTube : NVIDIA Developer) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWG… | 0 | 0 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
 | Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
@@ -72,6 +72,6 @@ Run : 2026-12-30 00:49 UTC
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
 | GDC (YouTube : GDC) | OK | 15 | 0 |
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
-| Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
-| YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
+| Updates From YouTube (YouTube : Updates From YouTube) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtEZrAPPlnGF3IPc46I… | 0 | 0 |
+| YouTube Insider (YouTube : YouTube Insider) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC1ElwUxgOSHK7ENhTe9… | 0 | 0 |
 | itch.io - jams à venir | OK | 51 | 0 |
