@@ -1,5 +1,5 @@
 # État des flux
-Run : 2026-12-30 08:35 UTC
+Run : 2026-12-30 08:51 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -75,4 +75,4 @@ Run : 2026-12-30 08:35 UTC
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
 | itch.io - jams à venir | OK | 51 | 0 |
-| Buzz YouTube | OK (33 erreurs, détail : digest/buzz.json) | 66 | 4 |
+| Buzz YouTube | OK (0 erreurs, détail : digest/buzz.json) | 78 | 7 |
