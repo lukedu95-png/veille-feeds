@@ -610,7 +610,7 @@
     }
   ],
   "buzz": {
-    "_note": "Chaînes surveillées pour « Vidéos qui ont buzzé » (rapport du dimanche). Lues une fois par jour, hors du digest quotidien. seuils = nombre de fois les vues habituelles, selon la taille de la chaîne. abonnes = valeur de secours, le script lit le vrai nombre tous les 30 jours.",
+    "_note": "Chaînes surveillées pour « Vidéos qui ont buzzé » (rapport du dimanche). Lues une fois par jour, hors du digest quotidien. seuils = nombre de fois les vues habituelles, selon la taille de la chaîne. abonnes = nombre noté à la main fin 2026, à mettre à jour si une chaîne change de palier. seuil sur une chaîne = remplace le palier quand sa taille est inconnue.",
     "seuils": [
       {
         "max_abonnes": 5000,
@@ -1059,13 +1059,15 @@
         "nom": "Razbuten",
         "handle": "@razbuten",
         "langue": "en",
-        "theme": "découverte"
+        "theme": "découverte",
+        "seuil": 3
       },
       {
         "nom": "Doc Géraud",
         "handle": "@DocGeraud",
         "langue": "fr",
-        "theme": "devlog"
+        "theme": "devlog",
+        "seuil": 5
       },
       {
         "nom": "TUTO UNITY FR",
@@ -1087,6 +1089,90 @@
         "langue": "fr",
         "theme": "découverte",
         "abonnes": 1490000
+      },
+      {
+        "nom": "Pixies Game Dev",
+        "handle": "@PixiesGameDev",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 2300
+      },
+      {
+        "nom": "CrookedSmile",
+        "handle": "@CrookedSmileStudios",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 2400
+      },
+      {
+        "nom": "Jan Kiepski",
+        "handle": "@jan-kiepski",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 2600
+      },
+      {
+        "nom": "Awander",
+        "handle": "@awandergamedeveloper7683",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 3000
+      },
+      {
+        "nom": "Ugur Batur GameDev",
+        "handle": "@ugurbaturgames",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 3470
+      },
+      {
+        "nom": "BiLLz Devs",
+        "handle": "@billzdevs",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 2200
+      },
+      {
+        "nom": "Red Indie Games",
+        "handle": "@-redindiegames",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 1900
+      },
+      {
+        "nom": "Adventures in Godot",
+        "handle": "@adventuresingodot",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 1500
+      },
+      {
+        "nom": "Game Devlog",
+        "handle": "@gamedevlog_108",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 1200
+      },
+      {
+        "nom": "Zanthous Game Development",
+        "handle": "@zanthousdev",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 1800
+      },
+      {
+        "nom": "JADE-ite Game Development",
+        "handle": "@jade-itegames",
+        "langue": "en",
+        "theme": "devlog",
+        "abonnes": 1600
+      },
+      {
+        "nom": "MRX Games Studio",
+        "channel_id": "UCSFMxBkd0-w95KEs3E0LNtA",
+        "langue": "fr",
+        "theme": "devlog",
+        "abonnes": 214
       }
     ]
   }

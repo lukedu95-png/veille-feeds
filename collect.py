@@ -108,17 +108,6 @@ def views(e):
     return int(v) if str(v or "").isdigit() else None
 
 
-def read_subscribers(cid):
-    """Nombre d'abonnés affiché sur la page de la chaîne (arrondi par YouTube)."""
-    r = requests.get(f"https://www.youtube.com/channel/{cid}", headers={"User-Agent": UA,
-                     "Accept-Language": "en"}, cookies={"CONSENT": "YES+1"}, timeout=20)
-    r.raise_for_status()
-    m = re.search(r'"(?:content|simpleText)":"([\d.,]+)([KMB]?) subscribers?"', r.text)
-    if not m:
-        raise ValueError("nombre d'abonnés introuvable sur la page")
-    return round(float(m.group(1).replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m.group(2)])
-
-
 def threshold_for(subs, tiers):
     """Seuil selon la taille : premier palier dont `max_abonnes` n'est pas dépassé (null = sans limite)."""
     return next(t["fois"] for t in tiers if t["max_abonnes"] is None or subs <= t["max_abonnes"])
@@ -154,8 +143,6 @@ def collect_buzz(cfg, channels, status):
     """Une fois par jour : repère les vidéos qui ont buzzé et écrit digest/buzz.json."""
     conf = cfg.get("buzz") or {}
     state = load_json(STATE / "buzz.json", {"at": None, "videos": {}})
-    known = state.setdefault("abonnes", {})  # channel_id -> [nombre, date de lecture], relu tous les 30 jours
-    month_ago = f"{NOW - dt.timedelta(days=30):%Y-%m-%d}"
     if not conf.get("chaines") or (
             state["at"] and NOW - dt.datetime.fromisoformat(state["at"]) < dt.timedelta(hours=20)):
         return
@@ -170,17 +157,11 @@ def collect_buzz(cfg, channels, status):
             entries = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}").entries
             ok += 1
             with_views += any(views(e) is not None for e in entries)
-            if known.get(cid, [0, ""])[1] < month_ago:
-                try:
-                    time.sleep(pause)
-                    known[cid] = [read_subscribers(cid), f"{NOW:%Y-%m-%d}"]
-                except Exception as exc:  # on garde le dernier nombre connu
-                    errors.append(f"{c['nom']} (abonnés) : {clean(str(exc), 100)}")
-            subs = known[cid][0] if cid in known else c.get("abonnes")
-            if subs is None:
+            subs = c.get("abonnes")  # noté à la main dans sources.json
+            if subs is None and not c.get("seuil"):
                 errors.append(f"{c['nom']} : taille inconnue, chaîne ignorée")
                 continue
-            limit_x = threshold_for(subs, conf["seuils"])
+            limit_x = c.get("seuil") or threshold_for(subs, conf["seuils"])
             for x in find_buzz(entries, limit_x, conf.get("fenetre_jours", 30)):
                 first = state["videos"].get(x["id"], {}).get("repere_le", f"{NOW:%Y-%m-%d}")
                 state["videos"][x["id"]] = {**x, "chaine": title, "langue": c.get("langue", "en"),
