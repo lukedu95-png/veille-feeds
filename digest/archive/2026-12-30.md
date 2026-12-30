@@ -1,5 +1,5 @@
-# Digest veille — 2026-12-30 07:50 UTC (collecté sur les dernières 26 h)
-44 nouveaux éléments · 57/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-30 08:19 UTC (collecté sur les dernières 26 h)
+44 nouveaux éléments · 72/73 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Adventures in Dolmenwood Game Jam** — Hosted by necroticgnome , 3d6 Down the Line Starts in 2027-01-15T13:00:00Z · Lasts 31 days 55 joined Ranked <https://itch.io/jam/adventures-in-dolmenwood-jam>

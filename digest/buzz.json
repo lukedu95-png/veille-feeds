@@ -1,0 +1,12 @@
+{
+ "maj": "2026-12-30T08:19:56.772713+00:00",
+ "seuil": 20,
+ "chaines_lues": 64,
+ "chaines_avec_vues": 64,
+ "chaines_total": 66,
+ "erreurs": [
+  "Kaze Emanuar : 404 Client Error: Not Found for url: https://www.youtube.com/@KazeEmanuar",
+  "The Architect of Games : 404 Client Error: Not Found for url: https://www.youtube.com/@AdamMillard-TheArchitectofGames"
+ ],
+ "videos": []
+}
