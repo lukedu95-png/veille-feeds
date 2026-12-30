@@ -1,12 +1,121 @@
 {
- "maj": "2026-12-30T08:19:56.772713+00:00",
- "seuil": 20,
- "chaines_lues": 64,
- "chaines_avec_vues": 64,
+ "maj": "2026-12-30T08:35:53.976856+00:00",
+ "seuils": [
+  {
+   "max_abonnes": 5000,
+   "fois": 20
+  },
+  {
+   "max_abonnes": 50000,
+   "fois": 5
+  },
+  {
+   "max_abonnes": null,
+   "fois": 3
+  }
+ ],
+ "chaines_lues": 66,
+ "chaines_avec_vues": 66,
  "chaines_total": 66,
  "erreurs": [
-  "Kaze Emanuar : 404 Client Error: Not Found for url: https://www.youtube.com/@KazeEmanuar",
-  "The Architect of Games : 404 Client Error: Not Found for url: https://www.youtube.com/@AdamMillard-TheArchitectofGames"
+  "Brackeys (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Game Maker's Toolkit (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Juniper Dev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "griffpatch (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Thomas Brush (abonnés) : nombre d'abonnés introuvable sur la page",
+  "reubs (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Design Doc (abonnés) : nombre d'abonnés introuvable sur la page",
+  "ThinMatrix (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Inbound Shovel (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Heartbeast (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Wishbone Games (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Queue The Game Dev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Tarodev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Game Endeavor (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Sunny Gamedev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Sasquatch B Studios (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Godotneers (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Useless Game Dev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Dave / GameDevelopment (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Chris the Game Dev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "DevLogLogan (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Let's Talk Game Design (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Tamara Makes Games (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Inner Chaos Games (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Gamefromscratch (abonnés) : nombre d'abonnés introuvable sur la page",
+  "GDQuest (abonnés) : nombre d'abonnés introuvable sur la page",
+  "StayAtHomeDev (abonnés) : nombre d'abonnés introuvable sur la page",
+  "DevWorm (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Coding With Russ (abonnés) : nombre d'abonnés introuvable sur la page",
+  "BornCG (abonnés) : nombre d'abonnés introuvable sur la page",
+  "The Architect of Games (abonnés) : nombre d'abonnés introuvable sur la page",
+  "TUTO UNITY FR (abonnés) : nombre d'abonnés introuvable sur la page",
+  "Game Next Door (abonnés) : nombre d'abonnés introuvable sur la page"
  ],
- "videos": []
+ "videos": [
+  {
+   "id": "MfhwxyOSt1Y",
+   "titre": "Terrafactor - Open World Multiplayer Update Trailer",
+   "lien": "https://www.youtube.com/watch?v=MfhwxyOSt1Y",
+   "date": "2026-12-18",
+   "vues": 29639,
+   "format": "longue",
+   "vues_habituelles": 3001,
+   "fois": 9.9,
+   "chaine": "randy",
+   "langue": "en",
+   "theme": "devlog",
+   "abonnes": 55600,
+   "seuil": 3,
+   "repere_le": "2026-12-30"
+  },
+  {
+   "id": "I5BR0aa65oA",
+   "titre": "If you're an indie game dev who's scared of the future of AI, watch this.",
+   "lien": "https://www.youtube.com/watch?v=I5BR0aa65oA",
+   "date": "2026-12-04",
+   "vues": 86378,
+   "format": "longue",
+   "vues_habituelles": 8751,
+   "fois": 9.9,
+   "chaine": "O. and Co. Games",
+   "langue": "en",
+   "theme": "devlog",
+   "abonnes": 550000,
+   "seuil": 3,
+   "repere_le": "2026-12-30"
+  },
+  {
+   "id": "4f4wpaYony0",
+   "titre": "I Make Weird Games",
+   "lien": "https://www.youtube.com/watch?v=4f4wpaYony0",
+   "date": "2026-12-23",
+   "vues": 588,
+   "format": "longue",
+   "vues_habituelles": 101,
+   "fois": 5.8,
+   "chaine": "Chris the Game Dev",
+   "langue": "en",
+   "theme": "devlog",
+   "abonnes": 32300,
+   "seuil": 5,
+   "repere_le": "2026-12-30"
+  },
+  {
+   "id": "9Xku5Y5IVk4",
+   "titre": "Godot 4.8 RELEASED -- What's New?",
+   "lien": "https://www.youtube.com/watch?v=9Xku5Y5IVk4",
+   "date": "2026-12-10",
+   "vues": 136600,
+   "format": "longue",
+   "vues_habituelles": 39738,
+   "fois": 3.4,
+   "chaine": "Gamefromscratch",
+   "langue": "en",
+   "theme": "devlog",
+   "abonnes": 292000,
+   "seuil": 3,
+   "repere_le": "2026-12-30"
+  }
+ ]
 }
