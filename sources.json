@@ -608,5 +608,409 @@
       "url": "https://itch.io/jams/upcoming",
       "max_items": 10
     }
-  ]
+  ],
+  "buzz": {
+    "_note": "Chaînes surveillées pour « Vidéos qui ont buzzé » (rapport du dimanche). Lues une fois par jour, hors du digest quotidien. seuil = nombre de fois les vues habituelles.",
+    "seuil": 20,
+    "fenetre_jours": 30,
+    "pause_s": 5,
+    "chaines": [
+      {
+        "nom": "Brackeys",
+        "handle": "@brackeys",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Game Maker's Toolkit",
+        "handle": "@gmtk",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Code Bullet",
+        "handle": "@codebullet",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "The Cherno",
+        "handle": "@thecherno",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Masahiro Sakurai",
+        "handle": "@sora_sakurai_en",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Code Monkey",
+        "handle": "@codemonkeyunity",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Blackthornprod",
+        "handle": "@blackthornprod",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Juniper Dev",
+        "handle": "@juniperdev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "griffpatch",
+        "handle": "@griffpatch",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Thomas Brush",
+        "handle": "@thomasbrush",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "reubs",
+        "handle": "@reubs",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Design Doc",
+        "handle": "@designdoc",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "mattbatwings",
+        "handle": "@mattbatwings",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "AdamCYounis",
+        "handle": "@adamcyounis",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "jdh",
+        "handle": "@jdh",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "randy",
+        "handle": "@randyprime",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "PolyMars",
+        "handle": "@polymars",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Goodgis",
+        "handle": "@goodgis",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Clear Code",
+        "handle": "@clearcode",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "ThinMatrix",
+        "handle": "@thinmatrix",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Inbound Shovel",
+        "handle": "@inboundshovel",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Heartbeast",
+        "handle": "@uheartbeast",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Jonas Tyroller",
+        "handle": "@jonastyroller",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "BadGameDev",
+        "handle": "@badgamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "David Wehle",
+        "handle": "@davidwehlegames",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Wishbone Games",
+        "handle": "@wishbone_games",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Queue The Game Dev",
+        "handle": "@queuethegamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Game Dev Guide",
+        "handle": "@gamedevguide",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Tarodev",
+        "handle": "@tarodev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Lost Relic Games",
+        "handle": "@lostrelicgames",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Low Level Game Dev",
+        "handle": "@lowlevelgamedev9330",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Game Endeavor",
+        "handle": "@gameendeavor",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "iHeartGameDev",
+        "handle": "@iheartgamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Sunny Gamedev",
+        "handle": "@sunnygamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Dan Game Dev",
+        "handle": "@danmorangamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Sasquatch B Studios",
+        "handle": "@sasquatchbgames",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Indie Game Clinic",
+        "handle": "@indiegameclinic",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Godotneers",
+        "handle": "@godotneers",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Useless Game Dev",
+        "handle": "@uselessgamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Dave / GameDevelopment",
+        "handle": "@davegamedevelopment",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Newbie Indie Game Dev",
+        "handle": "@newbieindiegamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Chris the Game Dev",
+        "handle": "@christhegamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "DevLogLogan",
+        "handle": "@devloglogan",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Layers Deep",
+        "handle": "@layersdeepgame",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Let's Talk Game Design",
+        "handle": "@ltgd",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "MakingGamesWithBen",
+        "handle": "@makinggameswithben",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "CouchFerret makes Games",
+        "handle": "@couchferretmakesgames",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Tamara Makes Games",
+        "handle": "@tamaramakesgames",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Pandemonium",
+        "handle": "@pandemoniumgamedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "O. and Co. Games",
+        "handle": "@oandcogames",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Inner Chaos Games",
+        "handle": "@inner-chaos",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Gamefromscratch",
+        "handle": "@gamefromscratch",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "GDQuest",
+        "handle": "@gdquest",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "StayAtHomeDev",
+        "handle": "@stayathomedev",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "DevWorm",
+        "handle": "@dev-worm",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Coding With Russ",
+        "handle": "@codingwithruss",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "BornCG",
+        "handle": "@borncg",
+        "langue": "en",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Any Austin",
+        "handle": "@any_austin",
+        "langue": "en",
+        "theme": "découverte"
+      },
+      {
+        "nom": "Kaze Emanuar",
+        "handle": "@KazeEmanuar",
+        "langue": "en",
+        "theme": "découverte"
+      },
+      {
+        "nom": "The Architect of Games",
+        "handle": "@AdamMillard-TheArchitectofGames",
+        "langue": "en",
+        "theme": "découverte"
+      },
+      {
+        "nom": "Summoning Salt",
+        "handle": "@summoningsalt",
+        "langue": "en",
+        "theme": "découverte"
+      },
+      {
+        "nom": "Razbuten",
+        "handle": "@razbuten",
+        "langue": "en",
+        "theme": "découverte"
+      },
+      {
+        "nom": "Doc Géraud",
+        "handle": "@DocGeraud",
+        "langue": "fr",
+        "theme": "devlog"
+      },
+      {
+        "nom": "TUTO UNITY FR",
+        "handle": "@tutounityfr",
+        "langue": "fr",
+        "theme": "devlog"
+      },
+      {
+        "nom": "Game Next Door",
+        "channel_id": "UCIN4UmOd7x7Q3SRCo8quGzw",
+        "langue": "fr",
+        "theme": "découverte"
+      },
+      {
+        "nom": "Micode",
+        "channel_id": "UCYnvxJ-PKiGXo_tYXpWAC-w",
+        "langue": "fr",
+        "theme": "découverte"
+      }
+    ]
+  }
 }

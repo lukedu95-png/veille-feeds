@@ -9,6 +9,7 @@ import datetime as dt
 import html
 import json
 import re
+import statistics
 import time
 from pathlib import Path
 
@@ -101,6 +102,75 @@ def fetch_itch_jams(url, sum_chars):
     return entries
 
 
+def views(e):
+    """Nombre de vues d'une entrée de flux YouTube, ou None si le flux ne le donne pas."""
+    v = (e.get("media_statistics") or {}).get("views")
+    return int(v) if str(v or "").isdigit() else None
+
+
+def find_buzz(entries, threshold, window_days):
+    """Vidéos récentes dont les vues atteignent `threshold` fois les vues habituelles.
+
+    Vues habituelles = médiane des autres vidéos du flux (15 au plus), de même format
+    (short ou longue) et publiées depuis plus de 3 jours. Il en faut au moins 4.
+    """
+    vids = []
+    for e in entries:
+        d, v = entry_date(e), views(e)
+        if d and v is not None:
+            vids.append({"id": e.get("yt_videoid") or e.get("id"), "titre": clean(e.get("title"), 160),
+                         "lien": e.get("link", ""), "date": d, "vues": v,
+                         "format": "short" if "/shorts/" in e.get("link", "") else "longue"})
+    found = []
+    for x in vids:
+        if NOW - x["date"] > dt.timedelta(days=window_days):
+            continue
+        ref = [y["vues"] for y in vids if y["id"] != x["id"] and y["format"] == x["format"]
+               and NOW - y["date"] > dt.timedelta(days=3)]
+        usual = statistics.median(ref) if len(ref) >= 4 else 0
+        if usual and x["vues"] >= threshold * usual:
+            found.append({**x, "date": f"{x['date']:%Y-%m-%d}", "vues_habituelles": round(usual),
+                          "fois": round(x["vues"] / usual, 1)})
+    return found
+
+
+def collect_buzz(cfg, channels, status):
+    """Une fois par jour : repère les vidéos qui ont buzzé et écrit digest/buzz.json."""
+    conf = cfg.get("buzz") or {}
+    state = load_json(STATE / "buzz.json", {"at": None, "videos": {}})
+    if not conf.get("chaines") or (
+            state["at"] and NOW - dt.datetime.fromisoformat(state["at"]) < dt.timedelta(hours=20)):
+        return
+    pause, ok, with_views, errors = conf.get("pause_s", 5), 0, 0, []
+    for c in conf["chaines"]:
+        try:
+            if not c.get("channel_id") and c["handle"] not in channels:
+                time.sleep(pause)
+            cid, title = ((c["channel_id"], c["nom"]) if c.get("channel_id")
+                          else resolve_channel(c["handle"], channels))
+            time.sleep(pause)
+            entries = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}").entries
+            ok += 1
+            with_views += any(views(e) is not None for e in entries)
+            for x in find_buzz(entries, conf.get("seuil", 20), conf.get("fenetre_jours", 30)):
+                first = state["videos"].get(x["id"], {}).get("repere_le", f"{NOW:%Y-%m-%d}")
+                state["videos"][x["id"]] = {**x, "chaine": title, "langue": c.get("langue", "en"),
+                                            "theme": c.get("theme", ""), "repere_le": first}
+        except Exception as exc:  # une chaîne cassée ne doit pas bloquer les autres
+            errors.append(f"{c['nom']} : {clean(str(exc), 100)}")
+    if ok:  # tout en erreur : on réessaie au prochain créneau
+        state["at"] = NOW.isoformat()
+    limit = f"{NOW - dt.timedelta(days=60):%Y-%m-%d}"
+    state["videos"] = {k: v for k, v in state["videos"].items() if v["repere_le"] >= limit}
+    save_json(STATE / "buzz.json", state)
+    save_json(DIGEST / "buzz.json", {
+        "maj": NOW.isoformat(), "seuil": conf.get("seuil", 20), "chaines_lues": ok,
+        "chaines_avec_vues": with_views, "chaines_total": len(conf["chaines"]), "erreurs": errors,
+        "videos": sorted(state["videos"].values(), key=lambda v: (v["repere_le"], v["fois"]), reverse=True)})
+    status.append(("Buzz YouTube", f"OK ({len(errors)} erreurs, détail : digest/buzz.json)" if ok else "ERREUR",
+                   ok, sum(v["repere_le"] == f"{NOW:%Y-%m-%d}" for v in state["videos"].values())))
+
+
 def main():
     cfg = load_json(ROOT / "sources.json", {})
     lim = cfg.get("limits", {})
@@ -163,6 +233,8 @@ def main():
             status.append((label, "OK", len(entries), new))
         except Exception as exc:  # un flux cassé ne doit pas bloquer les autres
             status.append((label, f"ERREUR : {clean(str(exc), 120)}", 0, 0))
+
+    collect_buzz(cfg, channels, status)
 
     # Purge des anciens identifiants vus
     cutoff = NOW - dt.timedelta(days=keep_days)
