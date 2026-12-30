@@ -1,9 +1,7 @@
-# Digest veille — 2026-12-30 02:58 UTC (collecté sur les dernières 26 h)
-42 nouveaux éléments · 68/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-30 07:50 UTC (collecté sur les dernières 26 h)
+44 nouveaux éléments · 57/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **Game-like Jam 13** — Hosted by HyperGameDev Starts in 2027-01-01T04:59:59Z · Lasts 31 days 49 joined Ranked <https://itch.io/jam/gamelike-jam-013>
-- [fait] itch.io - jams à venir · ? · **Sealed With A Kiss Jam 2027** — Hosted by Stella @ MakeVisualNovels Starts in 2027-01-01T05:00:00Z · Lasts 31 days 84 joined <https://itch.io/jam/swakjam-2027>
 - [fait] itch.io - jams à venir · ? · **Adventures in Dolmenwood Game Jam** — Hosted by necroticgnome , 3d6 Down the Line Starts in 2027-01-15T13:00:00Z · Lasts 31 days 55 joined Ranked <https://itch.io/jam/adventures-in-dolmenwood-jam>
 
 ## Jeu indé / marché
@@ -25,7 +23,6 @@
 - [fait] GitHub (YouTube : GitHub) · 2026-12-29 · **How to share local and remote agent sessions across VS Code, CLI, and mobile** — Separate where you write code from where your agents run using remote and cloud agents across GitHub Copilot experiences, including VS Code. In this GitHub Cop… <https://www.youtube.com/watch?v=88EIL2YEXsU>
 
 ## Outils gratuits
-- [fait] 80 Level · 2026-12-29 · **Explore Endless Procedural World in This Tabletop Roguelike** — Candletales surprised one of its developers during an exploration test when its modular ruins linked up into what looked like an abandoned city. <https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/>
 - [avis] Hacker News - front page · 2026-12-29 · **Why Anthropic is a bad company** — Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 537 # Comments: 217 <https://osano.ai/words/anthropic-is-evil>
 - [fait] BlenderNation · 2026-12-29 · **Sculpting a Stylized Female Head in Blender** — Ryan King Art shares a five-part Blender tutorial series on creating a stylized female head character sculpt. Source <https://www.blendernation.com/2026/12/29/sculpting-a-stylized-female-head-in-blender/>
 - [fait] BlenderNation · 2026-12-29 · **Vespa PX 150 E Engine, Taken Apart and Rebuilt** — Massimiliano B. rebuilt the two-stroke engine of the Vespa PX 150 E (1981–85) in Blender, generating its main parts from Python signed distance fields. A 32-se… <https://www.blendernation.com/2026/12/29/vespa-px-150-e-engine-modeled-with-python-and-distance-fields/>
@@ -33,6 +30,9 @@
 - [fait] OBS - releases · 2026-12-29 · **OBS Studio 33.1.0** — 33.1 New Features Added support for VST3 filters on audio sources [pkv] ( #12752 ) Added support for ASIO devices on Windows [pkv] ( #12733 ) Added a new ASIO… <https://github.com/obsproject/obs-studio/releases/tag/33.1.0>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2026-12-30 · **Avengers Doomsday : Disney a trouvé un nouveau moyen honteux pour attirer les fans au cinéma** — Après le format concurrent à l'IMAX, les versions Extended et les scènes bonus, Disney a trouvé un nouveau moyen de forcer les fans à aller revoir Avengers: Do… <https://www.numerama.com/pop-culture/2410049-avengers-doomsday-disney-a-trouve-un-nouveau-moyen-honteux-pour-attirer-les-fans-au-cinema.html>
+- [fait] Numerama · 2026-12-30 · **« C’était complètement idiot » : le patron de l’IA chez Meta s’excuse après avoir traité les humains d’« attardés » face à l’IA** — Alexandr Wang, le directeur de l'IA de Meta, a présenté ses excuses le 29 décembre après la publication par le New York Times d'un enregistrement privé. Devant… <https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html>
+- [fait] Next.ink · 2026-12-30 · **Microsoft raconte comment les agents IA ont réécrit l’interface de Photos** — Les agents IA ont écrit l’essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft… <https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/>
 - [fait] Numerama · 2026-12-29 · **ChatGPT peut désormais fabriquer des apps iPhone sans installer Xcode sur un ordinateur** — OpenAI a annoncé le 28 décembre 2026 que Codex Cloud, son agent de programmation intégré à ChatGPT, sait créer des applications iPhone et iPad et les afficher… <https://www.numerama.com/tech/2409231-chatgpt-peut-desormais-fabriquer-des-apps-iphone-sans-installer-xcode-sur-un-ordinateur.html>
 - [fait] Next.ink · 2026-12-29 · **Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony** — Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entr… <https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/>
 - [fait] Numerama · 2026-12-29 · **Demon Slayer : un fan réalise un film d’animation de 103 minutes avec l’IA et génère des millions de vues, Sony le fait rapidement supprimer** — Un internaute a réalisé seul un long-métrage de 103 minutes consacré à Demon Slayer, entièrement généré par intelligence artificielle. Ce film amateur a dépass… <https://www.numerama.com/pop-culture/2409301-demon-slayer-un-fan-realise-un-film-danimation-de-103-minutes-avec-lia-et-genere-des-millions-de-vues-sony-le-fait-rapidement-supprimer.html>
@@ -51,6 +51,8 @@
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-12-30 · **Help with merging text** — Godot Version 4.6.2 Question I am trying to convert text from an array in the script to readable text in a RichTextLabel for a in-game newsletter. The problem… <https://forum.godotengine.org/t/help-with-merging-text/149479>
+- [avis] Forum Godot (top jour) · 2026-12-30 · **<= not comparing properly** — Godot Version 4.8 Question I have a dictionary with an included array, and I’m trying to compare a variable to one of the nested values as I iterate. It should… <https://forum.godotengine.org/t/not-comparing-properly/149486>
+- [avis] Forum Godot (top jour) · 2026-12-30 · **Help with a newsletter script** — Godot Version 4.6.2 Question I have this script here which is a script that lives inside a scene that the main script instantiates into the UI and duplicates b… <https://forum.godotengine.org/t/help-with-a-newsletter-script/149487>
 - [avis] Forum Godot (top jour) · 2026-12-29 · **Car Physics Showcase for my Chauffeur Game** — In a small but dense city, become a hotel chauffeur and make a living by driving swiftly and with style. Hotel expects nothing short of excellence… and to keep… <https://forum.godotengine.org/t/car-physics-showcase-for-my-chauffeur-game/149444>
 - [avis] Forum Godot (top jour) · 2026-12-29 · **ResourceSaver and metadata** — Godot Version v4.8.stable.official [6b1d9928d] Question Does ResourceSaver persist object metadata or not? Every search result I can find says not and yet it a… <https://forum.godotengine.org/t/resourcesaver-and-metadata/149448>
 - [avis] Forum Godot (top jour) · 2026-12-29 · **Creating a GDExtension for access to multiple platform native APIs** — Godot Version 4.8 Question I’m looking for a way to add video encoding capabilities to my cross-platform desktop Godot project. So it can create and export vid… <https://forum.godotengine.org/t/creating-a-gdextension-for-access-to-multiple-platform-native-apis/149464>

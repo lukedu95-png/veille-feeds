@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Game-like Jam 13",
-  "link": "https://itch.io/jam/gamelike-jam-013",
-  "summary": "Hosted by HyperGameDev Starts in 2027-01-01T04:59:59Z · Lasts 31 days 49 joined Ranked",
-  "at": "2026-12-29T02:31:15.761437+00:00"
- },
- {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-29",
-  "title": "Explore Endless Procedural World in This Tabletop Roguelike",
-  "link": "https://80.lv/articles/explore-endless-procedural-world-in-this-tabletop-roguelike/",
-  "summary": "Candletales surprised one of its developers during an exploration test when its modular ruins linked up into what looked like an abandoned city.",
-  "at": "2026-12-29T04:24:02.284234+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Sealed With A Kiss Jam 2027",
-  "link": "https://itch.io/jam/swakjam-2027",
-  "summary": "Hosted by Stella @ MakeVisualNovels Starts in 2027-01-01T05:00:00Z · Lasts 31 days 84 joined",
-  "at": "2026-12-29T04:24:02.284234+00:00"
- },
- {
   "cat": "Rapport à l'IA",
   "kind": "fait",
   "src": "Numerama",
@@ -418,5 +388,55 @@
   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
   "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may…",
   "at": "2026-12-30T02:58:19.976142+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-30",
+  "title": "<= not comparing properly",
+  "link": "https://forum.godotengine.org/t/not-comparing-properly/149486",
+  "summary": "Godot Version 4.8 Question I have a dictionary with an included array, and I’m trying to compare a variable to one of the nested values as I iterate. It should…",
+  "at": "2026-12-30T07:50:48.197037+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-30",
+  "title": "Help with a newsletter script",
+  "link": "https://forum.godotengine.org/t/help-with-a-newsletter-script/149487",
+  "summary": "Godot Version 4.6.2 Question I have this script here which is a script that lives inside a scene that the main script instantiates into the UI and duplicates b…",
+  "at": "2026-12-30T07:50:48.197037+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-30",
+  "title": "Avengers Doomsday : Disney a trouvé un nouveau moyen honteux pour attirer les fans au cinéma",
+  "link": "https://www.numerama.com/pop-culture/2410049-avengers-doomsday-disney-a-trouve-un-nouveau-moyen-honteux-pour-attirer-les-fans-au-cinema.html",
+  "summary": "Après le format concurrent à l'IMAX, les versions Extended et les scènes bonus, Disney a trouvé un nouveau moyen de forcer les fans à aller revoir Avengers: Do…",
+  "at": "2026-12-30T07:50:48.197037+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-30",
+  "title": "« C’était complètement idiot » : le patron de l’IA chez Meta s’excuse après avoir traité les humains d’« attardés » face à l’IA",
+  "link": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html",
+  "summary": "Alexandr Wang, le directeur de l'IA de Meta, a présenté ses excuses le 29 décembre après la publication par le New York Times d'un enregistrement privé. Devant…",
+  "at": "2026-12-30T07:50:48.197037+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-30",
+  "title": "Microsoft raconte comment les agents IA ont réécrit l’interface de Photos",
+  "link": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
+  "summary": "Les agents IA ont écrit l’essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft…",
+  "at": "2026-12-30T07:50:48.197037+00:00"
  }
 ]
