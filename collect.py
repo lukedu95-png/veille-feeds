@@ -108,6 +108,22 @@ def views(e):
     return int(v) if str(v or "").isdigit() else None
 
 
+def read_subscribers(cid):
+    """Nombre d'abonnés affiché sur la page de la chaîne (arrondi par YouTube)."""
+    r = requests.get(f"https://www.youtube.com/channel/{cid}", headers={"User-Agent": UA,
+                     "Accept-Language": "en"}, cookies={"CONSENT": "YES+1"}, timeout=20)
+    r.raise_for_status()
+    m = re.search(r'"(?:content|simpleText)":"([\d.,]+)([KMB]?) subscribers?"', r.text)
+    if not m:
+        raise ValueError("nombre d'abonnés introuvable sur la page")
+    return round(float(m.group(1).replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m.group(2)])
+
+
+def threshold_for(subs, tiers):
+    """Seuil selon la taille : premier palier dont `max_abonnes` n'est pas dépassé (null = sans limite)."""
+    return next(t["fois"] for t in tiers if t["max_abonnes"] is None or subs <= t["max_abonnes"])
+
+
 def find_buzz(entries, threshold, window_days):
     """Vidéos récentes dont les vues atteignent `threshold` fois les vues habituelles.
 
@@ -138,6 +154,8 @@ def collect_buzz(cfg, channels, status):
     """Une fois par jour : repère les vidéos qui ont buzzé et écrit digest/buzz.json."""
     conf = cfg.get("buzz") or {}
     state = load_json(STATE / "buzz.json", {"at": None, "videos": {}})
+    known = state.setdefault("abonnes", {})  # channel_id -> [nombre, date de lecture], relu tous les 30 jours
+    month_ago = f"{NOW - dt.timedelta(days=30):%Y-%m-%d}"
     if not conf.get("chaines") or (
             state["at"] and NOW - dt.datetime.fromisoformat(state["at"]) < dt.timedelta(hours=20)):
         return
@@ -152,10 +170,22 @@ def collect_buzz(cfg, channels, status):
             entries = fetch(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}").entries
             ok += 1
             with_views += any(views(e) is not None for e in entries)
-            for x in find_buzz(entries, conf.get("seuil", 20), conf.get("fenetre_jours", 30)):
+            if known.get(cid, [0, ""])[1] < month_ago:
+                try:
+                    time.sleep(pause)
+                    known[cid] = [read_subscribers(cid), f"{NOW:%Y-%m-%d}"]
+                except Exception as exc:  # on garde le dernier nombre connu
+                    errors.append(f"{c['nom']} (abonnés) : {clean(str(exc), 100)}")
+            subs = known[cid][0] if cid in known else c.get("abonnes")
+            if subs is None:
+                errors.append(f"{c['nom']} : taille inconnue, chaîne ignorée")
+                continue
+            limit_x = threshold_for(subs, conf["seuils"])
+            for x in find_buzz(entries, limit_x, conf.get("fenetre_jours", 30)):
                 first = state["videos"].get(x["id"], {}).get("repere_le", f"{NOW:%Y-%m-%d}")
                 state["videos"][x["id"]] = {**x, "chaine": title, "langue": c.get("langue", "en"),
-                                            "theme": c.get("theme", ""), "repere_le": first}
+                                            "theme": c.get("theme", ""), "abonnes": subs, "seuil": limit_x,
+                                            "repere_le": first}
         except Exception as exc:  # une chaîne cassée ne doit pas bloquer les autres
             errors.append(f"{c['nom']} : {clean(str(exc), 100)}")
     if ok:  # tout en erreur : on réessaie au prochain créneau
@@ -164,7 +194,7 @@ def collect_buzz(cfg, channels, status):
     state["videos"] = {k: v for k, v in state["videos"].items() if v["repere_le"] >= limit}
     save_json(STATE / "buzz.json", state)
     save_json(DIGEST / "buzz.json", {
-        "maj": NOW.isoformat(), "seuil": conf.get("seuil", 20), "chaines_lues": ok,
+        "maj": NOW.isoformat(), "seuils": conf["seuils"], "chaines_lues": ok,
         "chaines_avec_vues": with_views, "chaines_total": len(conf["chaines"]), "erreurs": errors,
         "videos": sorted(state["videos"].values(), key=lambda v: (v["repere_le"], v["fois"]), reverse=True)})
     status.append(("Buzz YouTube", f"OK ({len(errors)} erreurs, détail : digest/buzz.json)" if ok else "ERREUR",

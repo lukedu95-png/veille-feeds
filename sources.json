@@ -610,8 +610,21 @@
     }
   ],
   "buzz": {
-    "_note": "Chaînes surveillées pour « Vidéos qui ont buzzé » (rapport du dimanche). Lues une fois par jour, hors du digest quotidien. seuil = nombre de fois les vues habituelles.",
-    "seuil": 20,
+    "_note": "Chaînes surveillées pour « Vidéos qui ont buzzé » (rapport du dimanche). Lues une fois par jour, hors du digest quotidien. seuils = nombre de fois les vues habituelles, selon la taille de la chaîne. abonnes = valeur de secours, le script lit le vrai nombre tous les 30 jours.",
+    "seuils": [
+      {
+        "max_abonnes": 5000,
+        "fois": 20
+      },
+      {
+        "max_abonnes": 50000,
+        "fois": 5
+      },
+      {
+        "max_abonnes": null,
+        "fois": 3
+      }
+    ],
     "fenetre_jours": 30,
     "pause_s": 5,
     "chaines": [
@@ -619,367 +632,428 @@
         "nom": "Brackeys",
         "handle": "@brackeys",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 1900000
       },
       {
         "nom": "Game Maker's Toolkit",
         "handle": "@gmtk",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 1800000
       },
       {
         "nom": "Code Bullet",
         "handle": "@codebullet",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 3500000
       },
       {
         "nom": "The Cherno",
         "handle": "@thecherno",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 763000
       },
       {
         "nom": "Masahiro Sakurai",
         "handle": "@sora_sakurai_en",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 669000
       },
       {
         "nom": "Code Monkey",
         "handle": "@codemonkeyunity",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 609000
       },
       {
         "nom": "Blackthornprod",
         "handle": "@blackthornprod",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 595000
       },
       {
         "nom": "Juniper Dev",
         "handle": "@juniperdev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 549000
       },
       {
         "nom": "griffpatch",
         "handle": "@griffpatch",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 512000
       },
       {
         "nom": "Thomas Brush",
         "handle": "@thomasbrush",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 445000
       },
       {
         "nom": "reubs",
         "handle": "@reubs",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 381000
       },
       {
         "nom": "Design Doc",
         "handle": "@designdoc",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 372000
       },
       {
         "nom": "mattbatwings",
         "handle": "@mattbatwings",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 350000
       },
       {
         "nom": "AdamCYounis",
         "handle": "@adamcyounis",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 303000
       },
       {
         "nom": "jdh",
         "handle": "@jdh",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 296000
       },
       {
         "nom": "randy",
         "handle": "@randyprime",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 276000
       },
       {
         "nom": "PolyMars",
         "handle": "@polymars",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 272000
       },
       {
         "nom": "Goodgis",
         "handle": "@goodgis",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 266000
       },
       {
         "nom": "Clear Code",
         "handle": "@clearcode",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 264000
       },
       {
         "nom": "ThinMatrix",
         "handle": "@thinmatrix",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 261000
       },
       {
         "nom": "Inbound Shovel",
         "handle": "@inboundshovel",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 249000
       },
       {
         "nom": "Heartbeast",
         "handle": "@uheartbeast",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 243000
       },
       {
         "nom": "Jonas Tyroller",
         "handle": "@jonastyroller",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 235000
       },
       {
         "nom": "BadGameDev",
         "handle": "@badgamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 219000
       },
       {
         "nom": "David Wehle",
         "handle": "@davidwehlegames",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 191000
       },
       {
         "nom": "Wishbone Games",
         "handle": "@wishbone_games",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 152000
       },
       {
         "nom": "Queue The Game Dev",
         "handle": "@queuethegamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 132000
       },
       {
         "nom": "Game Dev Guide",
         "handle": "@gamedevguide",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 121000
       },
       {
         "nom": "Tarodev",
         "handle": "@tarodev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 105000
       },
       {
         "nom": "Lost Relic Games",
         "handle": "@lostrelicgames",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 101000
       },
       {
         "nom": "Low Level Game Dev",
         "handle": "@lowlevelgamedev9330",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 96200
       },
       {
         "nom": "Game Endeavor",
         "handle": "@gameendeavor",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 93500
       },
       {
         "nom": "iHeartGameDev",
         "handle": "@iheartgamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 92000
       },
       {
         "nom": "Sunny Gamedev",
         "handle": "@sunnygamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 84100
       },
       {
         "nom": "Dan Game Dev",
         "handle": "@danmorangamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 74600
       },
       {
         "nom": "Sasquatch B Studios",
         "handle": "@sasquatchbgames",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 73800
       },
       {
         "nom": "Indie Game Clinic",
         "handle": "@indiegameclinic",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 58700
       },
       {
         "nom": "Godotneers",
         "handle": "@godotneers",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 53000
       },
       {
         "nom": "Useless Game Dev",
         "handle": "@uselessgamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 47700
       },
       {
         "nom": "Dave / GameDevelopment",
         "handle": "@davegamedevelopment",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 44100
       },
       {
         "nom": "Newbie Indie Game Dev",
         "handle": "@newbieindiegamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 36600
       },
       {
         "nom": "Chris the Game Dev",
         "handle": "@christhegamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 32300
       },
       {
         "nom": "DevLogLogan",
         "handle": "@devloglogan",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 31800
       },
       {
         "nom": "Layers Deep",
         "handle": "@layersdeepgame",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 31600
       },
       {
         "nom": "Let's Talk Game Design",
         "handle": "@ltgd",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 30100
       },
       {
         "nom": "MakingGamesWithBen",
         "handle": "@makinggameswithben",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 28900
       },
       {
         "nom": "CouchFerret makes Games",
         "handle": "@couchferretmakesgames",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 27800
       },
       {
         "nom": "Tamara Makes Games",
         "handle": "@tamaramakesgames",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 25200
       },
       {
         "nom": "Pandemonium",
         "handle": "@pandemoniumgamedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 24500
       },
       {
         "nom": "O. and Co. Games",
         "handle": "@oandcogames",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 23900
       },
       {
         "nom": "Inner Chaos Games",
         "handle": "@inner-chaos",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 23500
       },
       {
         "nom": "Gamefromscratch",
         "handle": "@gamefromscratch",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 292000
       },
       {
         "nom": "GDQuest",
         "handle": "@gdquest",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 324000
       },
       {
         "nom": "StayAtHomeDev",
         "handle": "@stayathomedev",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 70400
       },
       {
         "nom": "DevWorm",
         "handle": "@dev-worm",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 76100
       },
       {
         "nom": "Coding With Russ",
         "handle": "@codingwithruss",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 70100
       },
       {
         "nom": "BornCG",
         "handle": "@borncg",
         "langue": "en",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 202000
       },
       {
         "nom": "Any Austin",
         "handle": "@any_austin",
         "langue": "en",
-        "theme": "découverte"
+        "theme": "découverte",
+        "abonnes": 1600000
       },
       {
         "nom": "Kaze Emanuar",
-        "handle": "@KazeEmanuar",
+        "channel_id": "UCuvSqzfO_LV_QzHdmEj84SQ",
         "langue": "en",
-        "theme": "découverte"
+        "theme": "découverte",
+        "abonnes": 303000
       },
       {
         "nom": "The Architect of Games",
-        "handle": "@AdamMillard-TheArchitectofGames",
+        "channel_id": "UCY3A_5R_m3PXCn5XDhvBBsg",
         "langue": "en",
-        "theme": "découverte"
+        "theme": "découverte",
+        "abonnes": 437000
       },
       {
         "nom": "Summoning Salt",
         "handle": "@summoningsalt",
         "langue": "en",
-        "theme": "découverte"
+        "theme": "découverte",
+        "abonnes": 2150000
       },
       {
         "nom": "Razbuten",
@@ -997,19 +1071,22 @@
         "nom": "TUTO UNITY FR",
         "handle": "@tutounityfr",
         "langue": "fr",
-        "theme": "devlog"
+        "theme": "devlog",
+        "abonnes": 101000
       },
       {
         "nom": "Game Next Door",
         "channel_id": "UCIN4UmOd7x7Q3SRCo8quGzw",
         "langue": "fr",
-        "theme": "découverte"
+        "theme": "découverte",
+        "abonnes": 108000
       },
       {
         "nom": "Micode",
         "channel_id": "UCYnvxJ-PKiGXo_tYXpWAC-w",
         "langue": "fr",
-        "theme": "découverte"
+        "theme": "découverte",
+        "abonnes": 1490000
       }
     ]
   }
