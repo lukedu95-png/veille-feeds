@@ -4,36 +4,6 @@
   "kind": "fait",
   "src": "Numerama",
   "date": "2026-12-29",
-  "title": "ChatGPT peut désormais fabriquer des apps iPhone sans installer Xcode sur un ordinateur",
-  "link": "https://www.numerama.com/tech/2409231-chatgpt-peut-desormais-fabriquer-des-apps-iphone-sans-installer-xcode-sur-un-ordinateur.html",
-  "summary": "OpenAI a annoncé le 28 décembre 2026 que Codex Cloud, son agent de programmation intégré à ChatGPT, sait créer des applications iPhone et iPad et les afficher…",
-  "at": "2026-12-29T08:14:55.503314+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-29",
-  "title": "Les données des joueurs PlayStation pourront servir à entraîner l’IA de Sony",
-  "link": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/",
-  "summary": "Les joueurs PlayStation viennent d’apprendre, avec trois mois de retard, que Sony se réserve désormais le droit d’utiliser leurs données personnelles pour entr…",
-  "at": "2026-12-29T08:14:55.503314+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Adventures in Dolmenwood Game Jam",
-  "link": "https://itch.io/jam/adventures-in-dolmenwood-jam",
-  "summary": "Hosted by necroticgnome , 3d6 Down the Line Starts in 2027-01-15T13:00:00Z · Lasts 31 days 55 joined Ranked",
-  "at": "2026-12-29T08:14:55.503314+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-29",
   "title": "Demon Slayer : un fan réalise un film d’animation de 103 minutes avec l’IA et génère des millions de vues, Sony le fait rapidement supprimer",
   "link": "https://www.numerama.com/pop-culture/2409301-demon-slayer-un-fan-realise-un-film-danimation-de-103-minutes-avec-lia-et-genere-des-millions-de-vues-sony-le-fait-rapidement-supprimer.html",
   "summary": "Un internaute a réalisé seul un long-métrage de 103 minutes consacré à Demon Slayer, entièrement généré par intelligence artificielle. Ce film amateur a dépass…",
@@ -458,5 +428,15 @@
   "link": "https://www.numerama.com/pop-culture/2410077-gta-6-rockstar-aurait-discretement-durci-son-systeme-de-romance-et-les-joueurs-sont-mecontents.html",
   "summary": "Rockstar Games aurait apporté des changements au système de romance dans GTA 6, qui permet d'entretenir la relation entre Jason et Lucia. Il serait encore plus…",
   "at": "2026-12-30T09:39:07.590491+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-30",
+  "title": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
+  "link": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
+  "summary": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux système…",
+  "at": "2026-12-30T11:13:04.943653+00:00"
  }
 ]
