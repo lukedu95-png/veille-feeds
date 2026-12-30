@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-29",
-  "title": "Demon Slayer : un fan réalise un film d’animation de 103 minutes avec l’IA et génère des millions de vues, Sony le fait rapidement supprimer",
-  "link": "https://www.numerama.com/pop-culture/2409301-demon-slayer-un-fan-realise-un-film-danimation-de-103-minutes-avec-lia-et-genere-des-millions-de-vues-sony-le-fait-rapidement-supprimer.html",
-  "summary": "Un internaute a réalisé seul un long-métrage de 103 minutes consacré à Demon Slayer, entièrement généré par intelligence artificielle. Ce film amateur a dépass…",
-  "at": "2026-12-29T09:48:03.481310+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-29",
-  "title": "« J’ai insisté pour qu’il soit retiré » : face à la gronde, Anthropic supprime en urgence le mouchard glissé dans Claude et son ingénieur refile la patate chau…",
-  "link": "https://www.numerama.com/cyberguerre/2409293-jai-insiste-pour-quil-soit-retire-face-a-la-gronde-anthropic-supprime-en-urgence-le-mouchard-glisse-dans-claude-et-son-ingenieur-refile-la-patate-chaude.html",
-  "summary": "Un jour après avoir confirmé l'existence d'Umber Finch, l'ingénieur Addy Osmani assure n'avoir joué aucun rôle dans son lancement. Anthropic, de son côté, reco…",
-  "at": "2026-12-29T09:48:03.481310+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "KVR - effets",
-  "date": "2026-12-29",
-  "title": "CatSiesta releases PurlEbb - dual-voice reverse pitch shifter for macOS",
-  "link": "https://www.kvraudio.com/news/catsiesta-releases-purlebb---dual-voice-reverse-pitch-shifter-for-macos-70747?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70747",
-  "summary": "CatSiesta has released PurlEbb , a dual-voice reverse pitch shifter inspired by the Reverse Shift algorithm in the Eventide H3000 series. PurlEbb continuously…",
-  "at": "2026-12-29T11:35:15.579505+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-29",
-  "title": "Anthropic removes Claude feature that silently scanned your devices",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-  "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlas…",
-  "at": "2026-12-29T11:35:15.579505+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-29",
-  "title": "Starlink en Ukraine : menacé par le Congrès, SpaceX avoue avoir appliqué un « code de la route » aux drones ukrainiens",
-  "link": "https://www.numerama.com/tech/2409371-starlink-en-ukraine-menace-par-le-congres-spacex-avoue-avoir-applique-un-code-de-la-route-aux-drones-ukrainiens.html",
-  "summary": "SpaceX reconnaît avoir bridé à la mi-octobre 2026 les terminaux Starlink de l'armée ukrainienne, qui perdaient la connexion au-delà de 129 km/h. L'entreprise s…",
-  "at": "2026-12-29T11:35:15.579505+00:00"
- },
- {
   "cat": "Opportunités IA",
   "kind": "fait",
   "src": "Google - AI blog",
@@ -438,5 +388,295 @@
   "link": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
   "summary": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux système…",
   "at": "2026-12-30T11:13:04.943653+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-30",
+  "title": "SpaceX used Anthropic AI to train Grok",
+  "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+  "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comm…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-30",
+  "title": "A little experiment/learning project that turned into my first Godot addon",
+  "link": "https://forum.godotengine.org/t/a-little-experiment-learning-project-that-turned-into-my-first-godot-addon/149503",
+  "summary": "Hey everyone! I’m relatively new to game development and have been learning Godot recently. Coming from a software development background, I wanted to build so…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-30",
+  "title": "About collision masks",
+  "link": "https://forum.godotengine.org/t/about-collision-masks/149538",
+  "summary": "Question does anyone know how collision masks work? i’m only asking this because i’m trying to have certain objects be affected when interacting with an object…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-30",
+  "title": "Free CC0 Rigged Bipedal Characters for Godot 4 (Draco+WebP GLB, 65-bone Skeleton3D + 10 animations) + Local Browser Prep Tools & REST API",
+  "link": "https://forum.godotengine.org/t/free-cc0-rigged-bipedal-characters-for-godot-4-draco-webp-glb-65-bone-skeleton3d-10-animations-local-browser-prep-tools-rest-api/149522",
+  "summary": "Hi everyone, We’ve put together a free CC0 pack of three rigged walking bipedal characters built for fast Godot 4 import—no manual retargeting or Blender clean…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-30",
+  "title": "Blender Channels to Watch in 2027",
+  "link": "https://www.blendernation.com/2026/12/30/blender-channels-to-watch-in-2027/",
+  "summary": "Ryan King Art shares his 2027 roundup of Blender YouTube channels, with one recommendation for topics including sculpting, game art, geometry nodes and animati…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-30",
+  "title": "Reevee: A New Renderer Written in Rust and Metal",
+  "link": "https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/",
+  "summary": "Strictly speaking, this is a non-Blender story, but I think you'll find this interesting! Chris Weiler built Reevee, a renderer written in Rust and Metal, beca…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-30",
+  "title": "New Blender Secrets course: 90s Gamepad Modeling",
+  "link": "https://www.blendernation.com/2026/12/30/new-blender-secrets-course-90s-gamepad-modeling/",
+  "summary": "Blender Secrets’ new 90s Gamepad Modeling Course shows how to turn a 3D scan of a classic controller into an accurate model and product renders. The course is…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-30",
+  "title": "Swivel Audio releases Sum1 Console and Tape Plug-in - free for a limited time",
+  "link": "https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908",
+  "summary": "Swivel Audio has released Sum1 , a plug-in that models different stages of an analog recording and mixing chain across a DAW session. In Channel mode, Sum1 mod…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-30",
+  "title": "Mercuriall Audio updates Ampbox with two free effects: Distortus Maximus and Reverb Next",
+  "link": "https://www.kvraudio.com/news/mercuriall-audio-updates-ampbox-with-two-free-effects-distortus-maximus-and-reverb-next-70896?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70896",
+  "summary": "To celebrate the New Year, Mercuriall Audio Software has released a holiday update for its Ampbox platform, adding two new free effects modules: Distortus Maxi…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-30",
+  "title": "Comet Sound releases Af-Loat Chorus - Free Chorus Effect for macOS and Windows (AU & VST3)",
+  "link": "https://www.kvraudio.com/news/comet-sound-releases-af-loat-chorus---free-chorus-effect-for-macos-and-windows-au-and-vst3-70878?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70878",
+  "summary": "Comet Sound has released Af-Loat Chorus , a free chorus plug-in with four controls (Rate, Depth, Width and Mix) and a display that changes in real time as you…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-30",
+  "title": "TCB Music Media releases TCB SL Guitar Amp and free TCB H3R-M35 Preamp Plug-ins",
+  "link": "https://www.kvraudio.com/news/tcb-music-media-releases-tcb-sl-guitar-amp-and-free-tcb-h3r-m35-preamp-plug-ins-70638?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70638",
+  "summary": "TCB Music Media has released TCB SL , a plexi-style guitar amp plug-in, and TCB H3R-M35 , a free guitar preamp plug-in. Both are made for guitarists who shape…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-30",
+  "title": "ADB Records releases ADB Stereo Field v2.0 with eight-band Width Curve and AAX Support",
+  "link": "https://www.kvraudio.com/news/adb-records-releases-adb-stereo-field-v2-0-with-eight-band-width-curve-and-aax-support-69757?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=69757",
+  "summary": "ADB Records has updated ADB Stereo Field , its free stereo imaging plug-in for Windows, macOS and Linux, to version 2.0. The update adds an eight-band Width Cu…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2026-12-30",
+  "title": "Quoting Helen Toner",
+  "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+  "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might inde…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Bedroom Producers Blog",
+  "date": "2026-12-30",
+  "title": "Venus Theory releases forms:tines FREE Edition for Decent Sampler",
+  "link": "https://bedroomproducersblog.com/2026/12/30/venus-theory-releases-formstines-free-edition-for-decent-sampler/",
+  "summary": "Developer Venus Theory has released the free edition of forms:tines for Decent Sampler. Venus Theory’s Forms series has been around long enough that we can saf…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-30",
+  "title": "FREE: RhyGenerator One MK2 MIDI Rhythm Generator by HoRNet Plugins",
+  "link": "https://rekkerd.org/free-rhygenerator-one-mk2-midi-rhythm-generator-by-hornet-plugins/",
+  "summary": "HoRNet Plugins has released an updated version of its free MIDI rhythm generator and sequencer for Windows and macOS (VST3, AU and AAX). RhyGenerator One MK2 l…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-30",
+  "title": "Aly James Lab updates Elastic Bender effect plugin to v3.0",
+  "link": "https://rekkerd.org/aly-james-lab-updates-elastic-bender-effect-plugin-to-v3-0/",
+  "summary": "Aly James Lab has announced a complete redesign of its dynamic pitch-shifting and modulation effect plugin, originally released in 2014. Version 3.0 of Elastic…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-30",
+  "title": "FREE: Sum1 console and tape plugin by Swivel Audio (limited time)",
+  "link": "https://rekkerd.org/free-sum1-console-and-tape-plugin-by-swivel-audio-limited-time/",
+  "summary": "Swivel Audio has announced the release of a new audio plugin that aims to bring the character and richness of a vintage console and analog tape to every track…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-30",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a pe…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-30",
+  "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+  "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The indust…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-30",
+  "title": "The year AI hacked it all",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI securit…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-30",
+  "title": "Un anonyme affirme avoir résolu une partie de la « grande unification » des maths, et les ordinateurs n’ont trouvé aucune erreur pour l’instant",
+  "link": "https://www.numerama.com/tech/2410587-un-anonyme-affirme-avoir-resolu-une-partie-de-la-grande-unification-des-maths-et-les-ordinateurs-nont-trouve-aucune-erreur-pour-linstant.html",
+  "summary": "C'est l'un des plus grands chantiers des mathématiques depuis soixante ans : un compte anonyme affirme en avoir bouclé une large part, dans 18 millions de lign…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-30",
+  "title": "« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta",
+  "link": "https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/",
+  "summary": "Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-30",
+  "title": "Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA",
+  "link": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/",
+  "summary": "Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâ…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-30",
+  "title": "Avec l’IA générative, une littérature scientifique envahie par les citations hallucinées",
+  "link": "https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/",
+  "summary": "Alors que la recherche s’appuie sur les travaux préexistants, l’utilisation de l’IA générative crée parfois des citations de travaux qui n’ont jamais existé. U…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "Blender (YouTube : Blender)",
+  "date": "2026-12-30",
+  "title": "Blender Open Movies: The 20 Years Supercut",
+  "link": "https://www.youtube.com/watch?v=3trVIC9WjO8",
+  "summary": "Watch two decades of open filmmaking unfold in the Blender Open Movies supercut. Thank you to the artists, developers, contributors, and millions of viewers wh…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "NVIDIA (YouTube : NVIDIA)",
+  "date": "2026-12-30",
+  "title": "Las Vegas, we’ll see you soon. 👀",
+  "link": "https://www.youtube.com/shorts/ctSHsEoSdTc",
+  "summary": "Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead: nvidia.com/en-us/events/ces",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-30",
+  "title": "Bring the whole team into what agents build | GitHub Copilot Day",
+  "link": "https://www.youtube.com/watch?v=9fk-50GTFsk",
+  "summary": "Explore a new approach to collaboration where teams and AI agents share the full context behind every project. In this GitHub Copilot Day session, Mario Rodrig…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Claude (YouTube : Claude)",
+  "date": "2026-12-30",
+  "title": "Preserving Japanese woodworking with Claude",
+  "link": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+  "summary": "Over 1,300 years ago, Hida was the only province in Japan that paid its taxes in skill. Every year, around 100 of its most highly skilled carpenters traveled t…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "fait",
+  "src": "ComfyUI (Comfy Org) (YouTube : ComfyUI)",
+  "date": "2026-12-30",
+  "title": "ASUS ProArt RTX Spark × ComfyUl: From First Reference to Final Frame",
+  "link": "https://www.youtube.com/shorts/PL3zDgzep0w",
+  "summary": "ProArt is designed for creators. The new ProArt laptop with RTX Spark brings ComfyUl artists the memory for larger models and complex workflows, wherever they…",
+  "at": "2026-12-30T22:00:24.205938+00:00"
  }
 ]
