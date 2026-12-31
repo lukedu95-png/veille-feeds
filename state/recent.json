@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-30",
-  "title": "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé",
-  "link": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html",
-  "summary": "En juillet 2025, le Polonais Przemysław Dębiak était le seul humain à finir devant l'IA d'OpenAI lors de la finale mondiale d'AtCoder. Fin décembre 2026, il a…",
-  "at": "2026-12-30T09:39:07.590491+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-30",
-  "title": "GTA 6 : Rockstar aurait discrètement durci son système de romance, et les joueurs sont mécontents",
-  "link": "https://www.numerama.com/pop-culture/2410077-gta-6-rockstar-aurait-discretement-durci-son-systeme-de-romance-et-les-joueurs-sont-mecontents.html",
-  "summary": "Rockstar Games aurait apporté des changements au système de romance dans GTA 6, qui permet d'entretenir la relation entre Jason et Lucia. Il serait encore plus…",
-  "at": "2026-12-30T09:39:07.590491+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-30",
-  "title": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
-  "link": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
-  "summary": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux système…",
-  "at": "2026-12-30T11:13:04.943653+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -488,5 +458,185 @@
   "link": "https://www.youtube.com/watch?v=wcggb08BiX4",
   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-p…",
   "at": "2026-12-31T11:31:17.267840+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2026-12-31",
+  "title": "Claude Sift Beacon Evidence",
+  "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+  "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : http…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-31",
+  "title": "Storing a reference to a palette index instead of a color",
+  "link": "https://forum.godotengine.org/t/storing-a-reference-to-a-palette-index-instead-of-a-color/149577",
+  "summary": "Godot Version v4.8.stable.official [6b1d9928d] Question I’m working on a game with a limited palette, and so I want a feature that would allow me to select a r…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-31",
+  "title": "Happy new year everyone - also a restrospective view of 2026",
+  "link": "https://forum.godotengine.org/t/happy-new-year-everyone-also-a-restrospective-view-of-2026/149597",
+  "summary": "I’ve made christmass topic before but now it’s new year, to make it more than just wishing i’d encourage you to show your progress or restrospective about 2026…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2026-12-31",
+  "title": "Help with connecting ... a signal with a function that's from another script that is in another scene",
+  "link": "https://forum.godotengine.org/t/help-with-connecting-a-signal-with-a-function-thats-from-another-script-that-is-in-another-scene/149586",
+  "summary": "Godot Version Godot 4.8 Question i’m very close to just making stuff into area2ds but i wanna learn on how to do this. alright, i have two scripts that are my…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-31",
+  "title": "Blender Annual Fundaiser: €270,000 Raised!",
+  "link": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
+  "summary": "The Blender Foundation’s annual fundraiser has wrapped up, and it’s time to reflect on the results. In just 35 days, nearly 20,000 Blender users around the glo…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-31",
+  "title": "DELIRIUM: Adding animated characters to live footage in Blender",
+  "link": "https://www.blendernation.com/2026/12/31/delirium-adding-animated-characters-to-live-footage-in-blender/",
+  "summary": "Ruslan Voloshchuk’s DELIRIUM is about feeling alone in a crowd at Christmas. It's creepy and I love it! Source",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2026-12-31",
+  "title": "PS1 Look turns Blender scenes into PlayStation-style renders",
+  "link": "https://www.blendernation.com/2026/12/31/ps1-look-turns-blender-scenes-into-playstation-style-renders/",
+  "summary": "Noham677’s free PS1 Look Python script makes an existing Blender scene render like a game from the first PlayStation. It uses the scene’s own camera, lights an…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-31",
+  "title": "Check Out This Nostalgic Game Inspired by the 2000s Frutiger Aero Aesthetic",
+  "link": "https://80.lv/articles/check-out-this-nostalgic-game-inspired-by-the-2000s-frutiger-aero-aesthetic/",
+  "summary": "Frutiger Space features character creation, home decoration, and racing, and will get a free demo in January.",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2026-12-31",
+  "title": "Peter Semiletov updates Drumlabooh (Free Open Source VST3/LV2) to v15.0 for Windows and Linux",
+  "link": "https://www.kvraudio.com/news/peter-semiletov-updates-drumlabooh-free-open-source-vst3-lv2-to-v15-0-for-windows-and-linux-70930?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70930",
+  "summary": "Peter Semiletov has updated Drumlabooh to version 15.0. Main changes : Added a Tabla drumkit mapped for two-handed playing. Replaced the \"Ignore MIDI velocity\"…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - instruments",
+  "date": "2026-12-31",
+  "title": "Northtribe Productions updates Syllasyn to v1.3.0 - adds macOS Universal, Linux & redesigned UI",
+  "link": "https://www.kvraudio.com/news/northtribe-productions-updates-syllasyn-to-v1-3-0---adds-macos-universal-linux-and-redesigned-ui-70923?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70923",
+  "summary": "Northtribe Productions has updated Syllasyn , its offline synthesis-based singing speech synthesizer, to version 1.3.0. The v1.3.0 release expands Syllasyn int…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - effets",
+  "date": "2026-12-31",
+  "title": "OT Audio updates OT DeClicker to v3.10 – Voice mode, rebuilt crackle detection, runs live in OBS Studio",
+  "link": "https://www.kvraudio.com/news/ot-audio-updates-ot-declicker-to-v3-10-voice-mode-rebuilt-crackle-detection-runs-live-in-obs-studio-70921?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70921",
+  "summary": "OT Audio has released OT DeClicker 3.10.1, a free update to its vocal repair plugin that combines declick, decrackle and de-plosive in one VST3/AU/CLAP plugin…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-31",
+  "title": "ACE Studio v2.3.0 update includes group tracks, parameter automation & more",
+  "link": "https://rekkerd.org/timedomain-updates-ace-studio-to-v2-3-0-incl-new-parameter-automation/",
+  "summary": "Timedomain has released an update to its all-in-one music studio software featuring AI vocals, AI instruments, voice cloning, stem splitter, music generator, a…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2026-12-31",
+  "title": "2026’s biggest power play",
+  "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New O…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-31",
+  "title": "« Encore trop grosse pour tenir dans la marge » : des matheux s’affrontent à coups d’IA pour dompter la preuve monstre du théorème de Fermat",
+  "link": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html",
+  "summary": "Un mathématicien du MIT a lancé un concours pour obtenir la preuve informatique la plus courte possible du théorème de Fermat. Aidés par des IA, les participan…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-31",
+  "title": "Toute l’équipe de Next vous souhaite une excellente année 2027 !",
+  "link": "https://next.ink/276099/toute-lequipe-de-next-vous-souhaite-une-excellente-annee-2027/",
+  "summary": "2026 se termine avec une apothéose de failles et fuites de données, une déferlante que Flock a mis en image. On pourrait se rassurer en espérant que 2027 se pa…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-31",
+  "title": "Sur Spotify, les « artistes » IA ont perdu des millions d’auditeurs",
+  "link": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/",
+  "summary": "Les « artistes » IA ont perdu des millions d’auditeurs sur Spotify en l’espace de six mois. Si le public s’est peut-être lassé de ces productions, la plateform…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-31",
+  "title": "En Corée, les employés des centres d’appel pourront raccrocher au nez des agents IA",
+  "link": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/",
+  "summary": "Les IA devront s’identifier comme telles, préciser qui elles représentent et le but de leurs appels. Elles ne pourront plus, a contrario, relancer plusieurs fo…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2026-12-31",
+  "title": "How code review is changing | GitHub Copilot Day",
+  "link": "https://www.youtube.com/watch?v=EfqaikDOvl0",
+  "summary": "When coding agents open more of your pull requests, who reviews them? In this GitHub Copilot Day session, David Apirian shows how Copilot code review looks wel…",
+  "at": "2026-12-31T21:50:45.503702+00:00"
  }
 ]
