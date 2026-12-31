@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-30",
-  "title": "<= not comparing properly",
-  "link": "https://forum.godotengine.org/t/not-comparing-properly/149486",
-  "summary": "Godot Version 4.8 Question I have a dictionary with an included array, and I’m trying to compare a variable to one of the nested values as I iterate. It should…",
-  "at": "2026-12-30T07:50:48.197037+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-30",
-  "title": "Help with a newsletter script",
-  "link": "https://forum.godotengine.org/t/help-with-a-newsletter-script/149487",
-  "summary": "Godot Version 4.6.2 Question I have this script here which is a script that lives inside a scene that the main script instantiates into the UI and duplicates b…",
-  "at": "2026-12-30T07:50:48.197037+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-30",
-  "title": "Avengers Doomsday : Disney a trouvé un nouveau moyen honteux pour attirer les fans au cinéma",
-  "link": "https://www.numerama.com/pop-culture/2410049-avengers-doomsday-disney-a-trouve-un-nouveau-moyen-honteux-pour-attirer-les-fans-au-cinema.html",
-  "summary": "Après le format concurrent à l'IMAX, les versions Extended et les scènes bonus, Disney a trouvé un nouveau moyen de forcer les fans à aller revoir Avengers: Do…",
-  "at": "2026-12-30T07:50:48.197037+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-30",
-  "title": "« C’était complètement idiot » : le patron de l’IA chez Meta s’excuse après avoir traité les humains d’« attardés » face à l’IA",
-  "link": "https://www.numerama.com/tech/2410039-cetait-completement-idiot-le-patron-de-lia-chez-meta-sexcuse-apres-avoir-traite-les-humains-d-attardes-face-a-lia.html",
-  "summary": "Alexandr Wang, le directeur de l'IA de Meta, a présenté ses excuses le 29 décembre après la publication par le New York Times d'un enregistrement privé. Devant…",
-  "at": "2026-12-30T07:50:48.197037+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-30",
-  "title": "Microsoft raconte comment les agents IA ont réécrit l’interface de Photos",
-  "link": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/",
-  "summary": "Les agents IA ont écrit l’essentiel du code de la nouvelle interface de Photos dans Windows 11. Un gain de temps appréciable pour les développeurs de Microsoft…",
-  "at": "2026-12-30T07:50:48.197037+00:00"
- },
- {
   "cat": "Rapport à l'IA",
   "kind": "fait",
   "src": "Numerama",
@@ -488,5 +438,55 @@
   "link": "https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html",
   "summary": "Le NIST a publié le 30 décembre 2026 un nouveau calendrier de transition cryptographique. Les courbes elliptiques les plus répandues seront interdites dans les…",
   "at": "2026-12-31T09:39:29.420689+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-31",
+  "title": "Bunker Samples releases Soundbox editions of Sticks & Stones, Dan T’rung & Interlinked",
+  "link": "https://rekkerd.org/bunker-samples-releases-soundbox-editions-of-sticks-stones-dan-trung-interlinked/",
+  "summary": "Bunker Samples has announced the release of new editions of three libraries previously only available for Kontakt: Sticks & Stones, Dan T’rung and Interlinked…",
+  "at": "2026-12-31T11:31:17.267840+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-31",
+  "title": "FREE: Fat Cat 2 distortion effect plugin by Voximus Audio",
+  "link": "https://rekkerd.org/free-fat-cat-2-distortion-effect-plugin-by-voximus-audio/",
+  "summary": "Voximus Audio has recently released an update to its free distortion effect plugin for Windows and macOS (previously released at Vox Samples). Fat Cat 2 featur…",
+  "at": "2026-12-31T11:31:17.267840+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-31",
+  "title": "« Nous sommes désolés » : OpenAI parodie les excuses d’Anthropic et profite du scandale Umber Finch pour draguer les déçus de Claude",
+  "link": "https://www.numerama.com/tech/2411009-nous-sommes-desoles-openai-parodie-les-excuses-danthropic-et-profite-du-scandale-umber-finch-pour-draguer-les-decus-de-claude.html",
+  "summary": "Deux jours après le mea culpa d'Anthropic sur le mouchard caché dans Claude, un dirigeant d'OpenAI en a repris la trame pour vanter ses propres produits. Un co…",
+  "at": "2026-12-31T11:31:17.267840+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2026-12-31",
+  "title": "« Des demi-vérités et de purs mensonges » : Elon Musk s’en prend au New York Times qui accuse SpaceX d’avoir copié Claude",
+  "link": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html",
+  "summary": "Selon le New York Times, des ingénieurs de SpaceX ont utilisé en secret les réponses de Claude, l'IA d'Anthropic, pour entraîner Grok pendant plus d'un an. Elo…",
+  "at": "2026-12-31T11:31:17.267840+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
+  "date": "2026-12-31",
+  "title": "Claude Users Never Said Yes To This",
+  "link": "https://www.youtube.com/watch?v=wcggb08BiX4",
+  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-p…",
+  "at": "2026-12-31T11:31:17.267840+00:00"
  }
 ]
