@@ -4,36 +4,6 @@
   "kind": "avis",
   "src": "Forum Godot (top jour)",
   "date": "2026-12-30",
-  "title": "Help with merging text",
-  "link": "https://forum.godotengine.org/t/help-with-merging-text/149479",
-  "summary": "Godot Version 4.6.2 Question I am trying to convert text from an array in the script to readable text in a RichTextLabel for a in-game newsletter. The problem…",
-  "at": "2026-12-30T02:58:19.976142+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-30",
-  "title": "Jarvis",
-  "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
-  "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the m…",
-  "at": "2026-12-30T02:58:19.976142+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2026-12-30",
-  "title": "Quoting Amos Wenger",
-  "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-  "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may…",
-  "at": "2026-12-30T02:58:19.976142+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-30",
   "title": "<= not comparing properly",
   "link": "https://forum.godotengine.org/t/not-comparing-properly/149486",
   "summary": "Godot Version 4.8 Question I have a dictionary with an included array, and I’m trying to compare a variable to one of the nested values as I iterate. It should…",
@@ -448,5 +418,55 @@
   "link": "https://itch.io/jam/micro-jam-073",
   "summary": "Hosted by tommy , SeeOne Starts in 2027-01-09T01:00:00Z · Lasts 2 days 58 joined Ranked N",
   "at": "2026-12-31T03:00:29.725765+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-31",
+  "title": "FREE: LXC-90 stereo reverb and RMA PAN-WR88 channel strip",
+  "link": "https://rekkerd.org/free-lxc-90-stereo-reverb-and-rma-pan-wr88-channel-strip/",
+  "summary": "Luigi Favaro wrote in to share about two free effect plugins for Windows, macOS and Linux (VST3, AU and LV2). LXC-90 is a stereo reverb in the spirit of the 90…",
+  "at": "2026-12-31T07:54:14.755788+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "Rekkerd.org",
+  "date": "2026-12-31",
+  "title": "AMXOS brings Ghostprint and Grave Static to Akai MPC + AMX Nimbus and Stereo Utility released",
+  "link": "https://rekkerd.org/amxos-brings-ghostprint-and-grave-static-to-akai-mpc-amx-nimbus-and-stereo-utility-released/",
+  "summary": "AMXOS has released two stereo effects for standalone Akai MPC hardware and MPC 3 Desktop. Joining them on Windows and macOS are a new four-band upward expander…",
+  "at": "2026-12-31T07:54:14.755788+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-31",
+  "title": "Grok aurait beaucoup appris de Claude, à l’insu d’Anthropic",
+  "link": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
+  "summary": "Pris la main dans le sac à distiller les modèles d’Anthropic, SpaceX a fini par couper l’accès de Claude à ses ingénieurs. Dans la foulée, ceux de Tesla en ont…",
+  "at": "2026-12-31T07:54:14.755788+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Next.ink",
+  "date": "2026-12-31",
+  "title": "☕️ Après Mistral et Google, Anthropic dans le viseur des pirates",
+  "link": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
+  "summary": "Les entreprises de l’IA sont ciblées par des pirates qui cherchent à subtiliser leurs secrets et leurs données. Après Mistral en novembre, puis Google à Noël,…",
+  "at": "2026-12-31T07:54:14.755788+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Honk If You Played It: A DeedzLabs Feedback Jam",
+  "link": "https://itch.io/jam/honk-if-you-played-it-a-deedz-labs-feedback-jam",
+  "summary": "Hosted by DeedzLabs Starts in 2027-01-09T17:00:00Z · Lasts 14 days 59 joined Ranked Next",
+  "at": "2026-12-31T07:54:14.755788+00:00"
  }
 ]
