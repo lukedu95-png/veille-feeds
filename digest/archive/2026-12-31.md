@@ -1,5 +1,8 @@
-# Digest veille — 2026-12-31 00:31 UTC (collecté sur les dernières 26 h)
-45 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2026-12-31 03:00 UTC (collecté sur les dernières 26 h)
+45 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+
+## Game jams & concours
+- [fait] itch.io - jams à venir · ? · **Micro Jam 073: Anomaly ($350+ Prizes)** — Hosted by tommy , SeeOne Starts in 2027-01-09T01:00:00Z · Lasts 2 days 58 joined Ranked N <https://itch.io/jam/micro-jam-073>
 
 ## Musique
 - [fait] KVR - top stories · 2026-12-30 · **Swivel Audio releases Sum1 Console and Tape Plug-in - free for a limited time** — Swivel Audio has released Sum1 , a plug-in that models different stages of an analog recording and mixing chain across a DAW session. In Channel mode, Sum1 mod… <https://www.kvraudio.com/news/swivel-audio-releases-sum1-console-and-tape-plug-in---free-for-a-limited-time-70908?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70908>
@@ -22,11 +25,11 @@
 - [fait] OpenAI (YouTube : OpenAI) · 2026-12-30 · **Preview iOS apps in Codex Cloud** — You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview r… <https://www.youtube.com/watch?v=jL8TOX4IxLQ>
 
 ## Outils gratuits
+- [fait] 80 Level · 2026-12-31 · **Create Custom Hair Partings With Ease In Blender** — Works great for creating braided, loc, cornrow, and other parted hairstyles. <https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/>
 - [avis] Hacker News - front page · 2026-12-30 · **SpaceX used Anthropic AI to train Grok** — https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comm… <https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html>
 - [fait] BlenderNation · 2026-12-30 · **Blender Channels to Watch in 2027** — Ryan King Art shares his 2027 roundup of Blender YouTube channels, with one recommendation for topics including sculpting, game art, geometry nodes and animati… <https://www.blendernation.com/2026/12/30/blender-channels-to-watch-in-2027/>
 - [fait] BlenderNation · 2026-12-30 · **Reevee: A New Renderer Written in Rust and Metal** — Strictly speaking, this is a non-Blender story, but I think you'll find this interesting! Chris Weiler built Reevee, a renderer written in Rust and Metal, beca… <https://www.blendernation.com/2026/12/30/reevee-a-new-renderer-written-in-rust-and-metal/>
 - [fait] BlenderNation · 2026-12-30 · **New Blender Secrets course: 90s Gamepad Modeling** — Blender Secrets’ new 90s Gamepad Modeling Course shows how to turn a 3D scan of a classic controller into an accurate model and product renders. The course is… <https://www.blendernation.com/2026/12/30/new-blender-secrets-course-90s-gamepad-modeling/>
-- [fait] OBS - releases · 2026-12-29 · **OBS Studio 33.1.0** — 33.1 New Features Added support for VST3 filters on audio sources [pkv] ( #12752 ) Added support for ASIO devices on Windows [pkv] ( #12733 ) Added a new ASIO… <https://github.com/obsproject/obs-studio/releases/tag/33.1.0>
 
 ## Rapport à l'IA
 - [fait] Numerama · 2026-12-30 · **Avengers Doomsday : Disney a trouvé un nouveau moyen honteux pour attirer les fans au cinéma** — Après le format concurrent à l'IMAX, les versions Extended et les scènes bonus, Disney a trouvé un nouveau moyen de forcer les fans à aller revoir Avengers: Do… <https://www.numerama.com/pop-culture/2410049-avengers-doomsday-disney-a-trouve-un-nouveau-moyen-honteux-pour-attirer-les-fans-au-cinema.html>
@@ -42,7 +45,6 @@
 - [fait] Next.ink · 2026-12-30 · **« Les altruistes efficaces ont raison sur presque tout », avance le patron de l’IA de Meta** — Le directeur du Superintelligence Labs de Meta a également avancé que « les humains sont tellement stupides », et même « attardés », que « de toute évidence, l… <https://next.ink/276200/les-altruistes-efficaces-ont-raison-sur-presque-tout-avance-le-patron-de-lia-de-meta/>
 - [fait] Next.ink · 2026-12-30 · **Firefox a gagné plus de 8 millions d’utilisateurs grâce au DMA** — Quand on laisse aux internautes le choix de leur navigateur, Firefox s’en porte mieux. Mozilla revendique plus de 8 millions d’utilisateurs supplémentaires grâ… <https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/>
 - [fait] Next.ink · 2026-12-30 · **Avec l’IA générative, une littérature scientifique envahie par les citations hallucinées** — Alors que la recherche s’appuie sur les travaux préexistants, l’utilisation de l’IA générative crée parfois des citations de travaux qui n’ont jamais existé. U… <https://next.ink/276084/avec-lia-generative-une-litterature-scientifique-envahie-par-les-citations-hallucinees/>
-- [fait] The Verge - IA · 2026-12-29 · **Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work** — Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing woul… <https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording>
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2026-12-30 · **Help with merging text** — Godot Version 4.6.2 Question I am trying to convert text from an array in the script to readable text in a RichTextLabel for a in-game newsletter. The problem… <https://forum.godotengine.org/t/help-with-merging-text/149479>

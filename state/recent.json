@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "OBS - releases",
-  "date": "2026-12-29",
-  "title": "OBS Studio 33.1.0",
-  "link": "https://github.com/obsproject/obs-studio/releases/tag/33.1.0",
-  "summary": "33.1 New Features Added support for VST3 filters on audio sources [pkv] ( #12752 ) Added support for ASIO devices on Windows [pkv] ( #12733 ) Added a new ASIO…",
-  "at": "2026-12-30T00:49:44.004201+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "The Verge - IA",
-  "date": "2026-12-29",
-  "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-  "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing woul…",
-  "at": "2026-12-30T00:49:44.004201+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -448,5 +428,25 @@
   "link": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
   "summary": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview r…",
   "at": "2026-12-31T00:31:01.065102+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2026-12-31",
+  "title": "Create Custom Hair Partings With Ease In Blender",
+  "link": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+  "summary": "Works great for creating braided, loc, cornrow, and other parted hairstyles.",
+  "at": "2026-12-31T03:00:29.725765+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Micro Jam 073: Anomaly ($350+ Prizes)",
+  "link": "https://itch.io/jam/micro-jam-073",
+  "summary": "Hosted by tommy , SeeOne Starts in 2027-01-09T01:00:00Z · Lasts 2 days 58 joined Ranked N",
+  "at": "2026-12-31T03:00:29.725765+00:00"
  }
 ]
