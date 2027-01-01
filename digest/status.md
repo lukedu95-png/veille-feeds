@@ -1,5 +1,5 @@
 # État des flux
-Run : 2027-01-01 00:48 UTC
+Run : 2027-01-01 03:10 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,7 +12,7 @@ Run : 2027-01-01 00:48 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 7 | 0 |
+| Hacker News - front page | OK | 6 | 0 |
 | Forum Godot (top jour) | OK | 7 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
@@ -20,7 +20,7 @@ Run : 2027-01-01 00:48 UTC
 | YouTube - blog officiel | OK | 20 | 0 |
 | The Learning Scientists | OK | 20 | 0 |
 | KVR - top stories | OK | 30 | 0 |
-| KVR - instruments | OK | 30 | 1 |
+| KVR - instruments | OK | 30 | 0 |
 | KVR - effets | OK | 30 | 0 |
 | Hugging Face - blog | OK | 100 | 0 |
 | Google DeepMind - blog | OK | 100 | 0 |
@@ -28,7 +28,7 @@ Run : 2027-01-01 00:48 UTC
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 2 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -70,7 +70,7 @@ Run : 2027-01-01 00:48 UTC
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
-| GDC (YouTube : GDC) | OK | 15 | 0 |
+| GDC (YouTube : GDC) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC0JB7TSe49lg56u6qH8… | 0 | 0 |
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |

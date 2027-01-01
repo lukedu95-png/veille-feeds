@@ -1,35 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-30",
-  "title": "AI Change Doctor — see what your AI assistant broke in Godot",
-  "link": "https://forum.godotengine.org/t/ai-change-doctor-see-what-your-ai-assistant-broke-in-godot/149542",
-  "summary": "Hi everyone, When I use Claude Code / Cursor in Godot, they sometimes delete nodes, cut signal connections, or reset exported values to 0 — and say nothing. I…",
-  "at": "2026-12-31T00:31:01.065102+00:00"
- },
- {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2026-12-30",
-  "title": "Need help playing AnimatedSprite2D animations inside match current_state",
-  "link": "https://forum.godotengine.org/t/need-help-playing-animatedsprite2d-animations-inside-match-current-state/149543",
-  "summary": "Godot Version 4.8 Question I’m trying to play my character’s animations based on its current state for Idle, Walk, Jump, Fall, Slide, Glide, etc. But most of t…",
-  "at": "2026-12-31T00:31:01.065102+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "OpenAI (YouTube : OpenAI)",
-  "date": "2026-12-30",
-  "title": "Preview iOS apps in Codex Cloud",
-  "link": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
-  "summary": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview r…",
-  "at": "2026-12-31T00:31:01.065102+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "80 Level",
@@ -378,5 +348,15 @@
   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming fro…",
   "at": "2027-01-01T00:48:30.294770+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "avis",
+  "src": "Simon Willison (tests d'outils IA)",
+  "date": "2027-01-01",
+  "title": "Quoting Ben Collins",
+  "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+  "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or rea…",
+  "at": "2027-01-01T03:10:37.753226+00:00"
  }
 ]

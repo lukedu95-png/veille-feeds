@@ -1,5 +1,5 @@
-# Digest veille — 2027-01-01 00:48 UTC (collecté sur les dernières 26 h)
-38 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2027-01-01 03:10 UTC (collecté sur les dernières 26 h)
+36 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Micro Jam 073: Anomaly ($350+ Prizes)** — Hosted by tommy , SeeOne Starts in 2027-01-09T01:00:00Z · Lasts 2 days 58 joined Ranked N <https://itch.io/jam/micro-jam-073>
@@ -17,11 +17,11 @@
 - [fait] KVR - instruments · 2026-12-31 · **ChilledPunks releases CP Studio 2027 - free DAW for Windows** — ChilledPunks has released CP Studio 2027 , Our Brand new DAW for Windows with instruments and effects built in. It is aimed at beatmakers and producers working… <https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844>
 
 ## Opportunités IA
+- [avis] Simon Willison (tests d'outils IA) · 2027-01-01 · **Quoting Ben Collins** — The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or rea… <https://simonwillison.net/2027/Jan/1/ben-collins/>
 - [fait] Two Minute Papers (YouTube : Two Minute Papers) · 2026-12-31 · **Claude Users Never Said Yes To This** — ❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-p… <https://www.youtube.com/watch?v=wcggb08BiX4>
 - [fait] GitHub (YouTube : GitHub) · 2026-12-31 · **How code review is changing | GitHub Copilot Day** — When coding agents open more of your pull requests, who reviews them? In this GitHub Copilot Day session, David Apirian shows how Copilot code review looks wel… <https://www.youtube.com/watch?v=EfqaikDOvl0>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-31 · **unkernel** — unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from Pooya Parsa , who has serious open source credent… <https://simonwillison.net/2026/Dec/31/unkernel/>
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-31 · **Grok 5 and River-1-Base** — It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming fro… <https://simonwillison.net/2026/Dec/31/grok-5-river-1/>
-- [fait] OpenAI (YouTube : OpenAI) · 2026-12-30 · **Preview iOS apps in Codex Cloud** — You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview r… <https://www.youtube.com/watch?v=jL8TOX4IxLQ>
 
 ## Outils gratuits
 - [fait] 80 Level · 2026-12-31 · **Create Custom Hair Partings With Ease In Blender** — Works great for creating braided, loc, cornrow, and other parted hairstyles. <https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/>
@@ -48,6 +48,4 @@
 - [avis] Forum Godot (top jour) · 2026-12-31 · **Storing a reference to a palette index instead of a color** — Godot Version v4.8.stable.official [6b1d9928d] Question I’m working on a game with a limited palette, and so I want a feature that would allow me to select a r… <https://forum.godotengine.org/t/storing-a-reference-to-a-palette-index-instead-of-a-color/149577>
 - [avis] Forum Godot (top jour) · 2026-12-31 · **Happy new year everyone - also a restrospective view of 2026** — I’ve made christmass topic before but now it’s new year, to make it more than just wishing i’d encourage you to show your progress or restrospective about 2026… <https://forum.godotengine.org/t/happy-new-year-everyone-also-a-restrospective-view-of-2026/149597>
 - [avis] Forum Godot (top jour) · 2026-12-31 · **Help with connecting ... a signal with a function that's from another script that is in another scene** — Godot Version Godot 4.8 Question i’m very close to just making stuff into area2ds but i wanna learn on how to do this. alright, i have two scripts that are my… <https://forum.godotengine.org/t/help-with-connecting-a-signal-with-a-function-thats-from-another-script-that-is-in-another-scene/149586>
-- [avis] Forum Godot (top jour) · 2026-12-30 · **AI Change Doctor — see what your AI assistant broke in Godot** — Hi everyone, When I use Claude Code / Cursor in Godot, they sometimes delete nodes, cut signal connections, or reset exported values to 0 — and say nothing. I… <https://forum.godotengine.org/t/ai-change-doctor-see-what-your-ai-assistant-broke-in-godot/149542>
-- [avis] Forum Godot (top jour) · 2026-12-30 · **Need help playing AnimatedSprite2D animations inside match current_state** — Godot Version 4.8 Question I’m trying to play my character’s animations based on its current state for Idle, Walk, Jump, Fall, Slide, Glide, etc. But most of t… <https://forum.godotengine.org/t/need-help-playing-animatedsprite2d-animations-inside-match-current-state/149543>
 
