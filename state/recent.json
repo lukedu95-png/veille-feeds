@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "BlenderNation",
-  "date": "2026-12-31",
-  "title": "Celtic3d Knotwork designs Celtic knots in Blender for laser engraving",
-  "link": "https://www.blendernation.com/2026/12/31/celtic3d-knotwork-designs-celtic-knots-in-blender-for-laser-engraving/",
-  "summary": "Gavin Bain’s Celtic3d Knotwork add-on builds Celtic interlace on a grid of dots, with editable breaks, weave and relief. The free version supports flat panels,…",
-  "at": "2026-12-31T09:39:29.420689+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-31",
-  "title": "« Abandonner ces courbes dès maintenant » : pris de vitesse par l’IA et le quantique, Washington enterre avec huit ans d’avance des clés de chiffrement utilisé…",
-  "link": "https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html",
-  "summary": "Le NIST a publié le 30 décembre 2026 un nouveau calendrier de transition cryptographique. Les courbes elliptiques les plus répandues seront interdites dans les…",
-  "at": "2026-12-31T09:39:29.420689+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "Rekkerd.org",
@@ -318,5 +298,35 @@
   "link": "https://itch.io/jam/godot-wild-jam-101",
   "summary": "Hosted by Godot Wild Jam Starts in 2027-01-08T21:00:00Z · Lasts 9 days 55 joined Ranked Next",
   "at": "2027-01-01T09:57:42.793984+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2027-01-01",
+  "title": "Blender Jobs for January 1, 2027",
+  "link": "https://www.blendernation.com/2027/01/01/blender-jobs-for-january-1-2027/",
+  "summary": "Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Blender Artist to create swarm of hornets for Indie feature F…",
+  "at": "2027-01-01T11:47:17.667560+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2027-01-01",
+  "title": "Best of Blender Artists: 2027-53",
+  "link": "https://www.blendernation.com/2027/01/01/best-of-blender-artists-2027-53/",
+  "summary": "Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen…",
+  "at": "2027-01-01T11:47:17.667560+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2027-01-01",
+  "title": "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de…",
+  "link": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html",
+  "summary": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématic…",
+  "at": "2027-01-01T11:47:17.667560+00:00"
  }
 ]
