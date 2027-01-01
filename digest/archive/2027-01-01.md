@@ -1,9 +1,9 @@
-# Digest veille — 2027-01-01 03:10 UTC (collecté sur les dernières 26 h)
-36 nouveaux éléments · 71/72 flux OK (détail : digest/status.md)
+# Digest veille — 2027-01-01 08:08 UTC (collecté sur les dernières 26 h)
+36 nouveaux éléments · 72/73 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **Micro Jam 073: Anomaly ($350+ Prizes)** — Hosted by tommy , SeeOne Starts in 2027-01-09T01:00:00Z · Lasts 2 days 58 joined Ranked N <https://itch.io/jam/micro-jam-073>
 - [fait] itch.io - jams à venir · ? · **Honk If You Played It: A DeedzLabs Feedback Jam** — Hosted by DeedzLabs Starts in 2027-01-09T17:00:00Z · Lasts 14 days 59 joined Ranked Next <https://itch.io/jam/honk-if-you-played-it-a-deedz-labs-feedback-jam>
+- [fait] itch.io - jams à venir · ? · **Gaming Like It's 1931** — Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions <https://itch.io/jam/gaming-like-its-1931>
 
 ## Musique
 - [fait] Rekkerd.org · 2026-12-31 · **FREE: LXC-90 stereo reverb and RMA PAN-WR88 channel strip** — Luigi Favaro wrote in to share about two free effect plugins for Windows, macOS and Linux (VST3, AU and LV2). LXC-90 is a stereo reverb in the spirit of the 90… <https://rekkerd.org/free-lxc-90-stereo-reverb-and-rma-pan-wr88-channel-strip/>
@@ -24,7 +24,6 @@
 - [avis] Simon Willison (tests d'outils IA) · 2026-12-31 · **Grok 5 and River-1-Base** — It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming fro… <https://simonwillison.net/2026/Dec/31/grok-5-river-1/>
 
 ## Outils gratuits
-- [fait] 80 Level · 2026-12-31 · **Create Custom Hair Partings With Ease In Blender** — Works great for creating braided, loc, cornrow, and other parted hairstyles. <https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/>
 - [fait] BlenderNation · 2026-12-31 · **Celtic3d Knotwork designs Celtic knots in Blender for laser engraving** — Gavin Bain’s Celtic3d Knotwork add-on builds Celtic interlace on a grid of dots, with editable breaks, weave and relief. The free version supports flat panels,… <https://www.blendernation.com/2026/12/31/celtic3d-knotwork-designs-celtic-knots-in-blender-for-laser-engraving/>
 - [avis] Hacker News - front page · 2026-12-31 · **Claude Sift Beacon Evidence** — https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : http… <https://github.com/DavidBellamy/claude-sift-beacon-evidence>
 - [fait] BlenderNation · 2026-12-31 · **Blender Annual Fundaiser: €270,000 Raised!** — The Blender Foundation’s annual fundraiser has wrapped up, and it’s time to reflect on the results. In just 35 days, nearly 20,000 Blender users around the glo… <https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/>
@@ -45,6 +44,7 @@
 - [fait] Next.ink · 2026-12-31 · **En Corée, les employés des centres d’appel pourront raccrocher au nez des agents IA** — Les IA devront s’identifier comme telles, préciser qui elles représentent et le but de leurs appels. Elles ne pourront plus, a contrario, relancer plusieurs fo… <https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/>
 
 ## Risques outils
+- [avis] Forum Godot (top jour) · 2027-01-01 · **Faking Hitbox for enemy that is on different depth** — Godot Version 4.7 Question My game is a 3d Sidescrolling shooter (eg. 3d Contra / Megaman). My player is on axis z = 0 and shoots enemies on that axis. I’m thi… <https://forum.godotengine.org/t/faking-hitbox-for-enemy-that-is-on-different-depth/149626>
 - [avis] Forum Godot (top jour) · 2026-12-31 · **Storing a reference to a palette index instead of a color** — Godot Version v4.8.stable.official [6b1d9928d] Question I’m working on a game with a limited palette, and so I want a feature that would allow me to select a r… <https://forum.godotengine.org/t/storing-a-reference-to-a-palette-index-instead-of-a-color/149577>
 - [avis] Forum Godot (top jour) · 2026-12-31 · **Happy new year everyone - also a restrospective view of 2026** — I’ve made christmass topic before but now it’s new year, to make it more than just wishing i’d encourage you to show your progress or restrospective about 2026… <https://forum.godotengine.org/t/happy-new-year-everyone-also-a-restrospective-view-of-2026/149597>
 - [avis] Forum Godot (top jour) · 2026-12-31 · **Help with connecting ... a signal with a function that's from another script that is in another scene** — Godot Version Godot 4.8 Question i’m very close to just making stuff into area2ds but i wanna learn on how to do this. alright, i have two scripts that are my… <https://forum.godotengine.org/t/help-with-connecting-a-signal-with-a-function-thats-from-another-script-that-is-in-another-scene/149586>

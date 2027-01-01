@@ -1,5 +1,5 @@
 # État des flux
-Run : 2027-01-01 03:10 UTC
+Run : 2027-01-01 08:08 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Run : 2027-01-01 03:10 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 6 | 0 |
-| Forum Godot (top jour) | OK | 7 | 0 |
+| Forum Godot (top jour) | OK | 10 | 1 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -28,7 +28,7 @@ Run : 2027-01-01 03:10 UTC
 | GitHub - changelog | OK | 10 | 0 |
 | NVIDIA - developer blog | OK | 100 | 0 |
 | ComfyUI - blog | OK | 20 | 0 |
-| Simon Willison (tests d'outils IA) | OK | 30 | 1 |
+| Simon Willison (tests d'outils IA) | OK | 30 | 0 |
 | Steam - news | OK | 10 | 0 |
 | How To Market A Game | OK | 10 | 0 |
 | GameDiscoverCo | OK | 20 | 0 |
@@ -70,8 +70,9 @@ Run : 2027-01-01 03:10 UTC
 | How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
 | Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
-| GDC (YouTube : GDC) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC0JB7TSe49lg56u6qH8… | 0 | 0 |
+| GDC (YouTube : GDC) | OK | 15 | 0 |
 | YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
-| itch.io - jams à venir | OK | 51 | 0 |
+| itch.io - jams à venir | OK | 51 | 1 |
+| Buzz YouTube | OK (0 erreurs, détail : digest/buzz.json) | 78 | 0 |

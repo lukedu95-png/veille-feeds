@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Outils gratuits",
-  "kind": "fait",
-  "src": "80 Level",
-  "date": "2026-12-31",
-  "title": "Create Custom Hair Partings With Ease In Blender",
-  "link": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
-  "summary": "Works great for creating braided, loc, cornrow, and other parted hairstyles.",
-  "at": "2026-12-31T03:00:29.725765+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Micro Jam 073: Anomaly ($350+ Prizes)",
-  "link": "https://itch.io/jam/micro-jam-073",
-  "summary": "Hosted by tommy , SeeOne Starts in 2027-01-09T01:00:00Z · Lasts 2 days 58 joined Ranked N",
-  "at": "2026-12-31T03:00:29.725765+00:00"
- },
- {
   "cat": "Musique",
   "kind": "fait",
   "src": "Rekkerd.org",
@@ -358,5 +338,25 @@
   "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
   "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or rea…",
   "at": "2027-01-01T03:10:37.753226+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2027-01-01",
+  "title": "Faking Hitbox for enemy that is on different depth",
+  "link": "https://forum.godotengine.org/t/faking-hitbox-for-enemy-that-is-on-different-depth/149626",
+  "summary": "Godot Version 4.7 Question My game is a 3d Sidescrolling shooter (eg. 3d Contra / Megaman). My player is on axis z = 0 and shoots enemies on that axis. I’m thi…",
+  "at": "2027-01-01T08:08:07.855299+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Gaming Like It's 1931",
+  "link": "https://itch.io/jam/gaming-like-its-1931",
+  "summary": "Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions",
+  "at": "2027-01-01T08:08:07.855299+00:00"
  }
 ]
