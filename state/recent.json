@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-31",
-  "title": "Bunker Samples releases Soundbox editions of Sticks & Stones, Dan T’rung & Interlinked",
-  "link": "https://rekkerd.org/bunker-samples-releases-soundbox-editions-of-sticks-stones-dan-trung-interlinked/",
-  "summary": "Bunker Samples has announced the release of new editions of three libraries previously only available for Kontakt: Sticks & Stones, Dan T’rung and Interlinked…",
-  "at": "2026-12-31T11:31:17.267840+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-31",
-  "title": "FREE: Fat Cat 2 distortion effect plugin by Voximus Audio",
-  "link": "https://rekkerd.org/free-fat-cat-2-distortion-effect-plugin-by-voximus-audio/",
-  "summary": "Voximus Audio has recently released an update to its free distortion effect plugin for Windows and macOS (previously released at Vox Samples). Fat Cat 2 featur…",
-  "at": "2026-12-31T11:31:17.267840+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-31",
-  "title": "« Nous sommes désolés » : OpenAI parodie les excuses d’Anthropic et profite du scandale Umber Finch pour draguer les déçus de Claude",
-  "link": "https://www.numerama.com/tech/2411009-nous-sommes-desoles-openai-parodie-les-excuses-danthropic-et-profite-du-scandale-umber-finch-pour-draguer-les-decus-de-claude.html",
-  "summary": "Deux jours après le mea culpa d'Anthropic sur le mouchard caché dans Claude, un dirigeant d'OpenAI en a repris la trame pour vanter ses propres produits. Un co…",
-  "at": "2026-12-31T11:31:17.267840+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Numerama",
-  "date": "2026-12-31",
-  "title": "« Des demi-vérités et de purs mensonges » : Elon Musk s’en prend au New York Times qui accuse SpaceX d’avoir copié Claude",
-  "link": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html",
-  "summary": "Selon le New York Times, des ingénieurs de SpaceX ont utilisé en secret les réponses de Claude, l'IA d'Anthropic, pour entraîner Grok pendant plus d'un an. Elo…",
-  "at": "2026-12-31T11:31:17.267840+00:00"
- },
- {
-  "cat": "Opportunités IA",
-  "kind": "fait",
-  "src": "Two Minute Papers (YouTube : Two Minute Papers)",
-  "date": "2026-12-31",
-  "title": "Claude Users Never Said Yes To This",
-  "link": "https://www.youtube.com/watch?v=wcggb08BiX4",
-  "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers Sources: https://support.claude.com/en/articles/19289096-removing-a-fraud-p…",
-  "at": "2026-12-31T11:31:17.267840+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "avis",
   "src": "Hacker News - front page",
@@ -328,5 +278,195 @@
   "link": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html",
   "summary": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématic…",
   "at": "2027-01-01T11:47:17.667560+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "avis",
+  "src": "Hacker News - front page",
+  "date": "2027-01-01",
+  "title": "Ask HN: What career will you switch to when AI replaces developers?",
+  "link": "https://news.ycombinator.com/item?id=51146328",
+  "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 314 #…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2027-01-01",
+  "title": "CharMorph 0.4.3 and Vitruvian 2.0 released",
+  "link": "https://www.blendernation.com/2027/01/01/charmorph-0-4-3-and-vitruvian-2-0-released/",
+  "summary": "The Blender Character Project has released free, open-source updates to CharMorph and its Vitruvian character. CharMorph 0.4.3 speeds up morphing and fitting h…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2027-01-01",
+  "title": "LED Sign & Lightbox Maker: type a word or load an SVG in Blender and get printable LED channel letters with the strip and power plan",
+  "link": "https://www.blendernation.com/2027/01/01/led-sign-lightbox-maker-type-a-word-or-load-an-svg-in-blender-and-get-printable-led-channel-letters-with-the-strip-and-power-plan/",
+  "summary": "LED Sign & Lightbox Maker is a Blender add-on for making real LED signs. Type a word, load an SVG or pick a curve and press Make LED sign. You get the separate…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "80 Level",
+  "date": "2027-01-01",
+  "title": "Creating a Procedural Forest Creature in Houdini & Blender",
+  "link": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+  "summary": "Oleg Mendelson talked to us about the Forest Creature project, discussing how he built the creature procedurally from a skeleton, simulated ropes and dirt with…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Musique",
+  "kind": "fait",
+  "src": "KVR - top stories",
+  "date": "2027-01-01",
+  "title": "discoDSP updates Discovery Pro to 9.12 and OB-Xd to 4.5",
+  "link": "https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938",
+  "summary": "discoDSP has released Discovery Pro 9.12 , with two new synth engines that replicate the Nord Lead 1 and Nord Lead 2, and OB-Xd 4.5 , with three new waveforms…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2027-01-01",
+  "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+  "link": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+  "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Ars Technica",
+  "date": "2027-01-01",
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+  "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2027-01-01",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of t…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2027-01-01",
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In a…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "The Verge - IA",
+  "date": "2027-01-01",
+  "title": "Meet the new tech laws of 2027",
+  "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2027-01-01",
+  "title": "MacBook Neo, forfait Free Max, agents IA… Voici nos 7 coups de cœur tech de 2026",
+  "link": "https://www.numerama.com/tech/2409169-macbook-neo-forfait-free-max-agents-ia-voici-nos-7-coups-de-coeur-tech-de-2026.html",
+  "summary": "2026 n'a pas été qu'une année de crises et de hausses de prix : plusieurs épisodes majeurs ont rythmé l'année. Numerama vous propose une sélection des 7 réussi…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2027-01-01",
+  "title": "Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026",
+  "link": "https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html",
+  "summary": "Une main vieille d’au moins 67 800 ans, quatre astronautes autour de la Lune et des problèmes de maths légendaires pris d’assaut par l’IA : l’année 2026 a été…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Opportunités IA",
+  "kind": "fait",
+  "src": "GitHub (YouTube : GitHub)",
+  "date": "2027-01-01",
+  "title": "What’s new in GPT-6.3 Astra in Copilot",
+  "link": "https://www.youtube.com/watch?v=Cmw40P0PIds",
+  "summary": "Join Mary Sha, Applied AI Engineer at OpenAI, alongside GitHub's Seth Juarez to explore what’s new in GPT-6.3 Astra inside GitHub Copilot. Watch a live VS Code…",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "New Years Incremental Game Jam 2027",
+  "link": "https://itch.io/jam/new-years-incremental-game-jam-2027",
+  "summary": "Hosted by FBDW , CardboardEmpress , asterisk_man Starts in 2027-01-02T18:00:00Z · Lasts 14 days 51 joined Ranked",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Паштетный Джем #11",
+  "link": "https://itch.io/jam/pashtet-jam-11",
+  "summary": "Hosted by FoxyProgramm , Frontend Pashtet Starts in 2027-01-02T09:00:00Z · Lasts 7 days 49 joined Ranked",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Solo Development #14: New year Jam",
+  "link": "https://itch.io/jam/solo-development-14-new-year-jam",
+  "summary": "Hosted by Solo Development , drahmen Starts in 2027-01-08T20:00:00Z · Lasts 3 days 47 joined Ranked",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Historically Accurate Game Jam 14",
+  "link": "https://itch.io/jam/historically-accurate-game-jam-14",
+  "summary": "Hosted by HAGJ , Tuile Starts in 2027-01-22T15:00:00Z · Lasts 9 days 45 joined Ranked",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "DarkSpace Game Jam 2027",
+  "link": "https://itch.io/jam/darkspace-game-jam-2027",
+  "summary": "Hosted by Mr. Dragonbane , Than Gibson Starts in 2027-01-02T17:00:00Z · Lasts 21 days 44 joined Ranked",
+  "at": "2027-01-01T22:12:27.049343+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Magical Girl Game Jam #15",
+  "link": "https://itch.io/jam/magical-girl-game-jam-15",
+  "summary": "Hosted by Ran d'Reille Starts in 2027-02-12T15:00:00Z · Lasts 30 days 42 joined Ranked Next",
+  "at": "2027-01-01T22:12:27.049343+00:00"
  }
 ]
