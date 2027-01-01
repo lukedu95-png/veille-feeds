@@ -1,5 +1,5 @@
 # État des flux
-Run : 2027-01-01 08:08 UTC
+Run : 2027-01-01 09:57 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Run : 2027-01-01 08:08 UTC
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
 | Hacker News - front page | OK | 6 | 0 |
-| Forum Godot (top jour) | OK | 10 | 1 |
+| Forum Godot (top jour) | OK | 10 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -75,4 +75,3 @@ Run : 2027-01-01 08:08 UTC
 | Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
 | itch.io - jams à venir | OK | 51 | 1 |
-| Buzz YouTube | OK (0 erreurs, détail : digest/buzz.json) | 78 | 0 |

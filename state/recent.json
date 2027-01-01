@@ -1,55 +1,5 @@
 [
  {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-31",
-  "title": "FREE: LXC-90 stereo reverb and RMA PAN-WR88 channel strip",
-  "link": "https://rekkerd.org/free-lxc-90-stereo-reverb-and-rma-pan-wr88-channel-strip/",
-  "summary": "Luigi Favaro wrote in to share about two free effect plugins for Windows, macOS and Linux (VST3, AU and LV2). LXC-90 is a stereo reverb in the spirit of the 90…",
-  "at": "2026-12-31T07:54:14.755788+00:00"
- },
- {
-  "cat": "Musique",
-  "kind": "fait",
-  "src": "Rekkerd.org",
-  "date": "2026-12-31",
-  "title": "AMXOS brings Ghostprint and Grave Static to Akai MPC + AMX Nimbus and Stereo Utility released",
-  "link": "https://rekkerd.org/amxos-brings-ghostprint-and-grave-static-to-akai-mpc-amx-nimbus-and-stereo-utility-released/",
-  "summary": "AMXOS has released two stereo effects for standalone Akai MPC hardware and MPC 3 Desktop. Joining them on Windows and macOS are a new four-band upward expander…",
-  "at": "2026-12-31T07:54:14.755788+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-31",
-  "title": "Grok aurait beaucoup appris de Claude, à l’insu d’Anthropic",
-  "link": "https://next.ink/276350/grok-aurait-beaucoup-appris-de-claude-a-linsu-danthropic/",
-  "summary": "Pris la main dans le sac à distiller les modèles d’Anthropic, SpaceX a fini par couper l’accès de Claude à ses ingénieurs. Dans la foulée, ceux de Tesla en ont…",
-  "at": "2026-12-31T07:54:14.755788+00:00"
- },
- {
-  "cat": "Rapport à l'IA",
-  "kind": "fait",
-  "src": "Next.ink",
-  "date": "2026-12-31",
-  "title": "☕️ Après Mistral et Google, Anthropic dans le viseur des pirates",
-  "link": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/",
-  "summary": "Les entreprises de l’IA sont ciblées par des pirates qui cherchent à subtiliser leurs secrets et leurs données. Après Mistral en novembre, puis Google à Noël,…",
-  "at": "2026-12-31T07:54:14.755788+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Honk If You Played It: A DeedzLabs Feedback Jam",
-  "link": "https://itch.io/jam/honk-if-you-played-it-a-deedz-labs-feedback-jam",
-  "summary": "Hosted by DeedzLabs Starts in 2027-01-09T17:00:00Z · Lasts 14 days 59 joined Ranked Next",
-  "at": "2026-12-31T07:54:14.755788+00:00"
- },
- {
   "cat": "Outils gratuits",
   "kind": "fait",
   "src": "BlenderNation",
@@ -358,5 +308,15 @@
   "link": "https://itch.io/jam/gaming-like-its-1931",
   "summary": "Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions",
   "at": "2027-01-01T08:08:07.855299+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Godot Wild Jam #101",
+  "link": "https://itch.io/jam/godot-wild-jam-101",
+  "summary": "Hosted by Godot Wild Jam Starts in 2027-01-08T21:00:00Z · Lasts 9 days 55 joined Ranked Next",
+  "at": "2027-01-01T09:57:42.793984+00:00"
  }
 ]
