@@ -1,8 +1,7 @@
-# Digest veille — 2027-01-02 09:24 UTC (collecté sur les dernières 26 h)
-34 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2027-01-02 10:46 UTC (collecté sur les dernières 26 h)
+33 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
-- [fait] itch.io - jams à venir · ? · **Gaming Like It's 1931** — Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions <https://itch.io/jam/gaming-like-its-1931>
 - [fait] itch.io - jams à venir · ? · **Godot Wild Jam #101** — Hosted by Godot Wild Jam Starts in 2027-01-08T21:00:00Z · Lasts 9 days 55 joined Ranked Next <https://itch.io/jam/godot-wild-jam-101>
 - [fait] itch.io - jams à venir · ? · **New Years Incremental Game Jam 2027** — Hosted by FBDW , CardboardEmpress , asterisk_man Starts in 2027-01-02T18:00:00Z · Lasts 14 days 51 joined Ranked <https://itch.io/jam/new-years-incremental-game-jam-2027>
 - [fait] itch.io - jams à venir · ? · **Паштетный Джем #11** — Hosted by FoxyProgramm , Frontend Pashtet Starts in 2027-01-02T09:00:00Z · Lasts 7 days 49 joined Ranked <https://itch.io/jam/pashtet-jam-11>
@@ -44,6 +43,6 @@
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2027-01-02 · **Global position vs container and flow boxes** — Godot Version 4.6 Question I'm having an issue where I'm referencing 'global_position' which I'd assume to be the absolute position of a node relative to the c… <https://forum.godotengine.org/t/global-position-vs-container-and-flow-boxes/149683>
 - [avis] Forum Godot (top jour) · 2027-01-02 · **How to rotate a velocity vectors direction without making the velocity direction turn in a circle godot** — Godot Version 4.4 Question i mean pretty simple but i dont really know how to make it the existing code does rotate it but makes a weird wide circle that dont… <https://forum.godotengine.org/t/how-to-rotate-a-velocity-vectors-direction-without-making-the-velocity-direction-turn-in-a-circle-godot/149687>
-- [avis] Forum Godot (top jour) · 2027-01-01 · **Faking Hitbox for enemy that is on different depth** — Godot Version 4.7 Question My game is a 3d Sidescrolling shooter (eg. 3d Contra / Megaman). My player is on axis z = 0 and shoots enemies on that axis. I’m thi… <https://forum.godotengine.org/t/faking-hitbox-for-enemy-that-is-on-different-depth/149626>
+- [avis] Forum Godot (top jour) · 2027-01-02 · **Moving a Godot dev desk across Canada - what travels with you?** — I am moving house across Canada and packing my Godot dev desk: workstation, drawing tablet, controllers and the external drive with project backups. The laptop… <https://forum.godotengine.org/t/moving-a-godot-dev-desk-across-canada-what-travels-with-you/149690>
 - [avis] Forum Godot (top jour) · 2027-01-01 · **How Do I Make 2D Stage Design Less Painful With Regions?** — Godot Version 4.6 Question I am making a 2D game and the stages are getting really annoying to build. Specifically I’m using repeating textures on a Region for… <https://forum.godotengine.org/t/how-do-i-make-2d-stage-design-less-painful-with-regions/149664>
 

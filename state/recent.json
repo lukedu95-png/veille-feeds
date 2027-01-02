@@ -1,25 +1,5 @@
 [
  {
-  "cat": "Risques outils",
-  "kind": "avis",
-  "src": "Forum Godot (top jour)",
-  "date": "2027-01-01",
-  "title": "Faking Hitbox for enemy that is on different depth",
-  "link": "https://forum.godotengine.org/t/faking-hitbox-for-enemy-that-is-on-different-depth/149626",
-  "summary": "Godot Version 4.7 Question My game is a 3d Sidescrolling shooter (eg. 3d Contra / Megaman). My player is on axis z = 0 and shoots enemies on that axis. I’m thi…",
-  "at": "2027-01-01T08:08:07.855299+00:00"
- },
- {
-  "cat": "Game jams & concours",
-  "kind": "fait",
-  "src": "itch.io - jams à venir",
-  "date": "?",
-  "title": "Gaming Like It's 1931",
-  "link": "https://itch.io/jam/gaming-like-its-1931",
-  "summary": "Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions",
-  "at": "2027-01-01T08:08:07.855299+00:00"
- },
- {
   "cat": "Game jams & concours",
   "kind": "fait",
   "src": "itch.io - jams à venir",
@@ -338,5 +318,15 @@
   "link": "https://itch.io/jam/critterjam",
   "summary": "Hosted by darwin Starts in 2027-01-15T17:30:00Z · Lasts 7 days 39 joined Ranked Next",
   "at": "2027-01-02T09:24:47.388532+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2027-01-02",
+  "title": "Moving a Godot dev desk across Canada - what travels with you?",
+  "link": "https://forum.godotengine.org/t/moving-a-godot-dev-desk-across-canada-what-travels-with-you/149690",
+  "summary": "I am moving house across Canada and packing my Godot dev desk: workstation, drawing tablet, controllers and the external drive with project backups. The laptop…",
+  "at": "2027-01-02T10:46:26.844351+00:00"
  }
 ]
