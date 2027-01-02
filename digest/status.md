@@ -1,5 +1,5 @@
 # État des flux
-Run : 2027-01-02 00:48 UTC
+Run : 2027-01-02 02:54 UTC
 
 | Flux | État | Entrées dans le flux | Nouveaux |
 | --- | --- | --- | --- |
@@ -12,8 +12,8 @@ Run : 2027-01-02 00:48 UTC
 | OpenAI - news | OK | 1492 | 0 |
 | Google - AI blog | OK | 20 | 0 |
 | Game Developer | OK | 50 | 0 |
-| Hacker News - front page | OK | 5 | 0 |
-| Forum Godot (top jour) | OK | 4 | 1 |
+| Hacker News - front page | OK | 7 | 0 |
+| Forum Godot (top jour) | OK | 4 | 0 |
 | BlenderNation | OK | 10 | 0 |
 | 80 Level | OK | 10 | 0 |
 | GamesIndustry.biz | OK | 100 | 0 |
@@ -50,28 +50,28 @@ Run : 2027-01-02 00:48 UTC
 | Steamworks Development (annonces Valve) | OK | 10 | 0 |
 | Steam Labs | OK | 10 | 0 |
 | Anthropic (YouTube : Anthropic) | OK | 15 | 0 |
-| OpenAI (YouTube : OpenAI) | OK | 15 | 0 |
+| OpenAI (YouTube : OpenAI) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcd… | 0 | 0 |
 | Google DeepMind (YouTube : Google DeepMind) | OK | 15 | 0 |
-| Google for Developers (YouTube : Google for Developers) | OK | 15 | 0 |
-| Godot Engine (YouTube : Godot Engine) | OK | 15 | 0 |
+| Google for Developers (YouTube : Google for Developers) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM… | 0 | 0 |
+| Godot Engine (YouTube : Godot Engine) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCKIDvfZD1ZhY4_hhbot… | 0 | 0 |
 | Blender (YouTube : Blender) | OK | 15 | 0 |
-| Creator Insider (YouTube : Creator Insider) | OK | 15 | 0 |
+| Creator Insider (YouTube : Creator Insider) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9… | 0 | 0 |
 | Google (YouTube : Google) | OK | 15 | 0 |
-| Meta AI (YouTube : AI at Meta) | OK | 15 | 0 |
+| Meta AI (YouTube : AI at Meta) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC5qxlwEKM7-5YZudb24… | 0 | 0 |
 | NVIDIA (YouTube : NVIDIA) | OK | 15 | 0 |
-| NVIDIA Developer (YouTube : NVIDIA Developer) | OK | 15 | 0 |
+| NVIDIA Developer (YouTube : NVIDIA Developer) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWG… | 0 | 0 |
 | Hugging Face (YouTube : Hugging Face) | OK | 15 | 0 |
 | GitHub (YouTube : GitHub) | OK | 15 | 0 |
-| Microsoft Developer (YouTube : Microsoft Developer) | OK | 15 | 0 |
+| Microsoft Developer (YouTube : Microsoft Developer) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsMica-v34Irf9KVTh6… | 0 | 0 |
 | Runway (YouTube : Runway) | OK | 15 | 0 |
 | Claude (YouTube : Claude) | OK | 15 | 0 |
-| ComfyUI (Comfy Org) (YouTube : ComfyUI) | OK | 15 | 0 |
+| ComfyUI (Comfy Org) (YouTube : ComfyUI) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCsOXR1n2MR15vuK2htE… | 0 | 0 |
 | Two Minute Papers (YouTube : Two Minute Papers) | OK | 15 | 0 |
-| How To Market A Game (YouTube : How To Market A Game) | OK | 15 | 0 |
-| Blender Studio (YouTube : Blender Studio) | OK | 15 | 0 |
+| How To Market A Game (YouTube : How To Market A Game) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCkPTbfinNHrbgAOfmfd… | 0 | 0 |
+| Blender Studio (YouTube : Blender Studio) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCz75RVbH8q2jdBJ4Snw… | 0 | 0 |
 | Blackmagic Design (YouTube : Blackmagic Design) | OK | 15 | 0 |
 | GDC (YouTube : GDC) | OK | 15 | 0 |
-| YouTube Creators (YouTube : @youtubecreators) | OK | 15 | 0 |
-| Updates From YouTube (YouTube : Updates From YouTube) | OK | 1 | 0 |
+| YouTube Creators (YouTube : @youtubecreators) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCkRfArvrzheW2E7b6SV… | 0 | 0 |
+| Updates From YouTube (YouTube : Updates From YouTube) | ERREUR : 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCtEZrAPPlnGF3IPc46I… | 0 | 0 |
 | YouTube Insider (YouTube : YouTube Insider) | OK | 1 | 0 |
 | itch.io - jams à venir | OK | 51 | 1 |

@@ -1,5 +1,5 @@
-# Digest veille — 2027-01-02 00:48 UTC (collecté sur les dernières 26 h)
-31 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
+# Digest veille — 2027-01-02 02:54 UTC (collecté sur les dernières 26 h)
+29 nouveaux éléments · 60/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Gaming Like It's 1931** — Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions <https://itch.io/jam/gaming-like-its-1931>
@@ -11,16 +11,14 @@
 - [fait] itch.io - jams à venir · ? · **DarkSpace Game Jam 2027** — Hosted by Mr. Dragonbane , Than Gibson Starts in 2027-01-02T17:00:00Z · Lasts 21 days 44 joined Ranked <https://itch.io/jam/darkspace-game-jam-2027>
 - [fait] itch.io - jams à venir · ? · **Magical Girl Game Jam #15** — Hosted by Ran d'Reille Starts in 2027-02-12T15:00:00Z · Lasts 30 days 42 joined Ranked Next <https://itch.io/jam/magical-girl-game-jam-15>
 - [fait] itch.io - jams à venir · ? · **Weekly AI Game Jam #8** — Hosted by Milchinien , miwale Games Submission closes in 2027-01-06T17:00:00Z 40 joined 5 submissions <https://itch.io/jam/miwale-weekly-ai-game-jam-8>
+- [fait] itch.io - jams à venir · ? · **S+E TTRPG Jam** — Hosted by Brite Palette , 1veetvoojagig , Junk Food Games , Pinayu , Kraven's Keep Starts in 2027-02-01T05:00:00Z · Lasts 27 days 42 joined Next Page 1 of 6 <https://itch.io/jam/se-ttrpg-jam>
 
 ## Musique
 - [fait] KVR - top stories · 2027-01-01 · **discoDSP updates Discovery Pro to 9.12 and OB-Xd to 4.5** — discoDSP has released Discovery Pro 9.12 , with two new synth engines that replicate the Nord Lead 1 and Nord Lead 2, and OB-Xd 4.5 , with three new waveforms… <https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938>
-- [fait] KVR - instruments · 2026-12-31 · **ChilledPunks releases CP Studio 2027 - free DAW for Windows** — ChilledPunks has released CP Studio 2027 , Our Brand new DAW for Windows with instruments and effects built in. It is aimed at beatmakers and producers working… <https://www.kvraudio.com/news/chilledpunks-releases-cp-studio-2027---free-daw-for-windows-70844?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70844>
 
 ## Opportunités IA
 - [avis] Simon Willison (tests d'outils IA) · 2027-01-01 · **Quoting Ben Collins** — The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or rea… <https://simonwillison.net/2027/Jan/1/ben-collins/>
 - [fait] GitHub (YouTube : GitHub) · 2027-01-01 · **What’s new in GPT-6.3 Astra in Copilot** — Join Mary Sha, Applied AI Engineer at OpenAI, alongside GitHub's Seth Juarez to explore what’s new in GPT-6.3 Astra inside GitHub Copilot. Watch a live VS Code… <https://www.youtube.com/watch?v=Cmw40P0PIds>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-31 · **unkernel** — unkernel unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from Pooya Parsa , who has serious open source credent… <https://simonwillison.net/2026/Dec/31/unkernel/>
-- [avis] Simon Willison (tests d'outils IA) · 2026-12-31 · **Grok 5 and River-1-Base** — It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the "SI" embarrassment by renaming fro… <https://simonwillison.net/2026/Dec/31/grok-5-river-1/>
 
 ## Outils gratuits
 - [fait] BlenderNation · 2027-01-01 · **Blender Jobs for January 1, 2027** — Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Blender Artist to create swarm of hornets for Indie feature F… <https://www.blendernation.com/2027/01/01/blender-jobs-for-january-1-2027/>
