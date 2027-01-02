@@ -1,5 +1,5 @@
-# Digest veille — 2027-01-02 07:40 UTC (collecté sur les dernières 26 h)
-31 nouveaux éléments · 49/73 flux OK (détail : digest/status.md)
+# Digest veille — 2027-01-02 09:24 UTC (collecté sur les dernières 26 h)
+34 nouveaux éléments · 72/72 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Gaming Like It's 1931** — Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions <https://itch.io/jam/gaming-like-its-1931>
@@ -13,6 +13,7 @@
 - [fait] itch.io - jams à venir · ? · **Weekly AI Game Jam #8** — Hosted by Milchinien , miwale Games Submission closes in 2027-01-06T17:00:00Z 40 joined 5 submissions <https://itch.io/jam/miwale-weekly-ai-game-jam-8>
 - [fait] itch.io - jams à venir · ? · **S+E TTRPG Jam** — Hosted by Brite Palette , 1veetvoojagig , Junk Food Games , Pinayu , Kraven's Keep Starts in 2027-02-01T05:00:00Z · Lasts 27 days 42 joined Next Page 1 of 6 <https://itch.io/jam/se-ttrpg-jam>
 - [fait] itch.io - jams à venir · ? · **Valen'Py - Solodev Ren'Py Jam** — Hosted by e11ed0rad0 Starts in 2027-02-02T06:00:00Z · Lasts 12 days 39 joined Ranked Next <https://itch.io/jam/valenpy-2027>
+- [fait] itch.io - jams à venir · ? · **darwin's critterjam** — Hosted by darwin Starts in 2027-01-15T17:30:00Z · Lasts 7 days 39 joined Ranked Next <https://itch.io/jam/critterjam>
 
 ## Musique
 - [fait] KVR - top stories · 2027-01-01 · **discoDSP updates Discovery Pro to 9.12 and OB-Xd to 4.5** — discoDSP has released Discovery Pro 9.12 , with two new synth engines that replicate the Nord Lead 1 and Nord Lead 2, and OB-Xd 4.5 , with three new waveforms… <https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938>
@@ -21,6 +22,7 @@
 - [fait] GitHub (YouTube : GitHub) · 2027-01-01 · **What’s new in GPT-6.3 Astra in Copilot** — Join Mary Sha, Applied AI Engineer at OpenAI, alongside GitHub's Seth Juarez to explore what’s new in GPT-6.3 Astra inside GitHub Copilot. Watch a live VS Code… <https://www.youtube.com/watch?v=Cmw40P0PIds>
 
 ## Outils gratuits
+- [fait] BlenderNation · 2027-01-02 · **Haikou Bay Rebuilt at True Scale in Blender, with a Browser Viewer and 4K Film** — Perry Lei rebuilt Haikou Bay in Hainan, China at true geographic scale in Blender 5.3. The same scene powers an interactive WebGL2 viewer, a 4K CG short film a… <https://www.blendernation.com/2027/01/02/haikou-bay-rebuilt-at-true-scale-in-blender-with-a-browser-viewer-and-4k-film/>
 - [fait] BlenderNation · 2027-01-01 · **Blender Jobs for January 1, 2027** — Here’s an overview of the most recent Blender jobs on Blender Artists, ArtStation and 3djobs.xyz: Blender Artist to create swarm of hornets for Indie feature F… <https://www.blendernation.com/2027/01/01/blender-jobs-for-january-1-2027/>
 - [fait] BlenderNation · 2027-01-01 · **Best of Blender Artists: 2027-53** — Every week, hundreds of artists share their work on the Blender Artists forum. I’m putting some of the best work in the spotlight in a weekly post here on Blen… <https://www.blendernation.com/2027/01/01/best-of-blender-artists-2027-53/>
 - [avis] Hacker News - front page · 2027-01-01 · **Ask HN: What career will you switch to when AI replaces developers?** — Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 314 #… <https://news.ycombinator.com/item?id=51146328>
@@ -41,6 +43,7 @@
 
 ## Risques outils
 - [avis] Forum Godot (top jour) · 2027-01-02 · **Global position vs container and flow boxes** — Godot Version 4.6 Question I'm having an issue where I'm referencing 'global_position' which I'd assume to be the absolute position of a node relative to the c… <https://forum.godotengine.org/t/global-position-vs-container-and-flow-boxes/149683>
+- [avis] Forum Godot (top jour) · 2027-01-02 · **How to rotate a velocity vectors direction without making the velocity direction turn in a circle godot** — Godot Version 4.4 Question i mean pretty simple but i dont really know how to make it the existing code does rotate it but makes a weird wide circle that dont… <https://forum.godotengine.org/t/how-to-rotate-a-velocity-vectors-direction-without-making-the-velocity-direction-turn-in-a-circle-godot/149687>
 - [avis] Forum Godot (top jour) · 2027-01-01 · **Faking Hitbox for enemy that is on different depth** — Godot Version 4.7 Question My game is a 3d Sidescrolling shooter (eg. 3d Contra / Megaman). My player is on axis z = 0 and shoots enemies on that axis. I’m thi… <https://forum.godotengine.org/t/faking-hitbox-for-enemy-that-is-on-different-depth/149626>
 - [avis] Forum Godot (top jour) · 2027-01-01 · **How Do I Make 2D Stage Design Less Painful With Regions?** — Godot Version 4.6 Question I am making a 2D game and the stages are getting really annoying to build. Specifically I’m using repeating textures on a Region for… <https://forum.godotengine.org/t/how-do-i-make-2d-stage-design-less-painful-with-regions/149664>
 

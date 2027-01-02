@@ -308,5 +308,35 @@
   "link": "https://itch.io/jam/valenpy-2027",
   "summary": "Hosted by e11ed0rad0 Starts in 2027-02-02T06:00:00Z · Lasts 12 days 39 joined Ranked Next",
   "at": "2027-01-02T07:40:47.555852+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2027-01-02",
+  "title": "How to rotate a velocity vectors direction without making the velocity direction turn in a circle godot",
+  "link": "https://forum.godotengine.org/t/how-to-rotate-a-velocity-vectors-direction-without-making-the-velocity-direction-turn-in-a-circle-godot/149687",
+  "summary": "Godot Version 4.4 Question i mean pretty simple but i dont really know how to make it the existing code does rotate it but makes a weird wide circle that dont…",
+  "at": "2027-01-02T09:24:47.388532+00:00"
+ },
+ {
+  "cat": "Outils gratuits",
+  "kind": "fait",
+  "src": "BlenderNation",
+  "date": "2027-01-02",
+  "title": "Haikou Bay Rebuilt at True Scale in Blender, with a Browser Viewer and 4K Film",
+  "link": "https://www.blendernation.com/2027/01/02/haikou-bay-rebuilt-at-true-scale-in-blender-with-a-browser-viewer-and-4k-film/",
+  "summary": "Perry Lei rebuilt Haikou Bay in Hainan, China at true geographic scale in Blender 5.3. The same scene powers an interactive WebGL2 viewer, a 4K CG short film a…",
+  "at": "2027-01-02T09:24:47.388532+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "darwin's critterjam",
+  "link": "https://itch.io/jam/critterjam",
+  "summary": "Hosted by darwin Starts in 2027-01-15T17:30:00Z · Lasts 7 days 39 joined Ranked Next",
+  "at": "2027-01-02T09:24:47.388532+00:00"
  }
 ]
