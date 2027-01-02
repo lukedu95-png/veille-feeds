@@ -1,15 +1,5 @@
 [
  {
-  "cat": "Opportunités IA",
-  "kind": "avis",
-  "src": "Simon Willison (tests d'outils IA)",
-  "date": "2027-01-01",
-  "title": "Quoting Ben Collins",
-  "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-  "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or rea…",
-  "at": "2027-01-01T03:10:37.753226+00:00"
- },
- {
   "cat": "Risques outils",
   "kind": "avis",
   "src": "Forum Godot (top jour)",
@@ -288,5 +278,35 @@
   "link": "https://itch.io/jam/se-ttrpg-jam",
   "summary": "Hosted by Brite Palette , 1veetvoojagig , Junk Food Games , Pinayu , Kraven's Keep Starts in 2027-02-01T05:00:00Z · Lasts 27 days 42 joined Next Page 1 of 6",
   "at": "2027-01-02T02:54:24.952174+00:00"
+ },
+ {
+  "cat": "Risques outils",
+  "kind": "avis",
+  "src": "Forum Godot (top jour)",
+  "date": "2027-01-02",
+  "title": "Global position vs container and flow boxes",
+  "link": "https://forum.godotengine.org/t/global-position-vs-container-and-flow-boxes/149683",
+  "summary": "Godot Version 4.6 Question I'm having an issue where I'm referencing 'global_position' which I'd assume to be the absolute position of a node relative to the c…",
+  "at": "2027-01-02T07:40:47.555852+00:00"
+ },
+ {
+  "cat": "Rapport à l'IA",
+  "kind": "fait",
+  "src": "Numerama",
+  "date": "2027-01-02",
+  "title": "Un film d’animation Demon Slayer fait entièrement par IA, la fatigue qui s’installe dans WoW forever, et une mise à jour (très) attendue sur GTA 6, c’est le ré…",
+  "link": "https://www.numerama.com/pop-culture/2411225-un-film-danimation-demon-slayer-fait-entierement-par-ia-la-fatigue-qui-sinstalle-dans-wow-forever-et-une-mise-a-jour-tres-attendue-sur-gta-6-cest-le-recap-pop-culture-de-la-semaine.html",
+  "summary": "Un fan a réalisé un film Demon Slayer de 103 minutes entièrement à l'aide de l'IA générative, et ça n'a pas du tout plu à Sony, qui possède les droits de la li…",
+  "at": "2027-01-02T07:40:47.555852+00:00"
+ },
+ {
+  "cat": "Game jams & concours",
+  "kind": "fait",
+  "src": "itch.io - jams à venir",
+  "date": "?",
+  "title": "Valen'Py - Solodev Ren'Py Jam",
+  "link": "https://itch.io/jam/valenpy-2027",
+  "summary": "Hosted by e11ed0rad0 Starts in 2027-02-02T06:00:00Z · Lasts 12 days 39 joined Ranked Next",
+  "at": "2027-01-02T07:40:47.555852+00:00"
  }
 ]

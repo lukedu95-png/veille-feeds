@@ -1,5 +1,5 @@
-# Digest veille — 2027-01-02 02:54 UTC (collecté sur les dernières 26 h)
-29 nouveaux éléments · 60/72 flux OK (détail : digest/status.md)
+# Digest veille — 2027-01-02 07:40 UTC (collecté sur les dernières 26 h)
+31 nouveaux éléments · 49/73 flux OK (détail : digest/status.md)
 
 ## Game jams & concours
 - [fait] itch.io - jams à venir · ? · **Gaming Like It's 1931** — Hosted by Randy Lubin , Copia Gaming Submission closes in 2027-02-01T07:59:59Z 61 joined 2 submissions <https://itch.io/jam/gaming-like-its-1931>
@@ -12,12 +12,12 @@
 - [fait] itch.io - jams à venir · ? · **Magical Girl Game Jam #15** — Hosted by Ran d'Reille Starts in 2027-02-12T15:00:00Z · Lasts 30 days 42 joined Ranked Next <https://itch.io/jam/magical-girl-game-jam-15>
 - [fait] itch.io - jams à venir · ? · **Weekly AI Game Jam #8** — Hosted by Milchinien , miwale Games Submission closes in 2027-01-06T17:00:00Z 40 joined 5 submissions <https://itch.io/jam/miwale-weekly-ai-game-jam-8>
 - [fait] itch.io - jams à venir · ? · **S+E TTRPG Jam** — Hosted by Brite Palette , 1veetvoojagig , Junk Food Games , Pinayu , Kraven's Keep Starts in 2027-02-01T05:00:00Z · Lasts 27 days 42 joined Next Page 1 of 6 <https://itch.io/jam/se-ttrpg-jam>
+- [fait] itch.io - jams à venir · ? · **Valen'Py - Solodev Ren'Py Jam** — Hosted by e11ed0rad0 Starts in 2027-02-02T06:00:00Z · Lasts 12 days 39 joined Ranked Next <https://itch.io/jam/valenpy-2027>
 
 ## Musique
 - [fait] KVR - top stories · 2027-01-01 · **discoDSP updates Discovery Pro to 9.12 and OB-Xd to 4.5** — discoDSP has released Discovery Pro 9.12 , with two new synth engines that replicate the Nord Lead 1 and Nord Lead 2, and OB-Xd 4.5 , with three new waveforms… <https://www.kvraudio.com/news/discodsp-updates-discovery-pro-to-9-12-and-ob-xd-to-4-5-70938?utm_source=kvrnewsfeed&utm_medium=rssfeed&utm_campaign=rss&utm_content=70938>
 
 ## Opportunités IA
-- [avis] Simon Willison (tests d'outils IA) · 2027-01-01 · **Quoting Ben Collins** — The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or rea… <https://simonwillison.net/2027/Jan/1/ben-collins/>
 - [fait] GitHub (YouTube : GitHub) · 2027-01-01 · **What’s new in GPT-6.3 Astra in Copilot** — Join Mary Sha, Applied AI Engineer at OpenAI, alongside GitHub's Seth Juarez to explore what’s new in GPT-6.3 Astra inside GitHub Copilot. Watch a live VS Code… <https://www.youtube.com/watch?v=Cmw40P0PIds>
 
 ## Outils gratuits
@@ -29,6 +29,7 @@
 - [fait] 80 Level · 2027-01-01 · **Creating a Procedural Forest Creature in Houdini & Blender** — Oleg Mendelson talked to us about the Forest Creature project, discussing how he built the creature procedurally from a skeleton, simulated ropes and dirt with… <https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/>
 
 ## Rapport à l'IA
+- [fait] Numerama · 2027-01-02 · **Un film d’animation Demon Slayer fait entièrement par IA, la fatigue qui s’installe dans WoW forever, et une mise à jour (très) attendue sur GTA 6, c’est le ré…** — Un fan a réalisé un film Demon Slayer de 103 minutes entièrement à l'aide de l'IA générative, et ça n'a pas du tout plu à Sony, qui possède les droits de la li… <https://www.numerama.com/pop-culture/2411225-un-film-danimation-demon-slayer-fait-entierement-par-ia-la-fatigue-qui-sinstalle-dans-wow-forever-et-une-mise-a-jour-tres-attendue-sur-gta-6-cest-le-recap-pop-culture-de-la-semaine.html>
 - [fait] Numerama · 2027-01-01 · **« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de…** — Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématic… <https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html>
 - [fait] Ars Technica · 2027-01-01 · **Meet the NSA's top secret hidden figures: the Queens of Code** — Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s <https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/>
 - [fait] Ars Technica · 2027-01-01 · **Physical AI’s big year came with warning signs of a possible slowdown** — Physical AI trends to watch are remaking work, war, and robotics supply chains. <https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/>
@@ -39,6 +40,7 @@
 - [fait] Numerama · 2027-01-01 · **Une étoile à 25 000 km/s, une main de 67 800 ans, l’IA qui affole les maths : les 10 découvertes scientifiques qui ont marqué 2026** — Une main vieille d’au moins 67 800 ans, quatre astronautes autour de la Lune et des problèmes de maths légendaires pris d’assaut par l’IA : l’année 2026 a été… <https://www.numerama.com/sciences/2410659-une-etoile-a-25-000-km-s-une-main-de-67-800-ans-lia-qui-affole-les-maths-les-10-decouvertes-scientifiques-qui-ont-marque-2026.html>
 
 ## Risques outils
+- [avis] Forum Godot (top jour) · 2027-01-02 · **Global position vs container and flow boxes** — Godot Version 4.6 Question I'm having an issue where I'm referencing 'global_position' which I'd assume to be the absolute position of a node relative to the c… <https://forum.godotengine.org/t/global-position-vs-container-and-flow-boxes/149683>
 - [avis] Forum Godot (top jour) · 2027-01-01 · **Faking Hitbox for enemy that is on different depth** — Godot Version 4.7 Question My game is a 3d Sidescrolling shooter (eg. 3d Contra / Megaman). My player is on axis z = 0 and shoots enemies on that axis. I’m thi… <https://forum.godotengine.org/t/faking-hitbox-for-enemy-that-is-on-different-depth/149626>
 - [avis] Forum Godot (top jour) · 2027-01-01 · **How Do I Make 2D Stage Design Less Painful With Regions?** — Godot Version 4.6 Question I am making a 2D game and the stages are getting really annoying to build. Specifically I’m using repeating textures on a Region for… <https://forum.godotengine.org/t/how-do-i-make-2d-stage-design-less-painful-with-regions/149664>
 
